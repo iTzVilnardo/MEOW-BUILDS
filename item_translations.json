@@ -1,0 +1,1358 @@
+{
+  "2H_TOOL_TRACKING": {
+    "en": "Journeyman's Tracking Toolkit",
+    "es": "2M TOOL TRACKING"
+  },
+  "2H_TOOL_PICK": {
+    "en": "Beginner's Pickaxe",
+    "es": "2M TOOL PICK"
+  },
+  "2H_TOOL_PICK_AVALON": {
+    "en": "Adept's Avalonian Pickaxe",
+    "es": "2M TOOL PICK AVALON"
+  },
+  "2H_TOOL_HAMMER": {
+    "en": "Beginner's Stone Hammer",
+    "es": "2M TOOL HAMMER"
+  },
+  "2H_TOOL_HAMMER_AVALON": {
+    "en": "Adept's Avalonian Stone Hammer",
+    "es": "2M TOOL HAMMER AVALON"
+  },
+  "2H_TOOL_AXE": {
+    "en": "Beginner's Axe",
+    "es": "2M TOOL AXE"
+  },
+  "2H_TOOL_AXE_AVALON": {
+    "en": "Adept's Avalonian Axe",
+    "es": "2M TOOL AXE AVALON"
+  },
+  "2H_TOOL_SICKLE": {
+    "en": "Beginner's Sickle",
+    "es": "2M TOOL SICKLE"
+  },
+  "2H_TOOL_SICKLE_AVALON": {
+    "en": "Adept's Avalonian Sickle",
+    "es": "2M TOOL SICKLE AVALON"
+  },
+  "2H_TOOL_KNIFE": {
+    "en": "Beginner's Skinning Knife",
+    "es": "2M TOOL KNIFE"
+  },
+  "2H_TOOL_KNIFE_AVALON": {
+    "en": "Adept's Avalonian Skinning Knife",
+    "es": "2M TOOL KNIFE AVALON"
+  },
+  "2H_TOOL_SIEGEHAMMER": {
+    "en": "Novice's Siege Hammer",
+    "es": "2M TOOL SIEGEHAMMER"
+  },
+  "2H_TOOL_SIEGEHAMMER_AVALON": {
+    "en": "Adept's Avalonian Siege Hammer",
+    "es": "2M TOOL SIEGEHAMMER AVALON"
+  },
+  "2H_TOOL_FISHINGROD": {
+    "en": "Journeyman's Fishing Rod",
+    "es": "2M TOOL FISHINGROD"
+  },
+  "2H_TOOL_FISHINGROD_AVALON": {
+    "en": "Adept's Avalonian Fishing Rod",
+    "es": "2M TOOL FISHINGROD AVALON"
+  },
+  "2H_BOW": {
+    "en": "Novice's Bow",
+    "es": "2M Arco"
+  },
+  "2H_WARBOW": {
+    "en": "Adept's Warbow",
+    "es": "2M Arco de Guerra"
+  },
+  "2H_LONGBOW": {
+    "en": "Adept's Longbow",
+    "es": "2M Arco Largo"
+  },
+  "2H_LONGBOW_UNDEAD": {
+    "en": "Adept's Whispering Bow",
+    "es": "2M Arco Largo de No-muerto"
+  },
+  "2H_BOW_HELL": {
+    "en": "Adept's Wailing Bow",
+    "es": "2M Arco Infernal"
+  },
+  "2H_BOW_KEEPER": {
+    "en": "Adept's Bow of Badon",
+    "es": "2M Arco del Guardián"
+  },
+  "2H_BOW_AVALON": {
+    "en": "Adept's Mistpiercer",
+    "es": "2M Arco Avaloniano"
+  },
+  "2H_BOW_CRYSTAL": {
+    "en": "Adept's Skystrider Bow",
+    "es": "2M Arco de Cristal"
+  },
+  "2H_CROSSBOW": {
+    "en": "Journeyman's Crossbow",
+    "es": "2M Ballesta"
+  },
+  "2H_CROSSBOWLARGE": {
+    "en": "Adept's Heavy Crossbow",
+    "es": "2M Ballesta Pesada"
+  },
+  "MAIN_1HCROSSBOW": {
+    "en": "Adept's Light Crossbow",
+    "es": "Ballesta 1M"
+  },
+  "2H_REPEATINGCROSSBOW_UNDEAD": {
+    "en": "Adept's Weeping Repeater",
+    "es": "2M Ballesta Repetidora de No-muerto"
+  },
+  "2H_DUALCROSSBOW_HELL": {
+    "en": "Adept's Boltcasters",
+    "es": "2M Ballestas Gemelas Infernal"
+  },
+  "2H_CROSSBOWLARGE_MORGANA": {
+    "en": "Adept's Siegebow",
+    "es": "2M Ballesta Pesada de Morgana"
+  },
+  "2H_CROSSBOW_CANNON_AVALON": {
+    "en": "Adept's Energy Shaper",
+    "es": "2M Ballesta Cañón"
+  },
+  "2H_DUALCROSSBOW_CRYSTAL": {
+    "en": "Adept's Arclight Blasters",
+    "es": "2M Ballestas Gemelas de Cristal"
+  },
+  "MAIN_CURSEDSTAFF": {
+    "en": "Journeyman's Cursed Staff",
+    "es": "Bastón Maldito"
+  },
+  "2H_CURSEDSTAFF": {
+    "en": "Adept's Great Cursed Staff",
+    "es": "2M Bastón Maldito"
+  },
+  "2H_DEMONICSTAFF": {
+    "en": "Adept's Demonic Staff",
+    "es": "2M Bastón Demónico"
+  },
+  "MAIN_CURSEDSTAFF_UNDEAD": {
+    "en": "Adept's Lifecurse Staff",
+    "es": "Bastón Maldito de No-muerto"
+  },
+  "2H_SKULLORB_HELL": {
+    "en": "Adept's Cursed Skull",
+    "es": "2M Orbe Craneal Infernal"
+  },
+  "2H_CURSEDSTAFF_MORGANA": {
+    "en": "Adept's Damnation Staff",
+    "es": "2M Bastón Maldito de Morgana"
+  },
+  "MAIN_CURSEDSTAFF_AVALON": {
+    "en": "Adept's Shadowcaller",
+    "es": "Bastón Maldito Avaloniano"
+  },
+  "MAIN_CURSEDSTAFF_CRYSTAL": {
+    "en": "Adept's Rotcaller Staff",
+    "es": "Bastón Maldito de Cristal"
+  },
+  "MAIN_FIRESTAFF": {
+    "en": "Novice's Fire Staff",
+    "es": "Bastón de Fuego"
+  },
+  "2H_FIRESTAFF": {
+    "en": "Adept's Great Fire Staff",
+    "es": "2M Bastón de Fuego"
+  },
+  "2H_INFERNOSTAFF": {
+    "en": "Adept's Infernal Staff",
+    "es": "2M Bastón Infernal"
+  },
+  "MAIN_FIRESTAFF_KEEPER": {
+    "en": "Adept's Wildfire Staff",
+    "es": "Bastón de Fuego del Guardián"
+  },
+  "2H_FIRESTAFF_HELL": {
+    "en": "Adept's Brimstone Staff",
+    "es": "2M Bastón de Fuego Infernal"
+  },
+  "2H_INFERNOSTAFF_MORGANA": {
+    "en": "Adept's Blazing Staff",
+    "es": "2M Bastón Infernal de Morgana"
+  },
+  "2H_FIRE_RINGPAIR_AVALON": {
+    "en": "Adept's Dawnsong",
+    "es": "2M Anillos de Fuego Avaloniano"
+  },
+  "MAIN_FIRESTAFF_CRYSTAL": {
+    "en": "Adept's Flamewalker Staff",
+    "es": "Bastón de Fuego de Cristal"
+  },
+  "MAIN_FROSTSTAFF": {
+    "en": "Journeyman's Frost Staff",
+    "es": "Bastón de Escarcha"
+  },
+  "2H_FROSTSTAFF": {
+    "en": "Adept's Great Frost Staff",
+    "es": "2M Bastón de Escarcha"
+  },
+  "2H_GLACIALSTAFF": {
+    "en": "Adept's Glacial Staff",
+    "es": "2M Bastón Glacial"
+  },
+  "MAIN_FROSTSTAFF_KEEPER": {
+    "en": "Adept's Hoarfrost Staff",
+    "es": "Bastón de Escarcha del Guardián"
+  },
+  "2H_ICEGAUNTLETS_HELL": {
+    "en": "Adept's Icicle Staff",
+    "es": "2M Guanteletes de Hielo Infernal"
+  },
+  "2H_ICECRYSTAL_UNDEAD": {
+    "en": "Adept's Permafrost Prism",
+    "es": "2M Cristal de Hielo de No-muerto"
+  },
+  "MAIN_FROSTSTAFF_AVALON": {
+    "en": "Adept's Chillhowl",
+    "es": "Bastón de Escarcha Avaloniano"
+  },
+  "2H_FROSTSTAFF_CRYSTAL": {
+    "en": "Adept's Arctic Staff",
+    "es": "2M Bastón de Escarcha de Cristal"
+  },
+  "MAIN_ARCANESTAFF": {
+    "en": "Journeyman's Arcane Staff",
+    "es": "Bastón Arcano"
+  },
+  "2H_ARCANESTAFF": {
+    "en": "Adept's Great Arcane Staff",
+    "es": "2M Bastón Arcano"
+  },
+  "2H_ENIGMATICSTAFF": {
+    "en": "Adept's Enigmatic Staff",
+    "es": "2M Bastón Enigmático"
+  },
+  "MAIN_ARCANESTAFF_UNDEAD": {
+    "en": "Adept's Witchwork Staff",
+    "es": "Bastón Arcano de No-muerto"
+  },
+  "2H_ARCANESTAFF_HELL": {
+    "en": "Adept's Occult Staff",
+    "es": "2M Bastón Arcano Infernal"
+  },
+  "2H_ENIGMATICORB_MORGANA": {
+    "en": "Adept's Malevolent Locus",
+    "es": "2M Orbe Enigmático de Morgana"
+  },
+  "2H_ARCANE_RINGPAIR_AVALON": {
+    "en": "Adept's Evensong",
+    "es": "2M Anillos Arcanos Avaloniano"
+  },
+  "2H_ARCANESTAFF_CRYSTAL": {
+    "en": "Adept's Astral Staff",
+    "es": "2M Bastón Arcano de Cristal"
+  },
+  "MAIN_HOLYSTAFF": {
+    "en": "Journeyman's Holy Staff",
+    "es": "Bastón Sagrado"
+  },
+  "2H_HOLYSTAFF": {
+    "en": "Adept's Great Holy Staff",
+    "es": "2M Bastón Sagrado"
+  },
+  "2H_DIVINESTAFF": {
+    "en": "Adept's Divine Staff",
+    "es": "2M Bastón Divino"
+  },
+  "MAIN_HOLYSTAFF_MORGANA": {
+    "en": "Adept's Lifetouch Staff",
+    "es": "Bastón Sagrado de Morgana"
+  },
+  "2H_HOLYSTAFF_HELL": {
+    "en": "Adept's Fallen Staff",
+    "es": "2M Bastón Sagrado Infernal"
+  },
+  "2H_HOLYSTAFF_UNDEAD": {
+    "en": "Adept's Redemption Staff",
+    "es": "2M Bastón Sagrado de No-muerto"
+  },
+  "MAIN_HOLYSTAFF_AVALON": {
+    "en": "Adept's Hallowfall",
+    "es": "Bastón Sagrado Avaloniano"
+  },
+  "2H_HOLYSTAFF_CRYSTAL": {
+    "en": "Adept's Exalted Staff",
+    "es": "2M Bastón Sagrado de Cristal"
+  },
+  "MAIN_NATURESTAFF": {
+    "en": "Journeyman's Nature Staff",
+    "es": "Bastón de Naturaleza"
+  },
+  "2H_NATURESTAFF": {
+    "en": "Adept's Great Nature Staff",
+    "es": "2M Bastón de Naturaleza"
+  },
+  "2H_WILDSTAFF": {
+    "en": "Adept's Wild Staff",
+    "es": "2M Bastón Salvaje"
+  },
+  "MAIN_NATURESTAFF_KEEPER": {
+    "en": "Adept's Druidic Staff",
+    "es": "Bastón de Naturaleza del Guardián"
+  },
+  "2H_NATURESTAFF_HELL": {
+    "en": "Adept's Blight Staff",
+    "es": "2M Bastón de Naturaleza Infernal"
+  },
+  "2H_NATURESTAFF_KEEPER": {
+    "en": "Adept's Rampant Staff",
+    "es": "2M Bastón de Naturaleza del Guardián"
+  },
+  "MAIN_NATURESTAFF_AVALON": {
+    "en": "Adept's Ironroot Staff",
+    "es": "Bastón de Naturaleza Avaloniano"
+  },
+  "MAIN_NATURESTAFF_CRYSTAL": {
+    "en": "Adept's Forgebark Staff",
+    "es": "Bastón de Naturaleza de Cristal"
+  },
+  "MAIN_DAGGER": {
+    "en": "Journeyman's Dagger",
+    "es": "Daga"
+  },
+  "2H_DAGGERPAIR": {
+    "en": "Adept's Dagger Pair",
+    "es": "2M Par de Dagas"
+  },
+  "2H_CLAWPAIR": {
+    "en": "Adept's Claws",
+    "es": "2M Garras Gemelas"
+  },
+  "MAIN_RAPIER_MORGANA": {
+    "en": "Adept's Bloodletter",
+    "es": "Estoque de Morgana"
+  },
+  "MAIN_DAGGER_HELL": {
+    "en": "Adept's Demonfang",
+    "es": "Daga Infernal"
+  },
+  "2H_IRONGAUNTLETS_HELL": {
+    "en": "Adept's Black Hands",
+    "es": "2M Guanteletes de Hierro Infernal"
+  },
+  "2H_DUALSICKLE_UNDEAD": {
+    "en": "Adept's Deathgivers",
+    "es": "2M Hoz Gemelas de No-muerto"
+  },
+  "2H_DAGGER_KATAR_AVALON": {
+    "en": "Adept's Bridled Fury",
+    "es": "2M Daga Katar"
+  },
+  "2H_DAGGERPAIR_CRYSTAL": {
+    "en": "Adept's Twin Slayers",
+    "es": "2M Par de Dagas de Cristal"
+  },
+  "MAIN_SPEAR": {
+    "en": "Journeyman's Spear",
+    "es": "Lanza"
+  },
+  "2H_SPEAR": {
+    "en": "Adept's Pike",
+    "es": "2M Lanza"
+  },
+  "2H_GLAIVE": {
+    "en": "Adept's Glaive",
+    "es": "2M Glaive"
+  },
+  "MAIN_SPEAR_KEEPER": {
+    "en": "Adept's Heron Spear",
+    "es": "Lanza del Guardián"
+  },
+  "2H_HARPOON_HELL": {
+    "en": "Adept's Spirithunter",
+    "es": "2M Arpón Infernal"
+  },
+  "2H_TRIDENT_UNDEAD": {
+    "en": "Adept's Trinity Spear",
+    "es": "2M Tridente de No-muerto"
+  },
+  "MAIN_SPEAR_LANCE_AVALON": {
+    "en": "Adept's Daybreaker",
+    "es": "Lanza Lanza"
+  },
+  "2H_GLAIVE_CRYSTAL": {
+    "en": "Adept's Rift Glaive",
+    "es": "2M Glaive de Cristal"
+  },
+  "MAIN_AXE": {
+    "en": "Journeyman's Battleaxe",
+    "es": "Hacha"
+  },
+  "2H_AXE": {
+    "en": "Adept's Greataxe",
+    "es": "2M Hacha"
+  },
+  "2H_HALBERD": {
+    "en": "Adept's Halberd",
+    "es": "2M Alabarda"
+  },
+  "2H_HALBERD_MORGANA": {
+    "en": "Adept's Carrioncaller",
+    "es": "2M Alabarda de Morgana"
+  },
+  "2H_SCYTHE_HELL": {
+    "en": "Adept's Infernal Scythe",
+    "es": "2M Guadaña Infernal"
+  },
+  "2H_DUALAXE_KEEPER": {
+    "en": "Adept's Bear Paws",
+    "es": "2M Hachas Gemelas del Guardián"
+  },
+  "2H_AXE_AVALON": {
+    "en": "Adept's Realmbreaker",
+    "es": "2M Hacha Avaloniano"
+  },
+  "2H_SCYTHE_CRYSTAL": {
+    "en": "Adept's Crystal Reaper",
+    "es": "2M Guadaña de Cristal"
+  },
+  "MAIN_SWORD": {
+    "en": "Beginner's Broadsword",
+    "es": "Espada"
+  },
+  "2H_CLAYMORE": {
+    "en": "Adept's Claymore",
+    "es": "2M Mandoble"
+  },
+  "2H_DUALSWORD": {
+    "en": "Adept's Dual Swords",
+    "es": "2M Espadas Gemelas"
+  },
+  "MAIN_SCIMITAR_MORGANA": {
+    "en": "Adept's Clarent Blade",
+    "es": "Cimitarra de Morgana"
+  },
+  "2H_CLEAVER_HELL": {
+    "en": "Adept's Carving Sword",
+    "es": "2M Hacha Cortante Infernal"
+  },
+  "2H_DUALSCIMITAR_UNDEAD": {
+    "en": "Adept's Galatine Pair",
+    "es": "2M Cimitarras Gemelas de No-muerto"
+  },
+  "2H_CLAYMORE_AVALON": {
+    "en": "Adept's Kingmaker",
+    "es": "2M Mandoble Avaloniano"
+  },
+  "MAIN_SWORD_CRYSTAL": {
+    "en": "Adept's Infinity Blade",
+    "es": "Espada de Cristal"
+  },
+  "2H_QUARTERSTAFF": {
+    "en": "Journeyman's Quarterstaff",
+    "es": "2M Bastón Largo"
+  },
+  "2H_IRONCLADEDSTAFF": {
+    "en": "Adept's Iron-clad Staff",
+    "es": "2M Bastón Acorazado"
+  },
+  "2H_DOUBLEBLADEDSTAFF": {
+    "en": "Adept's Double Bladed Staff",
+    "es": "2M Bastón Doble Filo"
+  },
+  "2H_COMBATSTAFF_MORGANA": {
+    "en": "Adept's Black Monk Staff",
+    "es": "2M Bastón de Combate de Morgana"
+  },
+  "2H_TWINSCYTHE_HELL": {
+    "en": "Adept's Soulscythe",
+    "es": "2M Guadañas Gemelas Infernal"
+  },
+  "2H_ROCKSTAFF_KEEPER": {
+    "en": "Adept's Staff of Balance",
+    "es": "2M Bastón de Roca del Guardián"
+  },
+  "2H_QUARTERSTAFF_AVALON": {
+    "en": "Adept's Grailseeker",
+    "es": "2M Bastón Largo Avaloniano"
+  },
+  "2H_DOUBLEBLADEDSTAFF_CRYSTAL": {
+    "en": "Adept's Phantom Twinblade",
+    "es": "2M Bastón Doble Filo de Cristal"
+  },
+  "MAIN_HAMMER": {
+    "en": "Journeyman's Hammer",
+    "es": "Martillo"
+  },
+  "2H_POLEHAMMER": {
+    "en": "Adept's Polehammer",
+    "es": "2M Martillo de Asta"
+  },
+  "2H_HAMMER": {
+    "en": "Adept's Great Hammer",
+    "es": "2M Martillo"
+  },
+  "2H_HAMMER_UNDEAD": {
+    "en": "Adept's Tombhammer",
+    "es": "2M Martillo de No-muerto"
+  },
+  "2H_DUALHAMMER_HELL": {
+    "en": "Adept's Forge Hammers",
+    "es": "2M Martillos Gemelos Infernal"
+  },
+  "2H_RAM_KEEPER": {
+    "en": "Adept's Grovekeeper",
+    "es": "2M Ariete del Guardián"
+  },
+  "2H_HAMMER_AVALON": {
+    "en": "Adept's Hand of Justice",
+    "es": "2M Martillo Avaloniano"
+  },
+  "2H_HAMMER_CRYSTAL": {
+    "en": "Adept's Truebolt Hammer",
+    "es": "2M Martillo de Cristal"
+  },
+  "MAIN_MACE": {
+    "en": "Journeyman's Mace",
+    "es": "Maza"
+  },
+  "2H_MACE": {
+    "en": "Adept's Heavy Mace",
+    "es": "2M Maza"
+  },
+  "2H_FLAIL": {
+    "en": "Adept's Morning Star",
+    "es": "2M Mangual"
+  },
+  "MAIN_ROCKMACE_KEEPER": {
+    "en": "Adept's Bedrock Mace",
+    "es": "Maza de Roca del Guardián"
+  },
+  "MAIN_MACE_HELL": {
+    "en": "Adept's Incubus Mace",
+    "es": "Maza Infernal"
+  },
+  "2H_MACE_MORGANA": {
+    "en": "Adept's Camlann Mace",
+    "es": "2M Maza de Morgana"
+  },
+  "2H_DUALMACE_AVALON": {
+    "en": "Adept's Oathkeepers",
+    "es": "2M Mazas Gemelas Avaloniano"
+  },
+  "MAIN_MACE_CRYSTAL": {
+    "en": "Adept's Dreadstorm Monarch",
+    "es": "Maza de Cristal"
+  },
+  "2H_KNUCKLES_SET1": {
+    "en": "Journeyman's Brawler Gloves",
+    "es": "2M Nudilleras  SET1"
+  },
+  "2H_KNUCKLES_SET2": {
+    "en": "Adept's Battle Bracers",
+    "es": "2M Nudilleras  SET2"
+  },
+  "2H_KNUCKLES_SET3": {
+    "en": "Adept's Spiked Gauntlets",
+    "es": "2M Nudilleras  SET3"
+  },
+  "2H_KNUCKLES_KEEPER": {
+    "en": "Adept's Ursine Maulers",
+    "es": "2M Nudilleras del Guardián"
+  },
+  "2H_KNUCKLES_HELL": {
+    "en": "Adept's Hellfire Hands",
+    "es": "2M Nudilleras Infernal"
+  },
+  "2H_KNUCKLES_MORGANA": {
+    "en": "Adept's Ravenstrike Cestus",
+    "es": "2M Nudilleras de Morgana"
+  },
+  "2H_KNUCKLES_AVALON": {
+    "en": "Adept's Fists of Avalon",
+    "es": "2M Nudilleras Avaloniano"
+  },
+  "2H_KNUCKLES_CRYSTAL": {
+    "en": "Adept's Forcepulse Bracers",
+    "es": "2M Nudilleras de Cristal"
+  },
+  "2H_SHAPESHIFTER_SET1": {
+    "en": "Journeyman's Prowling Staff",
+    "es": "2M Cambiaformas  SET1"
+  },
+  "2H_SHAPESHIFTER_SET2": {
+    "en": "Adept's Rootbound Staff",
+    "es": "2M Cambiaformas  SET2"
+  },
+  "2H_SHAPESHIFTER_SET3": {
+    "en": "Adept's Primal Staff",
+    "es": "2M Cambiaformas  SET3"
+  },
+  "2H_SHAPESHIFTER_MORGANA": {
+    "en": "Adept's Bloodmoon Staff",
+    "es": "2M Cambiaformas de Morgana"
+  },
+  "2H_SHAPESHIFTER_HELL": {
+    "en": "Adept's Hellspawn Staff",
+    "es": "2M Cambiaformas Infernal"
+  },
+  "2H_SHAPESHIFTER_KEEPER": {
+    "en": "Adept's Earthrune Staff",
+    "es": "2M Cambiaformas del Guardián"
+  },
+  "2H_SHAPESHIFTER_AVALON": {
+    "en": "Adept's Lightcaller",
+    "es": "2M Cambiaformas Avaloniano"
+  },
+  "2H_SHAPESHIFTER_CRYSTAL": {
+    "en": "Adept's Stillgaze Staff",
+    "es": "2M Cambiaformas de Cristal"
+  },
+  "OFF_SHIELD": {
+    "en": "Beginner's Shield",
+    "es": "Escudo"
+  },
+  "OFF_TOWERSHIELD_UNDEAD": {
+    "en": "Adept's Sarcophagus",
+    "es": "Escudo de Torre de No-muerto"
+  },
+  "OFF_SHIELD_HELL": {
+    "en": "Adept's Caitiff Shield",
+    "es": "Escudo Infernal"
+  },
+  "OFF_SPIKEDSHIELD_MORGANA": {
+    "en": "Adept's Facebreaker",
+    "es": "Escudo con Pinchos de Morgana"
+  },
+  "OFF_SHIELD_AVALON": {
+    "en": "Adept's Astral Aegis",
+    "es": "Escudo Avaloniano"
+  },
+  "OFF_SHIELD_CRYSTAL": {
+    "en": "Adept's Unbreakable Ward",
+    "es": "Escudo de Cristal"
+  },
+  "OFF_BOOK": {
+    "en": "Novice's Tome of Spells",
+    "es": "Tomo"
+  },
+  "OFF_ORB_MORGANA": {
+    "en": "Adept's Eye of Secrets",
+    "es": "Orbe de Morgana"
+  },
+  "OFF_DEMONSKULL_HELL": {
+    "en": "Adept's Muisak",
+    "es": "Cráneo Demonio Infernal"
+  },
+  "OFF_TOTEM_KEEPER": {
+    "en": "Adept's Taproot",
+    "es": "Tótem del Guardián"
+  },
+  "OFF_CENSER_AVALON": {
+    "en": "Adept's Celestial Censer",
+    "es": "Incensario Avaloniano"
+  },
+  "OFF_TOME_CRYSTAL": {
+    "en": "Adept's Timelocked Grimoire",
+    "es": "Grimorio de Cristal"
+  },
+  "OFF_TORCH": {
+    "en": "Journeyman's Torch",
+    "es": "Antorcha"
+  },
+  "OFF_HORN_KEEPER": {
+    "en": "Adept's Mistcaller",
+    "es": "Cuerno del Guardián"
+  },
+  "OFF_TALISMAN_AVALON": {
+    "en": "Adept's Sacred Scepter",
+    "es": "Talismán Avaloniano"
+  },
+  "OFF_LAMP_UNDEAD": {
+    "en": "Adept's Cryptcandle",
+    "es": "LAMP UNDEAD"
+  },
+  "OFF_JESTERCANE_HELL": {
+    "en": "Adept's Leering Cane",
+    "es": "Bastón Bufón Infernal"
+  },
+  "OFF_TORCH_CRYSTAL": {
+    "en": "Adept's Blueflame Torch",
+    "es": "Antorcha de Cristal"
+  },
+  "HEAD_PLATE_SET1": {
+    "en": "Novice's Soldier Helmet",
+    "es": "Casco Novato"
+  },
+  "HEAD_PLATE_SET2": {
+    "en": "Adept's Knight Helmet",
+    "es": "Casco Caballero"
+  },
+  "HEAD_PLATE_SET3": {
+    "en": "Adept's Guardian Helmet",
+    "es": "Casco Guardián"
+  },
+  "HEAD_PLATE_UNDEAD": {
+    "en": "Adept's Graveguard Helmet",
+    "es": "Casco Guardatumbas"
+  },
+  "HEAD_PLATE_HELL": {
+    "en": "Adept's Demon Helmet",
+    "es": "Casco Demonio"
+  },
+  "HEAD_PLATE_KEEPER": {
+    "en": "Adept's Judicator Helmet",
+    "es": "Casco Juez"
+  },
+  "HEAD_PLATE_FEY": {
+    "en": "Adept's Duskweaver Helmet",
+    "es": "Casco Tejedor del Crepúsculo"
+  },
+  "HEAD_PLATE_AVALON": {
+    "en": "Adept's Helmet of Valor",
+    "es": "Casco de Valor"
+  },
+  "HEAD_LEATHER_SET1": {
+    "en": "Beginner's Mercenary Hood",
+    "es": "Capucha Novato"
+  },
+  "HEAD_LEATHER_SET2": {
+    "en": "Adept's Hunter Hood",
+    "es": "Capucha Caballero"
+  },
+  "HEAD_LEATHER_SET3": {
+    "en": "Adept's Assassin Hood",
+    "es": "Capucha Guardián"
+  },
+  "HEAD_LEATHER_MORGANA": {
+    "en": "Adept's Stalker Hood",
+    "es": "Capucha Morgana"
+  },
+  "HEAD_LEATHER_HELL": {
+    "en": "Adept's Hellion Hood",
+    "es": "Capucha Demonio"
+  },
+  "HEAD_LEATHER_UNDEAD": {
+    "en": "Adept's Specter Hood",
+    "es": "Capucha Guardatumbas"
+  },
+  "HEAD_LEATHER_FEY": {
+    "en": "Adept's Mistwalker Hood",
+    "es": "Capucha Tejedor del Crepúsculo"
+  },
+  "HEAD_LEATHER_AVALON": {
+    "en": "Adept's Hood of Tenacity",
+    "es": "Capucha de Valor"
+  },
+  "HEAD_LEATHER_DRAGON": {
+    "en": "Adept's Dragonslayer Hood",
+    "es": "Capucha Dragón"
+  },
+  "HEAD_CLOTH_SET1": {
+    "en": "Novice's Scholar Cowl",
+    "es": "Capucha Novato"
+  },
+  "HEAD_CLOTH_SET2": {
+    "en": "Adept's Cleric Cowl",
+    "es": "Capucha Caballero"
+  },
+  "HEAD_CLOTH_SET3": {
+    "en": "Adept's Mage Cowl",
+    "es": "Capucha Guardián"
+  },
+  "HEAD_CLOTH_KEEPER": {
+    "en": "Adept's Druid Cowl",
+    "es": "Capucha Juez"
+  },
+  "HEAD_CLOTH_HELL": {
+    "en": "Adept's Fiend Cowl",
+    "es": "Capucha Demonio"
+  },
+  "HEAD_CLOTH_MORGANA": {
+    "en": "Adept's Cultist Cowl",
+    "es": "Capucha Morgana"
+  },
+  "HEAD_CLOTH_FEY": {
+    "en": "Adept's Feyscale Hat",
+    "es": "Capucha Tejedor del Crepúsculo"
+  },
+  "HEAD_CLOTH_AVALON": {
+    "en": "Adept's Cowl of Purity",
+    "es": "Capucha de Valor"
+  },
+  "HEAD_CLOTH_ROYAL": {
+    "en": "Adept's Royal Cowl",
+    "es": "Capucha Real"
+  },
+  "HEAD_LEATHER_ROYAL": {
+    "en": "Adept's Royal Hood",
+    "es": "Capucha Real"
+  },
+  "HEAD_PLATE_ROYAL": {
+    "en": "Adept's Royal Helmet",
+    "es": "Casco Real"
+  },
+  "HEAD_GATHERER_FIBER": {
+    "en": "Adept's Harvester Cap",
+    "es": "Casco GATHERER FIBER"
+  },
+  "HEAD_GATHERER_HIDE": {
+    "en": "Adept's Skinner Cap",
+    "es": "Casco GATHERER HIDE"
+  },
+  "HEAD_GATHERER_ORE": {
+    "en": "Adept's Miner Cap",
+    "es": "Casco GATHERER ORE"
+  },
+  "HEAD_GATHERER_ROCK": {
+    "en": "Adept's Quarrier Cap",
+    "es": "Casco GATHERER ROCK"
+  },
+  "HEAD_GATHERER_WOOD": {
+    "en": "Adept's Lumberjack Cap",
+    "es": "Casco GATHERER WOOD"
+  },
+  "HEAD_GATHERER_FISH": {
+    "en": "Adept's Fisherman Cap",
+    "es": "Casco GATHERER FISH"
+  },
+  "HEAD_PLATE_PROTOTYPE": {
+    "en": "Dragonknight Helmet",
+    "es": "Casco Prototipo"
+  },
+  "ARMOR_PLATE_SET1": {
+    "en": "Novice's Soldier Armor",
+    "es": "Armadura Placa Novato"
+  },
+  "ARMOR_PLATE_SET2": {
+    "en": "Adept's Knight Armor",
+    "es": "Armadura Placa Caballero"
+  },
+  "ARMOR_PLATE_SET3": {
+    "en": "Adept's Guardian Armor",
+    "es": "Armadura Placa Guardián"
+  },
+  "ARMOR_PLATE_UNDEAD": {
+    "en": "Adept's Graveguard Armor",
+    "es": "Armadura Placa Guardatumbas"
+  },
+  "ARMOR_PLATE_HELL": {
+    "en": "Adept's Demon Armor",
+    "es": "Armadura Placa Demonio"
+  },
+  "ARMOR_PLATE_KEEPER": {
+    "en": "Adept's Judicator Armor",
+    "es": "Armadura Placa Juez"
+  },
+  "ARMOR_PLATE_FEY": {
+    "en": "Adept's Duskweaver Armor",
+    "es": "Armadura Placa Tejedor del Crepúsculo"
+  },
+  "ARMOR_PLATE_AVALON": {
+    "en": "Adept's Armor of Valor",
+    "es": "Armadura Placa de Valor"
+  },
+  "ARMOR_LEATHER_SET1": {
+    "en": "Beginner's Mercenary Jacket",
+    "es": "Armadura Cuero Mercenario"
+  },
+  "ARMOR_LEATHER_SET2": {
+    "en": "Adept's Hunter Jacket",
+    "es": "Armadura Cuero Cazador"
+  },
+  "ARMOR_LEATHER_SET3": {
+    "en": "Adept's Assassin Jacket",
+    "es": "Armadura Cuero Asesino"
+  },
+  "ARMOR_LEATHER_MORGANA": {
+    "en": "Adept's Stalker Jacket",
+    "es": "Armadura Cuero Acechador"
+  },
+  "ARMOR_LEATHER_HELL": {
+    "en": "Adept's Hellion Jacket",
+    "es": "Armadura Cuero Infierno"
+  },
+  "ARMOR_LEATHER_UNDEAD": {
+    "en": "Adept's Specter Jacket",
+    "es": "Armadura Cuero Espectro"
+  },
+  "ARMOR_LEATHER_FEY": {
+    "en": "Adept's Mistwalker Jacket",
+    "es": "Armadura Cuero Caminante de la Niebla"
+  },
+  "ARMOR_LEATHER_AVALON": {
+    "en": "Adept's Jacket of Tenacity",
+    "es": "Armadura LEATHER AVALON"
+  },
+  "ARMOR_LEATHER_DRAGON": {
+    "en": "Adept's Dragonslayer Jacket",
+    "es": "Armadura LEATHER DRAGON"
+  },
+  "ARMOR_CLOTH_SET1": {
+    "en": "Novice's Scholar Robe",
+    "es": "Armadura Tela Novato"
+  },
+  "ARMOR_CLOTH_SET2": {
+    "en": "Adept's Cleric Robe",
+    "es": "Armadura Tela Erudito"
+  },
+  "ARMOR_CLOTH_SET3": {
+    "en": "Adept's Mage Robe",
+    "es": "Armadura Tela Erudito"
+  },
+  "ARMOR_CLOTH_KEEPER": {
+    "en": "Adept's Druid Robe",
+    "es": "Armadura Tela Druida"
+  },
+  "ARMOR_CLOTH_HELL": {
+    "en": "Adept's Fiend Robe",
+    "es": "Armadura Tela Demonio"
+  },
+  "ARMOR_CLOTH_MORGANA": {
+    "en": "Adept's Cultist Robe",
+    "es": "Armadura Tela Cultista"
+  },
+  "ARMOR_CLOTH_FEY": {
+    "en": "Adept's Feyscale Robe",
+    "es": "Armadura Tela Feérica"
+  },
+  "ARMOR_CLOTH_AVALON": {
+    "en": "Adept's Robe of Purity",
+    "es": "Armadura Tela Pureza"
+  },
+  "ARMOR_CLOTH_ROYAL": {
+    "en": "Adept's Royal Robe",
+    "es": "Armadura CLOTH ROYAL"
+  },
+  "ARMOR_LEATHER_ROYAL": {
+    "en": "Adept's Royal Jacket",
+    "es": "Armadura LEATHER ROYAL"
+  },
+  "ARMOR_PLATE_ROYAL": {
+    "en": "Adept's Royal Armor",
+    "es": "Armadura PLATE ROYAL"
+  },
+  "ARMOR_GATHERER_FIBER": {
+    "en": "Adept's Harvester Garb",
+    "es": "Armadura GATHERER FIBER"
+  },
+  "ARMOR_GATHERER_HIDE": {
+    "en": "Adept's Skinner Garb",
+    "es": "Armadura GATHERER HIDE"
+  },
+  "ARMOR_GATHERER_ORE": {
+    "en": "Adept's Miner Garb",
+    "es": "Armadura GATHERER ORE"
+  },
+  "ARMOR_GATHERER_ROCK": {
+    "en": "Adept's Quarrier Garb",
+    "es": "Armadura GATHERER ROCK"
+  },
+  "ARMOR_GATHERER_WOOD": {
+    "en": "Adept's Lumberjack Garb",
+    "es": "Armadura GATHERER WOOD"
+  },
+  "ARMOR_GATHERER_FISH": {
+    "en": "Adept's Fisherman Garb",
+    "es": "Armadura GATHERER FISH"
+  },
+  "ARMOR_PLATE_PROTOTYPE": {
+    "en": "Dragonknight Armor",
+    "es": "Armadura PLATE PROTOTYPE"
+  },
+  "SHOES_PLATE_SET1": {
+    "en": "Novice's Soldier Boots",
+    "es": "Botas Novato"
+  },
+  "SHOES_PLATE_SET2": {
+    "en": "Adept's Knight Boots",
+    "es": "Botas Caballero"
+  },
+  "SHOES_PLATE_SET3": {
+    "en": "Adept's Guardian Boots",
+    "es": "Botas Guardián"
+  },
+  "SHOES_PLATE_UNDEAD": {
+    "en": "Adept's Graveguard Boots",
+    "es": "Botas Guardatumbas"
+  },
+  "SHOES_PLATE_HELL": {
+    "en": "Adept's Demon Boots",
+    "es": "Botas Demonio"
+  },
+  "SHOES_PLATE_KEEPER": {
+    "en": "Adept's Judicator Boots",
+    "es": "Botas Juez"
+  },
+  "SHOES_PLATE_FEY": {
+    "en": "Adept's Duskweaver Boots",
+    "es": "Botas Tejedor del Crepúsculo"
+  },
+  "SHOES_PLATE_AVALON": {
+    "en": "Adept's Boots of Valor",
+    "es": "Botas de Valor"
+  },
+  "SHOES_LEATHER_SET1": {
+    "en": "Beginner's Mercenary Shoes",
+    "es": "Botas Novato"
+  },
+  "SHOES_LEATHER_SET2": {
+    "en": "Adept's Hunter Shoes",
+    "es": "Botas Caballero"
+  },
+  "SHOES_LEATHER_SET3": {
+    "en": "Adept's Assassin Shoes",
+    "es": "Botas Guardián"
+  },
+  "SHOES_LEATHER_MORGANA": {
+    "en": "Adept's Stalker Shoes",
+    "es": "Botas Morgana"
+  },
+  "SHOES_LEATHER_HELL": {
+    "en": "Adept's Hellion Shoes",
+    "es": "Botas Demonio"
+  },
+  "SHOES_LEATHER_UNDEAD": {
+    "en": "Adept's Specter Shoes",
+    "es": "Botas Guardatumbas"
+  },
+  "SHOES_LEATHER_FEY": {
+    "en": "Adept's Mistwalker Shoes",
+    "es": "Botas Tejedor del Crepúsculo"
+  },
+  "SHOES_LEATHER_AVALON": {
+    "en": "Adept's Shoes of Tenacity",
+    "es": "Botas de Valor"
+  },
+  "SHOES_LEATHER_DRAGON": {
+    "en": "Adept's Dragonslayer Shoes",
+    "es": "Botas Dragón"
+  },
+  "SHOES_CLOTH_SET1": {
+    "en": "Novice's Scholar Sandals",
+    "es": "Sandalias Novato"
+  },
+  "SHOES_CLOTH_SET2": {
+    "en": "Adept's Cleric Sandals",
+    "es": "Sandalias Caballero"
+  },
+  "SHOES_CLOTH_SET3": {
+    "en": "Adept's Mage Sandals",
+    "es": "Sandalias Guardián"
+  },
+  "SHOES_CLOTH_KEEPER": {
+    "en": "Adept's Druid Sandals",
+    "es": "Sandalias Juez"
+  },
+  "SHOES_CLOTH_HELL": {
+    "en": "Adept's Fiend Sandals",
+    "es": "Sandalias Demonio"
+  },
+  "SHOES_CLOTH_MORGANA": {
+    "en": "Adept's Cultist Sandals",
+    "es": "Sandalias Morgana"
+  },
+  "SHOES_CLOTH_FEY": {
+    "en": "Adept's Feyscale Sandals",
+    "es": "Sandalias Tejedor del Crepúsculo"
+  },
+  "SHOES_CLOTH_AVALON": {
+    "en": "Adept's Sandals of Purity",
+    "es": "Sandalias de Valor"
+  },
+  "SHOES_CLOTH_ROYAL": {
+    "en": "Adept's Royal Sandals",
+    "es": "Sandalias Real"
+  },
+  "SHOES_LEATHER_ROYAL": {
+    "en": "Adept's Royal Shoes",
+    "es": "Botas Real"
+  },
+  "SHOES_PLATE_ROYAL": {
+    "en": "Adept's Royal Boots",
+    "es": "Botas Real"
+  },
+  "SHOES_GATHERER_FIBER": {
+    "en": "Adept's Harvester Workboots",
+    "es": "Botas Recolector Fibra"
+  },
+  "SHOES_GATHERER_HIDE": {
+    "en": "Adept's Skinner Workboots",
+    "es": "Botas Desollador"
+  },
+  "SHOES_GATHERER_ORE": {
+    "en": "Adept's Miner Workboots",
+    "es": "Botas Minero"
+  },
+  "SHOES_GATHERER_ROCK": {
+    "en": "Adept's Quarrier Workboots",
+    "es": "Botas Minero"
+  },
+  "SHOES_GATHERER_WOOD": {
+    "en": "Adept's Lumberjack Workboots",
+    "es": "Botas Leñador"
+  },
+  "SHOES_GATHERER_FISH": {
+    "en": "Adept's Fisherman Workboots",
+    "es": "Botas Pescador"
+  },
+  "SHOES_PLATE_PROTOTYPE": {
+    "en": "Dragonknight Boots",
+    "es": "Botas Prototipo"
+  },
+  "CAPEITEM_FW_BRIDGEWATCH": {
+    "en": "Adept's Bridgewatch Cape",
+    "es": "Capa Puente Vigía"
+  },
+  "CAPEITEM_FW_FORTSTERLING": {
+    "en": "Adept's Fort Sterling Cape",
+    "es": "Capa Fort Sterling"
+  },
+  "CAPEITEM_FW_LYMHURST": {
+    "en": "Adept's Lymhurst Cape",
+    "es": "Capa Lymhurst"
+  },
+  "CAPEITEM_FW_MARTLOCK": {
+    "en": "Adept's Martlock Cape",
+    "es": "Capa Martlock"
+  },
+  "CAPEITEM_FW_THETFORD": {
+    "en": "Adept's Thetford Cape",
+    "es": "Capa Thetford"
+  },
+  "CAPEITEM_FW_CAERLEON": {
+    "en": "Adept's Caerleon Cape",
+    "es": "Capa Caerleon"
+  },
+  "CAPEITEM_FW_BRECILIEN": {
+    "en": "Adept's Brecilien Cape",
+    "es": "Capa Brecilien"
+  },
+  "CAPEITEM_AVALON": {
+    "en": "Adept's Avalonian Cape",
+    "es": "Capa Avaloniana"
+  },
+  "CAPEITEM_SMUGGLER": {
+    "en": "Adept's Smuggler Cape",
+    "es": "Capa Contrabandista"
+  },
+  "CAPEITEM_HERETIC": {
+    "en": "Adept's Heretic Cape",
+    "es": "Capa Hereje"
+  },
+  "CAPEITEM_UNDEAD": {
+    "en": "Adept's Undead Cape",
+    "es": "Capa No-muerto"
+  },
+  "CAPEITEM_KEEPER": {
+    "en": "Adept's Keeper Cape",
+    "es": "Capa Guardián"
+  },
+  "CAPEITEM_MORGANA": {
+    "en": "Adept's Morgana Cape",
+    "es": "Capa Morgana"
+  },
+  "CAPEITEM_DEMON": {
+    "en": "Adept's Demon Cape",
+    "es": "Capa Demonio"
+  },
+  "CAPEITEM_FW_BRIDGEWATCH_BP": {
+    "en": "Adept's Bridgewatch Crest",
+    "es": "Capa Puente Vigía"
+  },
+  "CAPEITEM_FW_FORTSTERLING_BP": {
+    "en": "Adept's Fort Sterling Crest",
+    "es": "Capa Fort Sterling"
+  },
+  "CAPEITEM_FW_LYMHURST_BP": {
+    "en": "Adept's Lymhurst Crest",
+    "es": "Capa Lymhurst"
+  },
+  "CAPEITEM_FW_MARTLOCK_BP": {
+    "en": "Adept's Martlock Crest",
+    "es": "Capa Martlock"
+  },
+  "CAPEITEM_FW_THETFORD_BP": {
+    "en": "Adept's Thetford Crest",
+    "es": "Capa Thetford"
+  },
+  "CAPEITEM_FW_CAERLEON_BP": {
+    "en": "Adept's Caerleon Crest",
+    "es": "Capa Caerleon"
+  },
+  "CAPEITEM_SMUGGLER_BP": {
+    "en": "Adept's Smuggler Crest",
+    "es": "Capa Contrabandista"
+  },
+  "CAPEITEM_FW_BRECILIEN_BP": {
+    "en": "Adept's Brecilien Crest",
+    "es": "Capa Brecilien"
+  },
+  "CAPEITEM_AVALON_BP": {
+    "en": "Adept's Avalonian Crest",
+    "es": "Capa Avaloniana"
+  },
+  "CAPEITEM_HERETIC_BP": {
+    "en": "Adept's Heretic Crest",
+    "es": "Capa Hereje"
+  },
+  "CAPEITEM_UNDEAD_BP": {
+    "en": "Adept's Undead Crest",
+    "es": "Capa No-muerto"
+  },
+  "CAPEITEM_KEEPER_BP": {
+    "en": "Adept's Keeper Crest",
+    "es": "Capa Guardián"
+  },
+  "CAPEITEM_MORGANA_BP": {
+    "en": "Adept's Morgana Crest",
+    "es": "Capa Morgana"
+  },
+  "CAPEITEM_DEMON_BP": {
+    "en": "Adept's Demon Crest",
+    "es": "Capa Demonio"
+  },
+  "MEAL_GRILLEDFISH": {
+    "en": "Grilled Fish",
+    "es": "Pescado a la Parrilla"
+  },
+  "MEAL_SEAWEEDSALAD": {
+    "en": "Seaweed Salad",
+    "es": "Ensalada de Algas"
+  },
+  "MEAL_SOUP": {
+    "en": "Carrot Soup",
+    "es": "Sopa"
+  },
+  "MEAL_SOUP_FISH": {
+    "en": "Greenmoor Clam Soup",
+    "es": "Sopa de Pescado"
+  },
+  "MEAL_SALAD": {
+    "en": "Bean Salad",
+    "es": "Ensalada"
+  },
+  "MEAL_SALAD_FISH": {
+    "en": "Shallowshore Squid Salad",
+    "es": "Ensalada de Pescado"
+  },
+  "MEAL_PIE": {
+    "en": "Chicken Pie",
+    "es": "Pastel"
+  },
+  "MEAL_PIE_FISH": {
+    "en": "Upland Coldeye Pie",
+    "es": "Pastel de Pescado"
+  },
+  "MEAL_OMELETTE": {
+    "en": "Chicken Omelette",
+    "es": "Tortilla de Pollo"
+  },
+  "MEAL_OMELETTE_FISH": {
+    "en": "Lowriver Crab Omelette",
+    "es": "Tortilla de Cangrejo"
+  },
+  "MEAL_OMELETTE_AVALON": {
+    "en": "Avalonian Chicken Omelette",
+    "es": "Tortilla Avaloniana"
+  },
+  "MEAL_OMELETTE_DRAGONAREA": {
+    "en": "Carefree Leyfin Omelette",
+    "es": "Tortilla Leyfin"
+  },
+  "MEAL_STEW": {
+    "en": "Goat Stew",
+    "es": "Estofado"
+  },
+  "MEAL_STEW_FISH": {
+    "en": "Greenriver Eel Stew",
+    "es": "Estofado de Pescado"
+  },
+  "MEAL_STEW_AVALON": {
+    "en": "Avalonian Goat Stew",
+    "es": "Comida: STEW AVALON"
+  },
+  "MEAL_SANDWICH": {
+    "en": "Goat Sandwich",
+    "es": "Comida: SANDWICH"
+  },
+  "MEAL_SANDWICH_FISH": {
+    "en": "Stonestream Lurcher Sandwich",
+    "es": "Comida: SANDWICH FISH"
+  },
+  "MEAL_SANDWICH_AVALON": {
+    "en": "Avalonian Goat Sandwich",
+    "es": "Comida: SANDWICH AVALON"
+  },
+  "MEAL_ROAST": {
+    "en": "Roast Chicken",
+    "es": "Asado"
+  },
+  "MEAL_ROAST_FISH": {
+    "en": "Roasted Whitefog Snapper",
+    "es": "Asado de Pescado"
+  },
+  "MEAL_SPECIAL_FOOD_DRAKE_EGG": {
+    "en": "Drake Egg Biscuits",
+    "es": "Huevo de Draco"
+  },
+  "POTION_HEAL": {
+    "en": "Minor Healing Potion",
+    "es": "Poción de Curación"
+  },
+  "POTION_ENERGY": {
+    "en": "Minor Energy Potion",
+    "es": "Poción de Energía"
+  },
+  "POTION_REVIVE": {
+    "en": "Minor Gigantify Potion",
+    "es": "Poción de Revivir"
+  },
+  "POTION_STONESKIN": {
+    "en": "Minor Resistance Potion",
+    "es": "Poción de Piel de Piedra"
+  },
+  "POTION_SLOWFIELD": {
+    "en": "Minor Sticky Potion",
+    "es": "Poción de Campo Lento"
+  },
+  "POTION_COOLDOWN": {
+    "en": "Minor Poison Potion",
+    "es": "Poción de Enfriamiento"
+  },
+  "POTION_CLEANSE": {
+    "en": "Invisibility Potion",
+    "es": "Poción de Limpieza"
+  },
+  "POTION_MOB_RESET": {
+    "en": "Minor Calming Potion",
+    "es": "Poción de Reinicio Mobs"
+  },
+  "POTION_CLEANSE2": {
+    "en": "Minor Cleansing Potion",
+    "es": "Poción de Limpieza Menor"
+  },
+  "POTION_ACID": {
+    "en": "Minor Acid Potion",
+    "es": "Poción de Ácido"
+  },
+  "POTION_BERSERK": {
+    "en": "Minor Berserk Potion",
+    "es": "Poción de Furia"
+  },
+  "POTION_LAVA": {
+    "en": "Minor Hellfire Potion",
+    "es": "Poción: LAVA"
+  },
+  "POTION_GATHER": {
+    "en": "Minor Gathering Potion",
+    "es": "Poción: GATHER"
+  },
+  "POTION_TORNADO": {
+    "en": "Minor Tornado in a Bottle",
+    "es": "Poción: TORNADO"
+  },
+  "POTION_LIFEWARD": {
+    "en": "Minor Lifeward Potion",
+    "es": "Poción: LIFEWARD"
+  }
+}

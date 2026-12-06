@@ -1,0 +1,2419 @@
+{
+"trabajos": [
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/P/PASSIVE_ARMOR_CASTER_ARCANESTAFF.png",
+"id": "PASSIVE_ARMOR_CASTER_ARCANESTAFF",
+"sprite": "PASSIVEEFFECT_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/P/PASSIVE_ATTACKBUFF_ARCANESTAFF.png",
+"id": "PASSIVE_ATTACKBUFF_ARCANESTAFF",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/P/PASSIVE_ENERGYCHANCE_ARCANESTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_ARCANESTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/P/PASSIVE_SILENCECHANCE.png",
+"id": "PASSIVE_SILENCECHANCE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/Q/ARCANE_CHAIN_MISSILE.png",
+"id": "ARCANE_CHAIN_MISSILE",
+"sprite": "CHAIN_MISSILE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/Q/MAGICSHOCK.png",
+"id": "MAGICSHOCK",
+"sprite": "NOVA_ARCANE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/Q/SHIELDFRIENDLY.png",
+"id": "SHIELDFRIENDLY",
+"sprite": "ARCANE_PROTECTION"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/W/CLEANSESPEED2.png",
+"id": "CLEANSESPEED2",
+"sprite": "MOTIVATING_CLEANSE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/W/EMPOWERBEAM.png",
+"id": "EMPOWERBEAM",
+"sprite": "BEAM_ARCANE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/W/ENIGMA_BLADE.png",
+"id": "ENIGMA_BLADE",
+"sprite": "ENIGMA_BLADE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/W/FRAZZLE2.png",
+"id": "FRAZZLE2",
+"sprite": "MAGICPROJECTILE_ARCANE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/W/MIMIC.png",
+"id": "MIMIC",
+"sprite": "MIMIC"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ARCANESTAFF/E/TIME_FREEZE.png",
+"id": "TIME_FREEZE",
+"sprite": "TIME_FREEZE"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ARCANESTAFF_CRYSTAL/E/STARFALL_DOT.png",
+"id": "STARFALL_DOT",
+"sprite": "STARFALL_DOT"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ARCANESTAFF_HELL/E/ARCANECORRIDOR.png",
+"id": "ARCANECORRIDOR",
+"sprite": "TIME_CORRIDOR"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ARCANE_RINGPAIR_AVALON/E/ARCANE_METEOR.png",
+"id": "ARCANE_METEOR",
+"sprite": "ARCANE_METEOR"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ENIGMATICORB_MORGANA/E/VOID.png",
+"id": "VOID",
+"sprite": "THE_VOID"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/2H_ENIGMATICSTAFF/E/INVULNERABILITY.png",
+"id": "INVULNERABILITY",
+"sprite": "PROTECTIVE_BEAM"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/MAIN_ARCANESTAFF/E/ARCANEORB2.png",
+"id": "ARCANEORB2",
+"sprite": "ARCANE_ORB_2"
+},
+{
+"ruta": "iconos/habilidades/arma_arcanestaff/_por_arma/MAIN_ARCANESTAFF_UNDEAD/E/BLACKHOLE.png",
+"id": "BLACKHOLE",
+"sprite": "BLACKHOLE"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/P/PASSIVE_ARMORCHANCE_AXE.png",
+"id": "PASSIVE_ARMORCHANCE_AXE",
+"sprite": "PASSIVEEFFECT_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/P/PASSIVE_BLEEDCHANCE.png",
+"id": "PASSIVE_BLEEDCHANCE",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/P/PASSIVE_HEALTHCHANCE_AXE.png",
+"id": "PASSIVE_HEALTHCHANCE_AXE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/P/PASSIVE_SPELLPOWER_CHANCE_AXE.png",
+"id": "PASSIVE_SPELLPOWER_CHANCE_AXE",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/Q/RENDINGCOMBO.png",
+"id": "RENDINGCOMBO",
+"sprite": "RENDING_COMBO_1"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/Q/RENDINGSPIN.png",
+"id": "RENDINGSPIN",
+"sprite": "CLEAVE_SWORD"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/Q/RENDINGSTRIKE.png",
+"id": "RENDINGSTRIKE",
+"sprite": "AXE_DOT"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/W/AXEBOOST.png",
+"id": "AXEBOOST",
+"sprite": "STRENGTH"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/W/AXESMASH.png",
+"id": "AXESMASH",
+"sprite": "HEAVY_AXE"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/W/AXE_CHARGE.png",
+"id": "AXE_CHARGE",
+"sprite": "DASH_BUFF"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/W/BLADE_AURA.png",
+"id": "BLADE_AURA",
+"sprite": "ENFEEBLEBLADES"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/W/INNERBLEEDING.png",
+"id": "INNERBLEEDING",
+"sprite": "BLEED"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_AXE/E/AXEWHIRLWIND2.png",
+"id": "AXEWHIRLWIND2",
+"sprite": "WHIRLWIND"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_AXE_AVALON/E/LETHAL_CLEAVER.png",
+"id": "LETHAL_CLEAVER",
+"sprite": "LETHAL_CLEAVE"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_DUALAXE_KEEPER/E/DUALAXE_CRAWLER.png",
+"id": "DUALAXE_CRAWLER",
+"sprite": "RAZOR_CUT"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_HALBERD/E/RENDINGSWING.png",
+"id": "RENDINGSWING",
+"sprite": "AXE_DOT"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_HALBERD_MORGANA/E/SHOCKWAVE.png",
+"id": "SHOCKWAVE",
+"sprite": "WHIRLWIND"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_SCYTHE_CRYSTAL/E/CRYSTAL_SCYTHE_DASH_ZONE.png",
+"id": "CRYSTAL_SCYTHE_DASH_ZONE",
+"sprite": "CRYSTAL_REAP"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/2H_SCYTHE_HELL/E/SCYTHESWING.png",
+"id": "SCYTHESWING",
+"sprite": "BLOODY_REAP"
+},
+{
+"ruta": "iconos/habilidades/arma_axe/_por_arma/MAIN_AXE/E/AXETHROW.png",
+"id": "AXETHROW",
+"sprite": "BLOOD_BANDIT"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/P/PASSIVE_AASPEEDCHANCE_BOW.png",
+"id": "PASSIVE_AASPEEDCHANCE_BOW",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/P/PASSIVE_ARMOR_PIERCE_STACK.png",
+"id": "PASSIVE_ARMOR_PIERCE_STACK",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/P/PASSIVE_ENERGYCHANCE_BOW.png",
+"id": "PASSIVE_ENERGYCHANCE_BOW",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/P/PASSIVE_SLOWPOISON.png",
+"id": "PASSIVE_SLOWPOISON",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/Q/DEADLYSHOT.png",
+"id": "DEADLYSHOT",
+"sprite": "ARROW_AIMED"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/Q/MULTISHOT2.png",
+"id": "MULTISHOT2",
+"sprite": "ARROW_CONE"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/Q/POISONARROW.png",
+"id": "POISONARROW",
+"sprite": "POISONED_ARROW"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/W/BURNINGARROWS.png",
+"id": "BURNINGARROWS",
+"sprite": "ARROW_EXPLOSION"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/W/GROUNDARROW.png",
+"id": "GROUNDARROW",
+"sprite": "RAY_OF_LIGHT"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/W/JUMPSHOT2.png",
+"id": "JUMPSHOT2",
+"sprite": "BACKFLIP"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/W/SPEEDSHOT2.png",
+"id": "SPEEDSHOT2",
+"sprite": "ARROW"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_BOW/E/SPEEDARCHER_KITE.png",
+"id": "SPEEDARCHER_KITE",
+"sprite": "BUFF_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_BOW_AVALON/E/HAWK_SHOT_MULTI1.png",
+"id": "HAWK_SHOT_MULTI1",
+"sprite": "HAWK_SHOT"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_BOW_CRYSTAL/E/AIR_RAID.png",
+"id": "AIR_RAID",
+"sprite": "AIR_RAID"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_BOW_HELL/E/HELL_ARROW.png",
+"id": "HELL_ARROW",
+"sprite": "ARROW_MAGIC"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_BOW_KEEPER/E/LIGHTNING_ARROW.png",
+"id": "LIGHTNING_ARROW",
+"sprite": "RAGING_STORM"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_LONGBOW/E/ARROWRAIN.png",
+"id": "ARROWRAIN",
+"sprite": "VOLLEY"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_LONGBOW_UNDEAD/E/UNDEADARROWS.png",
+"id": "UNDEADARROWS",
+"sprite": "UNDEAD_ARROWS"
+},
+{
+"ruta": "iconos/habilidades/arma_bow/_por_arma/2H_WARBOW/E/SKILLSHOT_STUN.png",
+"id": "SKILLSHOT_STUN",
+"sprite": "MAGIC_ARROW"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/P/PASSIVE_CD_RESET_Q.png",
+"id": "PASSIVE_CD_RESET_Q",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/P/PASSIVE_ENERGYCHANCE_CROSSBOW.png",
+"id": "PASSIVE_ENERGYCHANCE_CROSSBOW",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/P/PASSIVE_KNOCKBACKCHANCE.png",
+"id": "PASSIVE_KNOCKBACKCHANCE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/P/PASSIVE_SPELLPOWER_CASTER_CROSSBOW.png",
+"id": "PASSIVE_SPELLPOWER_CASTER_CROSSBOW",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/Q/AUTOFIRE2.png",
+"id": "AUTOFIRE2",
+"sprite": "BOLT_DMG"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/Q/BOLTSHOT.png",
+"id": "BOLTSHOT",
+"sprite": "MAGICPROJECTILE_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/W/ACID_BOMB.png",
+"id": "ACID_BOMB",
+"sprite": ""
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/W/CALTROPS.png",
+"id": "CALTROPS",
+"sprite": "CALTROPS"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/W/KNOCKBACKSHOT2.png",
+"id": "KNOCKBACKSHOT2",
+"sprite": "ARROW_MAGIC"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/W/SILENCINGBOLT.png",
+"id": "SILENCINGBOLT",
+"sprite": "SILENCE"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/W/SUNDERSHOT.png",
+"id": "SUNDERSHOT",
+"sprite": "RANGED_INTERRUPT"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_CROSSBOW/E/SNIPESHOT_CROSSBOW.png",
+"id": "SNIPESHOT_CROSSBOW",
+"sprite": "CROSSHAIR"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_CROSSBOWLARGE/E/CROSSBOW_ARMORPIERCER.png",
+"id": "CROSSBOW_ARMORPIERCER",
+"sprite": "SWEEPING_BOLT"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_CROSSBOWLARGE_MORGANA/E/CROSSBOW_CONE_ULTIMATE.png",
+"id": "CROSSBOW_CONE_ULTIMATE",
+"sprite": "ARROW_MULTISHOT"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_CROSSBOW_CANNON_AVALON/E/CROSSBOW_DIVINE_SHOT.png",
+"id": "CROSSBOW_DIVINE_SHOT",
+"sprite": "DIVINE_SHOT"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_DUALCROSSBOW_CRYSTAL/E/CRYSTALXBOW.png",
+"id": "CRYSTALXBOW",
+"sprite": "CRYSTALXBOW"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_DUALCROSSBOW_HELL/E/DUAL_RAPIDFIRE.png",
+"id": "DUAL_RAPIDFIRE",
+"sprite": "ARROW_SPLIT"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/2H_REPEATINGCROSSBOW_UNDEAD/E/GROUNDMINE.png",
+"id": "GROUNDMINE",
+"sprite": "EXPLOSIVE_MINE"
+},
+{
+"ruta": "iconos/habilidades/arma_crossbow/_por_arma/MAIN_1HCROSSBOW/E/EXPLODING_SHOT.png",
+"id": "EXPLODING_SHOT",
+"sprite": "EXPLODING_SHOT"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/P/PASSIVE_CURSE.png",
+"id": "PASSIVE_CURSE",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/P/PASSIVE_ENERGYCHANCE_CURSEDSTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_CURSEDSTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/P/PASSIVE_MOVESPEED_CHANCE_CURSEDSTAFF.png",
+"id": "PASSIVE_MOVESPEED_CHANCE_CURSEDSTAFF",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/P/PASSIVE_SPELLPOWER_CASTER_CURSEDSTAFF.png",
+"id": "PASSIVE_SPELLPOWER_CASTER_CURSEDSTAFF",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/Q/CURSEBLADE.png",
+"id": "CURSEBLADE",
+"sprite": "CURSED_SICKLE"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/Q/CURSEDOT.png",
+"id": "CURSEDOT",
+"sprite": "VILE_CURSE"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/Q/CURSED_SPLAT.png",
+"id": "CURSED_SPLAT",
+"sprite": "CURSED_AREA"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/W/ARMORPIERCER.png",
+"id": "ARMORPIERCER",
+"sprite": "ARMOR_PIERCER"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/W/CURSEDBEAM.png",
+"id": "CURSEDBEAM",
+"sprite": "CURSED_BEAM"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/W/CURSEDHANDS_STACKUP.png",
+"id": "CURSEDHANDS_STACKUP",
+"sprite": "BARRIER_DEMONIC"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/W/CURSENOVA.png",
+"id": "CURSENOVA",
+"sprite": "DESECRATE"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/W/DARKMATTER.png",
+"id": "DARKMATTER",
+"sprite": "DARK_MATTER"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/2H_CURSEDSTAFF/E/AREAOFDECAY.png",
+"id": "AREAOFDECAY",
+"sprite": "AREA_OF_DECAY"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/2H_CURSEDSTAFF_MORGANA/E/CURSEULTIMATE.png",
+"id": "CURSEULTIMATE",
+"sprite": "CATACLYSM"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/2H_DEMONICSTAFF/E/CURSED_WALL.png",
+"id": "CURSED_WALL",
+"sprite": "ANGUISHED_SOUL"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/2H_SKULLORB_HELL/E/SKULLCURSE.png",
+"id": "SKULLCURSE",
+"sprite": "HAUNTING_SCREAMS"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/MAIN_CURSEDSTAFF/E/DEATHCURSE2.png",
+"id": "DEATHCURSE2",
+"sprite": "COUPDEGRACE"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/MAIN_CURSEDSTAFF_AVALON/E/DYNAMIC_CURSE.png",
+"id": "DYNAMIC_CURSE",
+"sprite": "INNER_SHADOW"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/MAIN_CURSEDSTAFF_CRYSTAL/E/CURSE_SKELETON_BARF_FDHR.png",
+"id": "CURSE_SKELETON_BARF_FDHR",
+"sprite": "CURSE_SKELETON_BARF_FDHR"
+},
+{
+"ruta": "iconos/habilidades/arma_cursestaff/_por_arma/MAIN_CURSEDSTAFF_UNDEAD/E/ENFEEBLEBLADES.png",
+"id": "ENFEEBLEBLADES",
+"sprite": "ENFEEBLEBLADES"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/P/PASSIVE_AASPEEDCHANCE_DAGGER.png",
+"id": "PASSIVE_AASPEEDCHANCE_DAGGER",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/P/PASSIVE_BLEEDCHANCE.png",
+"id": "PASSIVE_BLEEDCHANCE",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/P/PASSIVE_HEALTHCHANCE_DAGGER.png",
+"id": "PASSIVE_HEALTHCHANCE_DAGGER",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/P/PASSIVE_SPELLPOWER_CHANCE_DAGGER.png",
+"id": "PASSIVE_SPELLPOWER_CHANCE_DAGGER",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/Q/ASSASSINSPIRIT.png",
+"id": "ASSASSINSPIRIT",
+"sprite": "ASSASSIN_SPIRIT"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/Q/QDASH.png",
+"id": "QDASH",
+"sprite": "DEADLY_SWIPE"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/Q/SUNDERARMOR2.png",
+"id": "SUNDERARMOR2",
+"sprite": "SUNDER_ARMOR"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/W/CHAINDASH.png",
+"id": "CHAINDASH",
+"sprite": "CHAIN_SLASH"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/W/DEEPCUTS.png",
+"id": "DEEPCUTS",
+"sprite": "FORBIDDEN_STAB"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/W/GROUNDDASH.png",
+"id": "GROUNDDASH",
+"sprite": "DASH_DAGGER"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/W/SKILLSHOT_TELEPORT.png",
+"id": "SKILLSHOT_TELEPORT",
+"sprite": "DAGGER_THROW"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/W/THROWINGBLADES.png",
+"id": "THROWINGBLADES",
+"sprite": "THROWING_BLADES"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/2H_CLAWPAIR/E/DISEMBOWEL.png",
+"id": "DISEMBOWEL",
+"sprite": "DISEMBOWEL"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/2H_DAGGERPAIR/E/EXECUTEDAGGER.png",
+"id": "EXECUTEDAGGER",
+"sprite": "SLIT_THROAT"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/2H_DAGGERPAIR_CRYSTAL/E/CRYSTAL_DAGGER_BLADE_RING.png",
+"id": "CRYSTAL_DAGGER_BLADE_RING",
+"sprite": "CRYSTAL_DAGGER_BLADE_RING"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/2H_DAGGER_KATAR_AVALON/E/BACK_SLASH.png",
+"id": "BACK_SLASH",
+"sprite": "BACKSLASH"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/2H_DUALSICKLE_UNDEAD/E/GHOSTSTRIKE.png",
+"id": "GHOSTSTRIKE",
+"sprite": "UNDEADAURA"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/MAIN_DAGGER/E/BLOODTHIRSTYBLADE.png",
+"id": "BLOODTHIRSTYBLADE",
+"sprite": "BLOODTHIRSTYBLADE"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/MAIN_DAGGER_HELL/E/BLOOD_BLADE.png",
+"id": "BLOOD_BLADE",
+"sprite": "BLOOD_BLADE"
+},
+{
+"ruta": "iconos/habilidades/arma_dagger/_por_arma/MAIN_RAPIER_MORGANA/E/RAPIERSTAB.png",
+"id": "RAPIERSTAB",
+"sprite": "LUNGING_STABS"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/P/PASSIVE_BURN.png",
+"id": "PASSIVE_BURN",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/P/PASSIVE_CASTINGSPEED_CHANCE_FIRESTAFF.png",
+"id": "PASSIVE_CASTINGSPEED_CHANCE_FIRESTAFF",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/P/PASSIVE_ENERGYCHANCE_FIRESTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_FIRESTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/P/PASSIVE_SPELLPOWER_CASTER_FIRESTAFF.png",
+"id": "PASSIVE_SPELLPOWER_CASTER_FIRESTAFF",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/Q/FIRESTAFFBOLT2.png",
+"id": "FIRESTAFFBOLT2",
+"sprite": "MAGICPROJECTILE_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/Q/FIRESTAFFBOLT_AOE.png",
+"id": "FIRESTAFFBOLT_AOE",
+"sprite": "AOE_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/Q/SEARING_FLAME.png",
+"id": "SEARING_FLAME",
+"sprite": "SEARING_FLAME"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/W/FIREARTILLERY.png",
+"id": "FIREARTILLERY",
+"sprite": "FIRE_ARTILLERY"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/W/FIRECONE.png",
+"id": "FIRECONE",
+"sprite": "FLAMECONE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/W/FIRESTAFFIGNITE2_SPREAD.png",
+"id": "FIRESTAFFIGNITE2_SPREAD",
+"sprite": "IGNITE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/W/FIREWALL.png",
+"id": "FIREWALL",
+"sprite": "INCINERATE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/W/SKILLSHOT_FIREBALL.png",
+"id": "SKILLSHOT_FIREBALL",
+"sprite": "FIRE_WAVE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/2H_FIRESTAFF/E/FLAMEPILLAR.png",
+"id": "FLAMEPILLAR",
+"sprite": "RANGED_AOE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/2H_FIRESTAFF_HELL/E/METEOR.png",
+"id": "METEOR",
+"sprite": "METEOR_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/2H_FIRE_RINGPAIR_AVALON/E/FIREPHOENIX.png",
+"id": "FIREPHOENIX",
+"sprite": "PHOENIX"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/2H_INFERNOSTAFF/E/HUMAN_TORCH.png",
+"id": "HUMAN_TORCH",
+"sprite": "CONTAGIOUS_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/2H_INFERNOSTAFF_MORGANA/E/FLAMETORNADO.png",
+"id": "FLAMETORNADO",
+"sprite": "FLAME_TORNADO"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/MAIN_FIRESTAFF/E/PYROBLAST_SKILLSHOT.png",
+"id": "PYROBLAST_SKILLSHOT",
+"sprite": "FIRE_BALL"
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/MAIN_FIRESTAFF_CRYSTAL/E/FLAMEDASH.png",
+"id": "FLAMEDASH",
+"sprite": ""
+},
+{
+"ruta": "iconos/habilidades/arma_firestaff/_por_arma/MAIN_FIRESTAFF_KEEPER/E/MAGMASPHERE.png",
+"id": "MAGMASPHERE",
+"sprite": "MAGMA_SPHERE"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/P/PASSIVE_CASTINGSPEED_CHANCE_FROSTSTAFF.png",
+"id": "PASSIVE_CASTINGSPEED_CHANCE_FROSTSTAFF",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/P/PASSIVE_ENERGYCHANCE_FROSTSTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_FROSTSTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/P/PASSIVE_FROST.png",
+"id": "PASSIVE_FROST",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/P/PASSIVE_SPELLPOWER_CASTER_FROSTSTAFF.png",
+"id": "PASSIVE_SPELLPOWER_CASTER_FROSTSTAFF",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/Q/FROST_BITE.png",
+"id": "FROST_BITE",
+"sprite": "FROSTBITE"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/Q/ICESHARD.png",
+"id": "ICESHARD",
+"sprite": "ICE_SHARD"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/Q/SHATTER_Q.png",
+"id": "SHATTER_Q",
+"sprite": "FROST_NOVA"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/W/FROSTBEAM.png",
+"id": "FROSTBEAM",
+"sprite": "FROSTBEAM"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/W/FROSTBOMB_CASTSLOW.png",
+"id": "FROSTBOMB_CASTSLOW",
+"sprite": "NOVA_FROST"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/W/FROSTNOVA.png",
+"id": "FROSTNOVA",
+"sprite": "FROSTNOVA"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/W/FROST_LANCE.png",
+"id": "FROST_LANCE",
+"sprite": "HOARFROST"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/W/ICE_SCULPTURE.png",
+"id": "ICE_SCULPTURE",
+"sprite": "ICESCULPTURE"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/2H_FROSTSTAFF/E/HAIL_MULTI_1.png",
+"id": "HAIL_MULTI_1",
+"sprite": "HAIL_FROST"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/2H_FROSTSTAFF_CRYSTAL/E/FROST_TARGETED_CHANNEL.png",
+"id": "FROST_TARGETED_CHANNEL",
+"sprite": "GLACIAL_VOLLEY"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/2H_GLACIALSTAFF/E/ICESTORM2.png",
+"id": "ICESTORM2",
+"sprite": "ICESTORM"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/2H_ICECRYSTAL_UNDEAD/E/FROST_ULTIMATE.png",
+"id": "FROST_ULTIMATE",
+"sprite": "ICE_CRYSTAL"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/2H_ICEGAUNTLETS_HELL/E/GLACIALFIELD.png",
+"id": "GLACIALFIELD",
+"sprite": "FROZENHELL"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/MAIN_FROSTSTAFF/E/FREEZINGWIND.png",
+"id": "FREEZINGWIND",
+"sprite": "CONE_FROST"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/MAIN_FROSTSTAFF_AVALON/E/FROZEN_CRYSTAL.png",
+"id": "FROZEN_CRYSTAL",
+"sprite": "FROZEN_CRYSTAL"
+},
+{
+"ruta": "iconos/habilidades/arma_froststaff/_por_arma/MAIN_FROSTSTAFF_KEEPER/E/ICEROCK_EXPLODE.png",
+"id": "ICEROCK_EXPLODE",
+"sprite": "AVALANCHE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/P/PASSIVE_CCDURATION_CHANCE_HAMMER.png",
+"id": "PASSIVE_CCDURATION_CHANCE_HAMMER",
+"sprite": "PASSIVE_REINFORCE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/P/PASSIVE_ENERGYCHANCE_HAMMER.png",
+"id": "PASSIVE_ENERGYCHANCE_HAMMER",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/P/PASSIVE_HEALTHCHANCE_HAMMER.png",
+"id": "PASSIVE_HEALTHCHANCE_HAMMER",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/P/PASSIVE_STUNCHANCE.png",
+"id": "PASSIVE_STUNCHANCE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/Q/HAMMER_SHOVE.png",
+"id": "HAMMER_SHOVE",
+"sprite": "SHOVE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/Q/IRONBREAKER.png",
+"id": "IRONBREAKER",
+"sprite": "SUNDER_ARMOR"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/Q/THREATENINGSTRIKE_HAMMER.png",
+"id": "THREATENINGSTRIKE_HAMMER",
+"sprite": "THREATENING_STRIKE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/W/CHARGESLOWAE.png",
+"id": "CHARGESLOWAE",
+"sprite": "POUNCE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/W/GEYSER.png",
+"id": "GEYSER",
+"sprite": "EMPOWERMENT"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/W/HAMMER_TREMOR.png",
+"id": "HAMMER_TREMOR",
+"sprite": "SEISMIC_TREMOR"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/W/KNOCKOUT.png",
+"id": "KNOCKOUT",
+"sprite": "MEZZ"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/W/TAR_RING.png",
+"id": "TAR_RING",
+"sprite": "MOUNTSPELL_BIGCLEAVE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_DUALHAMMER_HELL/E/GIANTSTEPS.png",
+"id": "GIANTSTEPS",
+"sprite": "GIANTSTEPS"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_HAMMER/E/HAMMERTACKLE.png",
+"id": "HAMMERTACKLE",
+"sprite": "HAMMERTACKLE"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_HAMMER_AVALON/E/SPINNING_SMASH.png",
+"id": "SPINNING_SMASH",
+"sprite": "SPINNING_SMASH"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_HAMMER_CRYSTAL/E/CRYSTALWAVE.png",
+"id": "CRYSTALWAVE",
+"sprite": ""
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_HAMMER_UNDEAD/E/UNDEADHAND.png",
+"id": "UNDEADHAND",
+"sprite": "UNDEAD_GRASP"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_POLEHAMMER/E/GROUNDBREAKER2.png",
+"id": "GROUNDBREAKER2",
+"sprite": "GROUNDBREAKER"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/2H_RAM_KEEPER/E/RAM_CHARGE.png",
+"id": "RAM_CHARGE",
+"sprite": "GROUND_POUND"
+},
+{
+"ruta": "iconos/habilidades/arma_hammer/_por_arma/MAIN_HAMMER/E/HAMMERWHIRLWIND2.png",
+"id": "HAMMERWHIRLWIND2",
+"sprite": "WHIRLWIND_HAMMER"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/P/PASSIVE_ENERGYCHANCE_HOLYSTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_HOLYSTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/P/PASSIVE_HEALPOWERCHANCE.png",
+"id": "PASSIVE_HEALPOWERCHANCE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/P/PASSIVE_HOLY_ASCENDED.png",
+"id": "PASSIVE_HOLY_ASCENDED",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/P/PASSIVE_KNOCKBACK_CASTER_HOLYSTAFF.png",
+"id": "PASSIVE_KNOCKBACK_CASTER_HOLYSTAFF",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/Q/GENEROUSHEAL.png",
+"id": "GENEROUSHEAL",
+"sprite": "HEAL_SELF_HOLY"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/Q/HOLYFLASH.png",
+"id": "HOLYFLASH",
+"sprite": "AOE_HOLY"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/Q/SMITE_AOE.png",
+"id": "SMITE_AOE",
+"sprite": "NOVA_HOLY"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/W/HEALINGBEAM.png",
+"id": "HEALINGBEAM",
+"sprite": "HOLY_BEAM"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/W/HOLYHOT.png",
+"id": "HOLYHOT",
+"sprite": "DESPERATEHOLYPRAYER"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/W/HOLYORB.png",
+"id": "HOLYORB",
+"sprite": "HOLY_ORB"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/W/PULSINGHEAL.png",
+"id": "PULSINGHEAL",
+"sprite": "HOLY_PULSE"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/W/RESURRECTION.png",
+"id": "RESURRECTION",
+"sprite": "RESURRECT_HOLY"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/2H_DIVINESTAFF/E/HOLYSHIELD.png",
+"id": "HOLYSHIELD",
+"sprite": "DIVINE_PROTECTION"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/2H_HOLYSTAFF/E/HOLYEXPLOSION.png",
+"id": "HOLYEXPLOSION",
+"sprite": "HOLY_EXPLOSION"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/2H_HOLYSTAFF_CRYSTAL/E/HOLY_DISPEL.png",
+"id": "HOLY_DISPEL",
+"sprite": "HOLY_DISPEL"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/2H_HOLYSTAFF_HELL/E/HOLY_ULTIMATE.png",
+"id": "HOLY_ULTIMATE",
+"sprite": "SALVATION"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/2H_HOLYSTAFF_UNDEAD/E/CELESTIAL_SPHERE.png",
+"id": "CELESTIAL_SPHERE",
+"sprite": "CELESTIAL_SPHERE"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/MAIN_HOLYSTAFF/E/HOLYDESPERATEPRAYER2.png",
+"id": "HOLYDESPERATEPRAYER2",
+"sprite": "DESPERATE_PRAYER"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/MAIN_HOLYSTAFF_AVALON/E/DIVINE_JUMP.png",
+"id": "DIVINE_JUMP",
+"sprite": "DIVINE_JUMP"
+},
+{
+"ruta": "iconos/habilidades/arma_holystaff/_por_arma/MAIN_HOLYSTAFF_MORGANA/E/HOLYTOUCH.png",
+"id": "HOLYTOUCH",
+"sprite": "HOLY_TOUCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/P/PASSIVE_KNUCKLE_BRAWLER_SPEED.png",
+"id": "PASSIVE_KNUCKLE_BRAWLER_SPEED",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/P/PASSIVE_KNUCKLE_COMBOBREAKER.png",
+"id": "PASSIVE_KNUCKLE_COMBOBREAKER",
+"sprite": "PASSIVE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/P/PASSIVE_KNUCKLE_RAGE.png",
+"id": "PASSIVE_KNUCKLE_RAGE",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/P/PASSIVE_KNUCKLE_RUSHDOWN.png",
+"id": "PASSIVE_KNUCKLE_RUSHDOWN",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/Q/CREATE_OPENING.png",
+"id": "CREATE_OPENING",
+"sprite": "KNUCKLES_CREATE_OPENING"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/Q/CROSSSTEP_ROUNDHOUSE.png",
+"id": "CROSSSTEP_ROUNDHOUSE",
+"sprite": "KNUCKLES_TRIPLE_COMBO_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/Q/DASHKICK.png",
+"id": "DASHKICK",
+"sprite": "KNUCKLES_DASHKICK"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/Q/SHOCKWAVE_PUNCH.png",
+"id": "SHOCKWAVE_PUNCH",
+"sprite": "KNUCKLES_SHOCKWAVE_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/W/BACKHAND_KNOCKBACK.png",
+"id": "BACKHAND_KNOCKBACK",
+"sprite": "KNUCKLES_BACKHAND_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/W/KNUCKLECOMBO.png",
+"id": "KNUCKLECOMBO",
+"sprite": "KNUCKLES_PUNCH_COMBO"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/W/KNUCKLE_COUNTER.png",
+"id": "KNUCKLE_COUNTER",
+"sprite": "KNUCKLES_COUNTER"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/W/TRIPLE_KICK.png",
+"id": "TRIPLE_KICK",
+"sprite": "KNUCKLES_TRIPLE_KICK"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/_por_arma/2H_KNUCKLES_AVALON/E/TRIPLECOMBO_DIVEKICK.png",
+"id": "TRIPLECOMBO_DIVEKICK",
+"sprite": "KNUCKLES_TRIPLE_COMBO_2"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/_por_arma/2H_KNUCKLES_CRYSTAL/E/CONEPUNCH2.png",
+"id": "CONEPUNCH2",
+"sprite": "CONEPUNCH2"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/_por_arma/2H_KNUCKLES_MORGANA/E/GROWING_PUNCH.png",
+"id": "GROWING_PUNCH",
+"sprite": "KNUCKLES_GROWING_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles/_por_arma/2H_KNUCKLES_SET2/E/DIVEPUNCH_RISE.png",
+"id": "DIVEPUNCH_RISE",
+"sprite": "KNUCKLES_DIVEKICK_RISE"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/P/PASSIVE_KNUCKLE_BRAWLER.png",
+"id": "PASSIVE_KNUCKLE_BRAWLER",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/P/PASSIVE_KNUCKLE_COMBOBREAKER.png",
+"id": "PASSIVE_KNUCKLE_COMBOBREAKER",
+"sprite": "PASSIVE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/P/PASSIVE_KNUCKLE_RAGE.png",
+"id": "PASSIVE_KNUCKLE_RAGE",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/P/PASSIVE_KNUCKLE_RUSHDOWN.png",
+"id": "PASSIVE_KNUCKLE_RUSHDOWN",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/Q/CREATE_OPENING.png",
+"id": "CREATE_OPENING",
+"sprite": "KNUCKLES_CREATE_OPENING"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/Q/CROSSSTEP_ROUNDHOUSE.png",
+"id": "CROSSSTEP_ROUNDHOUSE",
+"sprite": "KNUCKLES_TRIPLE_COMBO_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/Q/DASHKICK.png",
+"id": "DASHKICK",
+"sprite": "KNUCKLES_DASHKICK"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/Q/SHOCKWAVE_PUNCH.png",
+"id": "SHOCKWAVE_PUNCH",
+"sprite": "KNUCKLES_SHOCKWAVE_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/W/BACKHAND_KNOCKBACK.png",
+"id": "BACKHAND_KNOCKBACK",
+"sprite": "KNUCKLES_BACKHAND_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/W/KNUCKLECOMBO.png",
+"id": "KNUCKLECOMBO",
+"sprite": "KNUCKLES_PUNCH_COMBO"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/W/KNUCKLE_COUNTER.png",
+"id": "KNUCKLE_COUNTER",
+"sprite": "KNUCKLES_COUNTER"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/W/TRIPLE_KICK.png",
+"id": "TRIPLE_KICK",
+"sprite": "KNUCKLES_TRIPLE_KICK"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/_por_arma/2H_KNUCKLES_HELL/E/BOULDER_TOSS.png",
+"id": "BOULDER_TOSS",
+"sprite": "KNUCKLES_BOULDER_TOSS"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/_por_arma/2H_KNUCKLES_KEEPER/E/PUMMELING_STRIKES.png",
+"id": "PUMMELING_STRIKES",
+"sprite": "KNUCKLES_PUMMELING_STRIKES"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/_por_arma/2H_KNUCKLES_SET1/E/BLAZING_GEYSER.png",
+"id": "BLAZING_GEYSER",
+"sprite": "KNUCKLES_POWER_GEYSER"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_2/_por_arma/2H_KNUCKLES_SET3/E/IMPULSE_PUNCH.png",
+"id": "IMPULSE_PUNCH",
+"sprite": "KNUCKLES_IMPULSE_PUNCH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/P/PASSIVE_AASPEEDCHANCE_DAGGER.png",
+"id": "PASSIVE_AASPEEDCHANCE_DAGGER",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/P/PASSIVE_BLEEDCHANCE.png",
+"id": "PASSIVE_BLEEDCHANCE",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/P/PASSIVE_HEALTHCHANCE_DAGGER.png",
+"id": "PASSIVE_HEALTHCHANCE_DAGGER",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/P/PASSIVE_SPELLPOWER_CHANCE_DAGGER.png",
+"id": "PASSIVE_SPELLPOWER_CHANCE_DAGGER",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/Q/ASSASSINSPIRIT.png",
+"id": "ASSASSINSPIRIT",
+"sprite": "ASSASSIN_SPIRIT"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/Q/QDASH.png",
+"id": "QDASH",
+"sprite": "DEADLY_SWIPE"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/Q/SUNDERARMOR2.png",
+"id": "SUNDERARMOR2",
+"sprite": "SUNDER_ARMOR"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/W/CHAINDASH.png",
+"id": "CHAINDASH",
+"sprite": "CHAIN_SLASH"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/W/DEEPCUTS.png",
+"id": "DEEPCUTS",
+"sprite": "FORBIDDEN_STAB"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/W/GROUNDDASH.png",
+"id": "GROUNDDASH",
+"sprite": "DASH_DAGGER"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/W/SKILLSHOT_TELEPORT.png",
+"id": "SKILLSHOT_TELEPORT",
+"sprite": "DAGGER_THROW"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/W/THROWINGBLADES.png",
+"id": "THROWINGBLADES",
+"sprite": "THROWING_BLADES"
+},
+{
+"ruta": "iconos/habilidades/arma_knuckles_3/_por_arma/2H_IRONGAUNTLETS_HELL/E/PUNCHCOMBO.png",
+"id": "PUNCHCOMBO",
+"sprite": "BACKFLIP"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/P/PASSIVE_CCDURATION_CHANCE_MACE.png",
+"id": "PASSIVE_CCDURATION_CHANCE_MACE",
+"sprite": "PASSIVE_REINFORCE"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/P/PASSIVE_ENERGYCHANCE_MACE.png",
+"id": "PASSIVE_ENERGYCHANCE_MACE",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/P/PASSIVE_HEALTHCHANCE_MACE.png",
+"id": "PASSIVE_HEALTHCHANCE_MACE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/P/PASSIVE_STUNCHANCE.png",
+"id": "PASSIVE_STUNCHANCE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/Q/DEFENSIVESLAM.png",
+"id": "DEFENSIVESLAM",
+"sprite": "MACE_BUFF"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/Q/SACRED_GROUND.png",
+"id": "SACRED_GROUND",
+"sprite": "SILENCE"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/Q/THREATENINGSMASH.png",
+"id": "THREATENINGSMASH",
+"sprite": "MELEEWHIRLWIND"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/W/CHARGE_ROOT.png",
+"id": "CHARGE_ROOT",
+"sprite": "DASH_DEBUFF"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/W/GROUNDSHAKER.png",
+"id": "GROUNDSHAKER",
+"sprite": "GROUND_SHAKER"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/W/GUARDRUNE.png",
+"id": "GUARDRUNE",
+"sprite": "MAGICCIRCLE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/W/PBAOE_PULL.png",
+"id": "PBAOE_PULL",
+"sprite": "PULL_AOE"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/2H_DUALMACE_AVALON/E/BLESSED_MACES.png",
+"id": "BLESSED_MACES",
+"sprite": "BLESSED_MACES"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/2H_FLAIL/E/ROOTFIELD.png",
+"id": "ROOTFIELD",
+"sprite": "ROOT_PRISON"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/2H_MACE/E/SHRIEKMACE.png",
+"id": "SHRIEKMACE",
+"sprite": "BATTLE_HOWL"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/2H_MACE_MORGANA/E/VACUUMSLASH.png",
+"id": "VACUUMSLASH",
+"sprite": "VENDETTA"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/MAIN_MACE/E/MACELEAP.png",
+"id": "MACELEAP",
+"sprite": "JUMP_ATTACK"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/MAIN_MACE_CRYSTAL/E/MACE_CRYSTAL_FRAGMENT_STORM.png",
+"id": "MACE_CRYSTAL_FRAGMENT_STORM",
+"sprite": "MACE_CRYSTAL_FRAGMENT_STORM"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/MAIN_MACE_HELL/E/SHRINKINGSMASH.png",
+"id": "SHRINKINGSMASH",
+"sprite": "SHRINKING_CURSE"
+},
+{
+"ruta": "iconos/habilidades/arma_mace/_por_arma/MAIN_ROCKMACE_KEEPER/E/PRIMALSLAM.png",
+"id": "PRIMALSLAM",
+"sprite": "FORCE_OF_NATURE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/P/PASSIVE_ARMOR_CASTER_NATURESTAFF.png",
+"id": "PASSIVE_ARMOR_CASTER_NATURESTAFF",
+"sprite": "PASSIVEEFFECT_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/P/PASSIVE_ENERGYCHANCE_NATURESTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_NATURESTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/P/PASSIVE_HEALPOWERCHANCE.png",
+"id": "PASSIVE_HEALPOWERCHANCE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/P/PASSIVE_MOVESPEED_CHANCE_NATURESTAFF.png",
+"id": "PASSIVE_MOVESPEED_CHANCE_NATURESTAFF",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/Q/REJUVENATION.png",
+"id": "REJUVENATION",
+"sprite": "HEAL_HOT"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/Q/REJUVMUSHROOM_GRENADE.png",
+"id": "REJUVMUSHROOM_GRENADE",
+"sprite": "NATURE_HEALING_SPELL"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/Q/THORNSAREA.png",
+"id": "THORNSAREA",
+"sprite": "THORNSAREA"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/W/BRAMBLESEED.png",
+"id": "BRAMBLESEED",
+"sprite": "THORNS"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/W/CLEANSEHEAL.png",
+"id": "CLEANSEHEAL",
+"sprite": "CLEANSEHEAL"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/W/NATURERESILIENCE.png",
+"id": "NATURERESILIENCE",
+"sprite": "REJUVMUSHROOM"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/W/REANIMATE.png",
+"id": "REANIMATE",
+"sprite": "REANIMATE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/W/REJUVENATING_BREEZE.png",
+"id": "REJUVENATING_BREEZE",
+"sprite": "REJUVINATING_BREEZE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/2H_NATURESTAFF/E/BRIEROFLIFE.png",
+"id": "BRIEROFLIFE",
+"sprite": "BRIEROFLIFE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/2H_NATURESTAFF_HELL/E/ROTTENVINES.png",
+"id": "ROTTENVINES",
+"sprite": "RUTHLESS_NATURE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/2H_NATURESTAFF_KEEPER/E/SPIRITANIMAL.png",
+"id": "SPIRITANIMAL",
+"sprite": "SPIRIT_ANIMAL"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/2H_WILDSTAFF/E/WELLOFLIFE2.png",
+"id": "WELLOFLIFE2",
+"sprite": "MAGICCIRCLE_NATURE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/MAIN_NATURESTAFF/E/CIRCLEOFLIFE.png",
+"id": "CIRCLEOFLIFE",
+"sprite": "CIRCLEOFLIFE"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/MAIN_NATURESTAFF_AVALON/E/SOUL_LINK.png",
+"id": "SOUL_LINK",
+"sprite": "SOUL_LINK"
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/MAIN_NATURESTAFF_CRYSTAL/E/DUAL_NATURE.png",
+"id": "DUAL_NATURE",
+"sprite": ""
+},
+{
+"ruta": "iconos/habilidades/arma_naturestaff/_por_arma/MAIN_NATURESTAFF_KEEPER/E/NATURE_ULTIMATE_SINGLE.png",
+"id": "NATURE_ULTIMATE_SINGLE",
+"sprite": "SPIRITUALSEED"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/P/PASSIVE_CCDURATION_CHANCE_QUARTERSTAFF.png",
+"id": "PASSIVE_CCDURATION_CHANCE_QUARTERSTAFF",
+"sprite": "PASSIVE_REINFORCE"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/P/PASSIVE_ENERGYCHANCE_QUARTERSTAFF.png",
+"id": "PASSIVE_ENERGYCHANCE_QUARTERSTAFF",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/P/PASSIVE_HEALTHCHANCE_QUARTERSTAFF.png",
+"id": "PASSIVE_HEALTHCHANCE_QUARTERSTAFF",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/P/PASSIVE_STUNCHANCE_QUARTERSTAFF.png",
+"id": "PASSIVE_STUNCHANCE_QUARTERSTAFF",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/Q/CARTWHEEL.png",
+"id": "CARTWHEEL",
+"sprite": "CARTWHEEL"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/Q/CONCUSSIVEBLOW_MULTI_1.png",
+"id": "CONCUSSIVEBLOW_MULTI_1",
+"sprite": "STUN"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/Q/WHIRLING_STAFF.png",
+"id": "WHIRLING_STAFF",
+"sprite": "WHIRLING_STRIKES"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/W/LAUNCHER.png",
+"id": "LAUNCHER",
+"sprite": "KNOCKUP"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/W/QSTAFF_COMBO.png",
+"id": "QSTAFF_COMBO",
+"sprite": "QSTAFF_COMBO"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/W/QS_WHIRLWIND2.png",
+"id": "QS_WHIRLWIND2",
+"sprite": "FORCEFUL_SWING"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/W/SEPARATING_SLAM.png",
+"id": "SEPARATING_SLAM",
+"sprite": "OVERHEADSWING_STAFF"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/W/STUNRUN.png",
+"id": "STUNRUN",
+"sprite": "SPRINT_CC"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_COMBATSTAFF_MORGANA/E/COMBATSTAFF_SLASH.png",
+"id": "COMBATSTAFF_SLASH",
+"sprite": "FATAL_BLADE"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_DOUBLEBLADEDSTAFF/E/DASH_KNOCKBACK.png",
+"id": "DASH_KNOCKBACK",
+"sprite": "CRESCENT_SLASH"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_DOUBLEBLADEDSTAFF_CRYSTAL/E/QS_CRYSTAL_COMBO.png",
+"id": "QS_CRYSTAL_COMBO",
+"sprite": "CRYSTAL_ZEPHYR"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_IRONCLADEDSTAFF/E/QSWHIRLWIND.png",
+"id": "QSWHIRLWIND",
+"sprite": "HURRICANE"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_QUARTERSTAFF/E/VAULT_ATTACK.png",
+"id": "VAULT_ATTACK",
+"sprite": "VAULT_LEAP"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_QUARTERSTAFF_AVALON/E/SOULSHAKER.png",
+"id": "SOULSHAKER",
+"sprite": "SOULSHAKER"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_ROCKSTAFF_KEEPER/E/QS_SLOWROPE.png",
+"id": "QS_SLOWROPE",
+"sprite": "STONE_SHIELD"
+},
+{
+"ruta": "iconos/habilidades/arma_quarterstaff/_por_arma/2H_TWINSCYTHE_HELL/E/TORNADO.png",
+"id": "TORNADO",
+"sprite": "TORNADO"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/P/PASSIVE_AASPEEDCHANCE_SPEAR.png",
+"id": "PASSIVE_AASPEEDCHANCE_SPEAR",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/P/PASSIVE_HEALTHCHANCE_SPEAR.png",
+"id": "PASSIVE_HEALTHCHANCE_SPEAR",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/P/PASSIVE_SLOWPOISON.png",
+"id": "PASSIVE_SLOWPOISON",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/P/PASSIVE_SPELLPOWER_CHANCE_SPEAR.png",
+"id": "PASSIVE_SPELLPOWER_CHANCE_SPEAR",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/Q/SPEAR_LUNGE.png",
+"id": "SPEAR_LUNGE",
+"sprite": "SPEAR_THROW"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/Q/SPIRITSPEAR.png",
+"id": "SPIRITSPEAR",
+"sprite": "SPIRITSPEAR"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/CHARGINGBLADE.png",
+"id": "CHARGINGBLADE",
+"sprite": "BLAST_FIRE"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/DEFLECTINGSTANCE.png",
+"id": "DEFLECTINGSTANCE",
+"sprite": "RETALITATE"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/FORESTOFSPEARS.png",
+"id": "FORESTOFSPEARS",
+"sprite": "SPEAR_CONE"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/GROUNDSPEAR.png",
+"id": "GROUNDSPEAR",
+"sprite": "GROUND_SPEAR"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/LEGBREAKER.png",
+"id": "LEGBREAKER",
+"sprite": "SPEAR_PURGE"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/W/SKILLSHOT_PULL.png",
+"id": "SKILLSHOT_PULL",
+"sprite": "HARPOON"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/2H_GLAIVE/E/SHOVEL.png",
+"id": "SHOVEL",
+"sprite": "MELEE_HEAVY"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/2H_GLAIVE_CRYSTAL/E/SPEAR_AOE_FINISHER.png",
+"id": "SPEAR_AOE_FINISHER",
+"sprite": "SPEAR_AOE_FINISHER"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/2H_HARPOON_HELL/E/TAINTED_STEEL.png",
+"id": "TAINTED_STEEL",
+"sprite": "TAINTED_STEEL"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/2H_SPEAR/E/HALBERDSMASH.png",
+"id": "HALBERDSMASH",
+"sprite": "ROOTING_SMASH"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/2H_TRIDENT_UNDEAD/E/TRIDENTTHROW.png",
+"id": "TRIDENTTHROW",
+"sprite": "JUMP_ATTACK"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/MAIN_SPEAR/E/DASHDMG.png",
+"id": "DASHDMG",
+"sprite": "DASH"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/MAIN_SPEAR_KEEPER/E/SPEARTHROW.png",
+"id": "SPEARTHROW",
+"sprite": "SPEAR_THROW_HERON"
+},
+{
+"ruta": "iconos/habilidades/arma_spear/_por_arma/MAIN_SPEAR_LANCE_AVALON/E/LANCE_CHARGE.png",
+"id": "LANCE_CHARGE",
+"sprite": "LANCE_CHARGE"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/P/PASSIVE_ARMORCHANCE_SWORD.png",
+"id": "PASSIVE_ARMORCHANCE_SWORD",
+"sprite": "PASSIVEEFFECT_GUARD"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/P/PASSIVE_BLEEDCHANCE.png",
+"id": "PASSIVE_BLEEDCHANCE",
+"sprite": "PASSIVE_FURY_1"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/P/PASSIVE_HEROICSTACK.png",
+"id": "PASSIVE_HEROICSTACK",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/P/PASSIVE_REDUCE_DMG_SWORD.png",
+"id": "PASSIVE_REDUCE_DMG_SWORD",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/Q/CLEAVE.png",
+"id": "CLEAVE",
+"sprite": "CLEAVE_SWORD"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/Q/HEROICSTRIKE2.png",
+"id": "HEROICSTRIKE2",
+"sprite": "DECAPITATE"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/DEFENSERUN.png",
+"id": "DEFENSERUN",
+"sprite": "MELEE_BUFF"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/HAMSTRINGSWORD.png",
+"id": "HAMSTRINGSWORD",
+"sprite": "HAMSTRING"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/INTERRUPT2.png",
+"id": "INTERRUPT2",
+"sprite": "INTERRUPT_BLUNT"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/PARRY.png",
+"id": "PARRY",
+"sprite": "BLOCK"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/SPLITTINGSLASH.png",
+"id": "SPLITTINGSLASH",
+"sprite": "SPLITTING_SMASH"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/W/SWORD_SPIN.png",
+"id": "SWORD_SPIN",
+"sprite": "SWORD_SPIN"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/2H_CLAYMORE/E/CLAYMORECHARGE.png",
+"id": "CLAYMORECHARGE",
+"sprite": "CLAYMORESTRIKE"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/2H_CLAYMORE_AVALON/E/MAJESTIC_SMASH.png",
+"id": "MAJESTIC_SMASH",
+"sprite": "MAJESTIC_SMASH"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/2H_CLEAVER_HELL/E/CLAYMORESLASH.png",
+"id": "CLAYMORESLASH",
+"sprite": "FEARLESS_STRIKE"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/2H_DUALSCIMITAR_UNDEAD/E/BLADE_AREA.png",
+"id": "BLADE_AREA",
+"sprite": "SOULLESS_STEAM"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/2H_DUALSWORD/E/SPINATTACK.png",
+"id": "SPINATTACK",
+"sprite": "SPINNING_BLADES"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/MAIN_SCIMITAR_MORGANA/E/MIGHTYSWING.png",
+"id": "MIGHTYSWING",
+"sprite": "CRESCENT_SLASH_2"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/MAIN_SWORD/E/MIGHTYBLOW.png",
+"id": "MIGHTYBLOW",
+"sprite": "WHIRLWIND_SWORD"
+},
+{
+"ruta": "iconos/habilidades/arma_sword/_por_arma/MAIN_SWORD_CRYSTAL/E/SWORD_BERSERK_RUN_RE.png",
+"id": "SWORD_BERSERK_RUN_RE",
+"sprite": "LIMITBREAKER"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/A/FROSTSHIELD.png",
+"id": "FROSTSHIELD",
+"sprite": "FROSTSHIELD"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/A/OUTOFCOMBATHEAL.png",
+"id": "OUTOFCOMBATHEAL",
+"sprite": "MEND_WOUNDS"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/P/PASSIVE_ARMOR_INCREASED_CASTSPEED.png",
+"id": "PASSIVE_ARMOR_INCREASED_CASTSPEED",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/P/PASSIVE_ARMOR_INCREASED_DAMAGE.png",
+"id": "PASSIVE_ARMOR_INCREASED_DAMAGE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/P/PASSIVE_ARMOR_REDUCED_ENERGYCOST.png",
+"id": "PASSIVE_ARMOR_REDUCED_ENERGYCOST",
+"sprite": "PASSIVE_CONCENTRATION_1"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_AVALON/A/CASTBUBBLE.png",
+"id": "CASTBUBBLE",
+"sprite": "MAGICCIRCLE_HOLY"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_FEY/A/WILD_MAGIC.png",
+"id": "WILD_MAGIC",
+"sprite": "WILD_MAGIC"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_HELL/A/FEAR_AURA.png",
+"id": "FEAR_AURA",
+"sprite": "FEAR"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_KEEPER/A/SPELLRUSH.png",
+"id": "SPELLRUSH",
+"sprite": "OVERLOAD"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_MORGANA/A/LEVITATE.png",
+"id": "LEVITATE",
+"sprite": "LEVITATE"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_PROTOTYPE/A/PROTOTYPE_DISORIENT.png",
+"id": "PROTOTYPE_DISORIENT",
+"sprite": "INTIMIDATINGSHOUT"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_ROYAL/A/MAGICCIRCLE.png",
+"id": "MAGICCIRCLE",
+"sprite": "MAGICCIRCLE_DEMONIC"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_SET1/A/SPEEDCASTER.png",
+"id": "SPEEDCASTER",
+"sprite": "HASTEN_COOLDOWN"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_SET2/A/LIFESAVIOR.png",
+"id": "LIFESAVIOR",
+"sprite": "PURGE_HOLY"
+},
+{
+"ruta": "iconos/habilidades/armadura_cloth/_por_arma/ARMOR_CLOTH_SET3/A/PURGINGSHIELD2.png",
+"id": "PURGINGSHIELD2",
+"sprite": "PURGE"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/A/FLAMESHIELD.png",
+"id": "FLAMESHIELD",
+"sprite": "INFERNOSHIELD"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/A/OUTOFCOMBATHEAL.png",
+"id": "OUTOFCOMBATHEAL",
+"sprite": "MEND_WOUNDS"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/P/PASSIVE_ARMOR_BALANCE.png",
+"id": "PASSIVE_ARMOR_BALANCE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/P/PASSIVE_ARMOR_CD_REDUCTION.png",
+"id": "PASSIVE_ARMOR_CD_REDUCTION",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/P/PASSIVE_ARMOR_INCREASED_AASPEED.png",
+"id": "PASSIVE_ARMOR_INCREASED_AASPEED",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_AVALON/A/DYNAMIC_DEFENSE.png",
+"id": "DYNAMIC_DEFENSE",
+"sprite": "LIVINGARMOR"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_DRAGON/A/IMMUNEAREA.png",
+"id": "IMMUNEAREA",
+"sprite": "IMMUNEAREA"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_FEY/A/MIST_WALKER.png",
+"id": "MIST_WALKER",
+"sprite": "MIST_WALKER"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_HELL/A/LIFESTEALAURA.png",
+"id": "LIFESTEALAURA",
+"sprite": "BARRIER_DEMONIC"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_MORGANA/A/STORMSHIELD.png",
+"id": "STORMSHIELD",
+"sprite": "STORMSHIELD"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_PROTOTYPE/A/IMMUNEAREA.png",
+"id": "IMMUNEAREA",
+"sprite": "IMMUNEAREA"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_ROYAL/A/ROYAL_BANNER.png",
+"id": "ROYAL_BANNER",
+"sprite": "STRENGTH"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_SET1/A/BLOODLUST.png",
+"id": "BLOODLUST",
+"sprite": "BLOODLUST"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_SET2/A/HASTE.png",
+"id": "HASTE",
+"sprite": "BUFF_SPEED"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_SET3/A/AMBUSH.png",
+"id": "AMBUSH",
+"sprite": "STEALTH"
+},
+{
+"ruta": "iconos/habilidades/armadura_leather/_por_arma/ARMOR_LEATHER_UNDEAD/A/BURNAURA.png",
+"id": "BURNAURA",
+"sprite": "INCINERATE"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/A/OUTOFCOMBATHEAL.png",
+"id": "OUTOFCOMBATHEAL",
+"sprite": "MEND_WOUNDS"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/A/TAUNT.png",
+"id": "TAUNT",
+"sprite": "TAUNT"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/P/PASSIVE_ARMOR_CCDURATION.png",
+"id": "PASSIVE_ARMOR_CCDURATION",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/P/PASSIVE_ARMOR_INCREASED_CCR.png",
+"id": "PASSIVE_ARMOR_INCREASED_CCR",
+"sprite": "PASSIVE_THORNS_1"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/P/PASSIVE_ARMOR_MR_AR.png",
+"id": "PASSIVE_ARMOR_MR_AR",
+"sprite": "PASSIVE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/P/PASSIVE_PLATEARMOR_HEALTH_REDUCTION.png",
+"id": "PASSIVE_PLATEARMOR_HEALTH_REDUCTION",
+"sprite": "PASSIVE_TACTICIAN"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/P/PASSIVE_PLATEARMOR_THREATGENERATION.png",
+"id": "PASSIVE_PLATEARMOR_THREATGENERATION",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_AVALON/A/REFLECT_CHANNEL.png",
+"id": "REFLECT_CHANNEL",
+"sprite": "FORCEFIELD"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_FEY/A/ARMOR_WEB.png",
+"id": "ARMOR_WEB",
+"sprite": "MYTHICAL_WEB"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_HELL/A/REFLECTAREA.png",
+"id": "REFLECTAREA",
+"sprite": "RETALITATE"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_KEEPER/A/FORCESHIELD.png",
+"id": "FORCESHIELD",
+"sprite": "FORCEFIELD"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_ROYAL/A/MANADRAIN.png",
+"id": "MANADRAIN",
+"sprite": "RESTOREENERGY"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_SET1/A/ENRAGE.png",
+"id": "ENRAGE",
+"sprite": "BUFF_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_SET2/A/WINDWALL.png",
+"id": "WINDWALL",
+"sprite": "WINDWALL"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_SET3/A/ENFEEBLEAURA.png",
+"id": "ENFEEBLEAURA",
+"sprite": "BARRIER_DEMONIC"
+},
+{
+"ruta": "iconos/habilidades/armadura_plate/_por_arma/ARMOR_PLATE_UNDEAD/A/ARMORCHAIN.png",
+"id": "ARMORCHAIN",
+"sprite": "PULL_AOE"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/A/DODGE.png",
+"id": "DODGE",
+"sprite": "DODGE_ROLL"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/A/SPRINTEOT.png",
+"id": "SPRINTEOT",
+"sprite": "SPRINT_ENERGY"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/P/PASSIVE_CASTSPEED.png",
+"id": "PASSIVE_CASTSPEED",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/P/PASSIVE_INCREASED_DAMAGE.png",
+"id": "PASSIVE_INCREASED_DAMAGE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/P/PASSIVE_MAXLOAD_SHOES.png",
+"id": "PASSIVE_MAXLOAD_SHOES",
+"sprite": "PASSIVE_MAXLOAD"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/P/PASSIVE_REDUCED_ENERGYCOST.png",
+"id": "PASSIVE_REDUCED_ENERGYCOST",
+"sprite": "PASSIVE_CONCENTRATION_1"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_AVALON/A/HOVER_SPRINT.png",
+"id": "HOVER_SPRINT",
+"sprite": "LEVITATE"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_FEY/A/TRANSLUCENT.png",
+"id": "TRANSLUCENT",
+"sprite": "TRANSLUCENT"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_HELL/A/SWAP.png",
+"id": "SWAP",
+"sprite": "MAGICBARRIER"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_KEEPER/A/FROSTWALK.png",
+"id": "FROSTWALK",
+"sprite": "CONE_FROST"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_MORGANA/A/DEMONWALK.png",
+"id": "DEMONWALK",
+"sprite": "CURSED_AREA"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_PROTOTYPE/A/PROTOTYPE_GLIDE.png",
+"id": "PROTOTYPE_GLIDE",
+"sprite": "CONE_FROST"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_ROYAL/A/GLASS_MOVESPEED.png",
+"id": "GLASS_MOVESPEED",
+"sprite": "BUFF_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_SET1/A/CHANNELED_RUN.png",
+"id": "CHANNELED_RUN",
+"sprite": "RUN"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_SET2/A/BLINK.png",
+"id": "BLINK",
+"sprite": "BLINK"
+},
+{
+"ruta": "iconos/habilidades/botas_cloth/_por_arma/SHOES_CLOTH_SET3/A/DELAYED_TELEPORT.png",
+"id": "DELAYED_TELEPORT",
+"sprite": "MAGICBARRIER"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/A/DODGE.png",
+"id": "DODGE",
+"sprite": "DODGE_ROLL"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/A/SPRINT_CD_REDUCTION.png",
+"id": "SPRINT_CD_REDUCTION",
+"sprite": "SPRINT"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/P/PASSIVE_BALANCE.png",
+"id": "PASSIVE_BALANCE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/P/PASSIVE_CD_REDUCTION.png",
+"id": "PASSIVE_CD_REDUCTION",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/P/PASSIVE_INCREASED_AASPEED.png",
+"id": "PASSIVE_INCREASED_AASPEED",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/P/PASSIVE_MAXLOAD_SHOES.png",
+"id": "PASSIVE_MAXLOAD_SHOES",
+"sprite": "PASSIVE_MAXLOAD"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_AVALON/A/BLINDSPOT.png",
+"id": "BLINDSPOT",
+"sprite": "STEALTH"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_DRAGON/A/WEAPON_SPRINT.png",
+"id": "WEAPON_SPRINT",
+"sprite": "WEAPON_SPRINT"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_FEY/A/AFTER_IMAGE.png",
+"id": "AFTER_IMAGE",
+"sprite": "AFTER_IMAGE"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_HELL/A/DEATHMARK.png",
+"id": "DEATHMARK",
+"sprite": "CROSSHAIR"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_MORGANA/A/DMG_BLINK.png",
+"id": "DMG_BLINK",
+"sprite": "BLINK_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_PROTOTYPE/A/WEAPON_SPRINT.png",
+"id": "WEAPON_SPRINT",
+"sprite": "WEAPON_SPRINT"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_ROYAL/A/JUMP.png",
+"id": "JUMP",
+"sprite": "DODGE"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_SET1/A/CLEANSE_DASH.png",
+"id": "CLEANSE_DASH",
+"sprite": "DASH_BUFF"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_SET2/A/OVERSPRINT.png",
+"id": "OVERSPRINT",
+"sprite": "SPRINT_CC"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_SET3/A/ASSASSIN_DASH.png",
+"id": "ASSASSIN_DASH",
+"sprite": "DASH"
+},
+{
+"ruta": "iconos/habilidades/botas_leather/_por_arma/SHOES_LEATHER_UNDEAD/A/INVISIBLE_WALK.png",
+"id": "INVISIBLE_WALK",
+"sprite": "STEALTH"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/A/DODGE.png",
+"id": "DODGE",
+"sprite": "DODGE_ROLL"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/A/SPRINTHOT.png",
+"id": "SPRINTHOT",
+"sprite": "SPRINT_HEAL"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/P/PASSIVE_CCDURATION.png",
+"id": "PASSIVE_CCDURATION",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/P/PASSIVE_INCREASED_CCR.png",
+"id": "PASSIVE_INCREASED_CCR",
+"sprite": "PASSIVE_THORNS_1"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/P/PASSIVE_MAXLOAD_SHOES.png",
+"id": "PASSIVE_MAXLOAD_SHOES",
+"sprite": "PASSIVE_MAXLOAD"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/P/PASSIVE_MR_AR.png",
+"id": "PASSIVE_MR_AR",
+"sprite": "PASSIVE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_AVALON/A/CC_BLOCK.png",
+"id": "CC_BLOCK",
+"sprite": "PURGE_HOLY"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_FEY/A/CHARGE_IN.png",
+"id": "CHARGE_IN",
+"sprite": "CARGE_IN"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_HELL/A/BERSERK_SPRINT.png",
+"id": "BERSERK_SPRINT",
+"sprite": "SPRINT_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_KEEPER/A/SHOULDERTACKLE.png",
+"id": "SHOULDERTACKLE",
+"sprite": "HAMMERTACKLE"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_PROTOTYPE/A/PROTOTYPE_SKYFALL.png",
+"id": "PROTOTYPE_SKYFALL",
+"sprite": "KNUCKLES_DIVEKICK_RISE"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_ROYAL/A/ROYAL_MARCH.png",
+"id": "ROYAL_MARCH",
+"sprite": "DASH"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_SET1/A/WANDERLUST.png",
+"id": "WANDERLUST",
+"sprite": "POUNCE"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_SET2/A/CHARGE_SHIELD.png",
+"id": "CHARGE_SHIELD",
+"sprite": "DASH_BUFF"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_SET3/A/MAXHEALTHBUFF.png",
+"id": "MAXHEALTHBUFF",
+"sprite": "GIANTSTEPS"
+},
+{
+"ruta": "iconos/habilidades/botas_plate/_por_arma/SHOES_PLATE_UNDEAD/A/BATTLEFRENZY.png",
+"id": "BATTLEFRENZY",
+"sprite": "PURGE_HOLY"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/A/ENERGY_BARRIER.png",
+"id": "ENERGY_BARRIER",
+"sprite": "MAGICBARRIER"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/A/PBAOE_KNOCKBACK.png",
+"id": "PBAOE_KNOCKBACK",
+"sprite": "INTIMIDATINGSHOUT"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/P/PASSIVE_CASTSPEED.png",
+"id": "PASSIVE_CASTSPEED",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/P/PASSIVE_INCREASED_DAMAGE.png",
+"id": "PASSIVE_INCREASED_DAMAGE",
+"sprite": "PASSIVE_DAZE"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/P/PASSIVE_REDUCED_ENERGYCOST.png",
+"id": "PASSIVE_REDUCED_ENERGYCOST",
+"sprite": "PASSIVE_CONCENTRATION_1"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_AVALON/A/AVALON_BEAM.png",
+"id": "AVALON_BEAM",
+"sprite": "BEAM_HOLY"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_FEY/A/HYPER_FOCUS.png",
+"id": "HYPER_FOCUS",
+"sprite": "HYPERFOCUS"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_HELL/A/PURGE_HELMET.png",
+"id": "PURGE_HELMET",
+"sprite": "PURGE"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_KEEPER/A/ENERGYFIELD.png",
+"id": "ENERGYFIELD",
+"sprite": "RESTOREENERGY"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_MORGANA/A/INNER_CORRUPTION.png",
+"id": "INNER_CORRUPTION",
+"sprite": "CURSE"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_ROYAL/A/PERPETUALENERGY.png",
+"id": "PERPETUALENERGY",
+"sprite": "RESTOREENERGY"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_SET1/A/ENERGYSHIELD2.png",
+"id": "ENERGYSHIELD2",
+"sprite": "POWER_FIELD"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_SET2/A/ICEBLOCK2.png",
+"id": "ICEBLOCK2",
+"sprite": "ICEBLOCK2"
+},
+{
+"ruta": "iconos/habilidades/casco_cloth/_por_arma/HEAD_CLOTH_SET3/A/HELMET_FIREBREATH.png",
+"id": "HELMET_FIREBREATH",
+"sprite": "FLAMECONE"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/A/ENERGY_BARRIER.png",
+"id": "ENERGY_BARRIER",
+"sprite": "MAGICBARRIER"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/A/SELF_CLEANSE.png",
+"id": "SELF_CLEANSE",
+"sprite": "MAGICCIRCLE_MOVEMENT"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/P/PASSIVE_BALANCE.png",
+"id": "PASSIVE_BALANCE",
+"sprite": "PASSIVE_VITALITY_1"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/P/PASSIVE_CD_REDUCTION.png",
+"id": "PASSIVE_CD_REDUCTION",
+"sprite": "PASSIVE_PARALYSIS"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/P/PASSIVE_INCREASED_AASPEED.png",
+"id": "PASSIVE_INCREASED_AASPEED",
+"sprite": "PASSIVE_AGILITY_1"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_AVALON/A/NASTY_WOUNDS.png",
+"id": "NASTY_WOUNDS",
+"sprite": "BUFF_SPEED"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_DRAGON/A/FLARE.png",
+"id": "FLARE",
+"sprite": "FLARE"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_FEY/A/IMMORTAL.png",
+"id": "IMMORTAL",
+"sprite": "IMMORTAL"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_HELL/A/SMOKEBOMB.png",
+"id": "SMOKEBOMB",
+"sprite": "SMOKEBOMB"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_MORGANA/A/SMELLOFBLOOD.png",
+"id": "SMELLOFBLOOD",
+"sprite": "OVERLOAD_DAMAGE"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_PROTOTYPE/A/FLARE.png",
+"id": "FLARE",
+"sprite": "FLARE"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_ROYAL/A/GROWING_RAGE.png",
+"id": "GROWING_RAGE",
+"sprite": "STRENGTH"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_SET1/A/HOWL.png",
+"id": "HOWL",
+"sprite": "INTIMIDATINGSHOUT"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_SET2/A/RETALIATE2.png",
+"id": "RETALIATE2",
+"sprite": "RETALITATE"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_SET3/A/SUMMONER_CD_REDUCTION.png",
+"id": "SUMMONER_CD_REDUCTION",
+"sprite": "HASTEN_COOLDOWN"
+},
+{
+"ruta": "iconos/habilidades/casco_leather/_por_arma/HEAD_LEATHER_UNDEAD/A/ARMOR_CD_RESET.png",
+"id": "ARMOR_CD_RESET",
+"sprite": "INSPIRATION"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/A/ENERGY_BARRIER.png",
+"id": "ENERGY_BARRIER",
+"sprite": "MAGICBARRIER"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/A/STONESKIN.png",
+"id": "STONESKIN",
+"sprite": "OVERLOAD"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/P/PASSIVE_CCDURATION.png",
+"id": "PASSIVE_CCDURATION",
+"sprite": "PASSIVE_SHARPSHOOTER"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/P/PASSIVE_INCREASED_CCR.png",
+"id": "PASSIVE_INCREASED_CCR",
+"sprite": "PASSIVE_THORNS_1"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/P/PASSIVE_MR_AR.png",
+"id": "PASSIVE_MR_AR",
+"sprite": "PASSIVE_GUARD"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_AVALON/A/PURIFYING_SMOKE.png",
+"id": "PURIFYING_SMOKE",
+"sprite": "WINDWALL"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_FEY/A/SPIDER_THREAD.png",
+"id": "SPIDER_THREAD",
+"sprite": "SPIDER_THREAD"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_HELL/A/WEAPON_SILENCE.png",
+"id": "WEAPON_SILENCE",
+"sprite": "SILENCE"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_KEEPER/A/ELECTRICSHOCK.png",
+"id": "ELECTRICSHOCK",
+"sprite": "STORMSHIELD"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_PROTOTYPE/A/PROTOTYPE_ICESHIELD.png",
+"id": "PROTOTYPE_ICESHIELD",
+"sprite": "EMERGENCY_SHIELD"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_ROYAL/A/ARTILLERY_COMMAND.png",
+"id": "ARTILLERY_COMMAND",
+"sprite": "METEOR_FIRE"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_SET1/A/BLOCK.png",
+"id": "BLOCK",
+"sprite": "BLOCK"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_SET2/A/DISRUPTIONIMMUNITY.png",
+"id": "DISRUPTIONIMMUNITY",
+"sprite": "LIVINGARMOR"
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_SET3/A/EMERGENCY_SHIELD.png",
+"id": "EMERGENCY_SHIELD",
+"sprite": ""
+},
+{
+"ruta": "iconos/habilidades/casco_plate/_por_arma/HEAD_PLATE_UNDEAD/A/SACRIFICE_HEAL.png",
+"id": "SACRIFICE_HEAL",
+"sprite": "LIFESTEAL"
+}
+]
+}

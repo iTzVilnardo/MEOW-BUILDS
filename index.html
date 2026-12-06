@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albion Builds</title>
+<style>
+:root{--tx:#e9e2d4;--mu:#9a9183;--s:54px}
+*{box-sizing:border-box}
+body{margin:0;background:#0e0d10;color:var(--tx);font:14px system-ui,sans-serif;min-height:100vh}
+header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 24px;border-bottom:1px solid #ffffff14}
+h1{font-size:18px;margin:0 auto 0 0}
+button,select,input{font:inherit;color:var(--tx);background:#ffffff12;border:1px solid #ffffff25;border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover{background:#ffffff22}
+header label{display:flex;align-items:center;gap:6px}
+header input[type=range]{padding:0;width:120px}
+#board{position:relative;min-width:100%}
+.grp{position:absolute;width:max-content}
+.grp.moving{box-shadow:0 14px 44px #000b;opacity:.94}
+.gh{cursor:grab;user-select:none;touch-action:none}
+.gh .gn{cursor:text;user-select:text}
+body.moving-g,body.moving-g *{cursor:grabbing!important}
+.gh{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.gh .gn{flex:1;min-width:0;font:italic 600 14px system-ui;text-transform:uppercase;letter-spacing:1px;color:var(--c);background:transparent;border-color:transparent;padding:2px 6px}
+.gh .gn:focus{border-color:#ffffff40}
+.gh>button{padding:3px 8px}
+.gi{font-size:16px;width:34px;text-align:center;background:transparent!important;border:0!important;padding:0 4px!important}
+.th{display:flex;gap:4px;align-items:center;margin-left:auto}
+.cc{position:relative;width:16px;height:16px;border-radius:50%;border:1px solid #fff4;cursor:pointer;overflow:hidden;background:conic-gradient(#f44,#fd4,#4f6,#4df,#64f,#f4d,#f44)}
+.cc.on{box-shadow:0 0 0 2px #fff8}
+.cc input{position:absolute;inset:-6px;width:40px;height:40px;opacity:0;cursor:pointer;padding:0;border:0}
+.th button{width:16px;height:16px;padding:0;border-radius:50%;border:1px solid #fff4}
+.grip{cursor:grab;color:var(--mu);user-select:none;padding:0 2px;text-align:center;font-size:16px}
+.gh .grip{border:1px dashed #ffffff30;border-radius:6px;padding:3px 8px;cursor:grab}
+.gbody{display:flex;flex-direction:column;gap:10px;min-height:50px}
+.row{display:grid;grid-template-columns:16px auto auto;align-items:center;gap:10px;padding:10px 18px 10px 8px;border-radius:12px;position:relative;border:1px solid color-mix(in srgb,var(--b) 70%,#000);background:linear-gradient(90deg,color-mix(in srgb,var(--gl) 35%,#0c0b10) 0%,color-mix(in srgb,var(--gl) 85%,#16121c) 50%,color-mix(in srgb,var(--gl) 35%,#0c0b10) 100%)}
+.row.opt{background:#1a1228;border-color:#c07a1a}
+.row.hasn{grid-template-columns:16px 112px auto auto}
+.rnb{display:flex;flex-direction:column;align-items:center;gap:0;min-width:0}
+.rn,.rs{width:100%;text-align:center;background:transparent;border-color:transparent;padding:1px 2px;min-width:0}
+.rn{font:800 11px system-ui;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
+.rs{font:700 8px system-ui;letter-spacing:1.5px;text-transform:uppercase;color:#4fd8e8}
+.rs::placeholder{color:#4fd8e855}
+body.shot .rs:placeholder-shown{visibility:hidden}
+.rn:focus,.rs:focus{border-color:#ffffff40}
+.sps{display:flex;flex-direction:column;gap:3px;width:20px}
+.sp,.ov{border-radius:50%;border:2px solid #555;background:radial-gradient(#2a2a2e,#111) center/cover;padding:0;font-size:10px;color:var(--mu)}
+.sp{width:20px;height:20px;font-size:8px}
+.sp.on,.ov.on{font-size:0;border-color:transparent;background-size:125%;background-position:center;background-repeat:no-repeat}
+.slots{display:grid;grid-template-columns:repeat(8,var(--s));gap:8px}
+.cell{position:relative;min-width:0}
+/* el icono del ítem trae un "ojo" oscuro dibujado abajo a la derecha (centro 75%,75% / ø ≈ 24%): el círculo de habilidad se coloca justo encima */
+.ov{position:absolute;left:calc(62% - 1px);top:calc(62% - 1px);width:26%;aspect-ratio:1;z-index:2;opacity:.85}
+.ov.on{opacity:1;border-color:transparent;box-shadow:0 1px 4px #000c}
+.slot{width:100%;aspect-ratio:1;position:relative;border-radius:8px;border:2px solid #cfd3d8;background:linear-gradient(135deg,#ffffff30,#ffffff08);padding:0;overflow:hidden;display:block}
+.slot img{width:100%;height:100%;object-fit:contain;display:block}
+.slot.empty{opacity:.3}
+.slot.off{opacity:.18;pointer-events:none}
+.tier{position:absolute;top:2px;left:4px;font:700 11px Georgia,serif;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000}
+.enc{position:absolute;right:3px;bottom:2px;font:700 11px system-ui;text-shadow:0 0 3px #000}
+.e1{border-color:#4ad07a}.e2{border-color:#4aa8ff}.e3{border-color:#b768ff}.e4{border-color:#ffd24a}
+.badge{position:absolute;right:0;bottom:0;background:#f59e0b;color:#111;font:800 11px system-ui;letter-spacing:1px;padding:7px 16px;border-radius:12px 0 15px 0}
+.tools{position:absolute;top:-11px;right:12px;display:none;gap:4px}
+.row:hover .tools{display:flex}
+.tools button{padding:2px 8px;font-size:12px;background:#000d}
+.over{outline:2px dashed #f59e0b;outline-offset:4px}
+dialog{background:#1d1814;color:var(--tx);border:1px solid #ffffff30;border-radius:12px;width:min(700px,94vw);padding:16px}
+dialog::backdrop{background:#000a}
+.bar{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;align-items:center}
+.bar input[type=text],.bar input:not([type]){flex:1;min-width:140px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;max-height:52vh;overflow:auto}
+#list button,#chips button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;padding:6px}
+#list img{width:56px;height:56px}
+#chips{display:flex;flex-wrap:wrap;gap:6px}
+#chips button{flex-direction:row}#chips img{width:22px;height:22px}
+#spv{width:40px;height:40px;border-radius:50%;border:2px solid #555;background:#111;object-fit:cover}
+.hint{color:var(--mu);font-size:12px;margin:8px 0 0}
+#xs{display:none;position:fixed;top:8px;right:8px;opacity:.2;z-index:9}
+#xs:hover{opacity:1}
+body.shot header,body.shot .th,body.shot .tools,body.shot .gh .grip,body.shot .gh>button{display:none!important}
+body.shot .gn,body.shot .gi{border-color:transparent!important;pointer-events:none}
+body.shot .gi[value=""]{display:none}
+body.shot .gn:placeholder-shown{display:none}
+body.shot .gh:not(:has(.gn:not(:placeholder-shown))):not(:has(.gi:not([value=""]))){display:none}
+body.shot .grip,body.shot .sp:not(.on),body.shot .ov:not(.on){visibility:hidden}
+body.shot #xs{display:block}
+/* Sombra pura detrás de cada grupo en modo captura (pseudo-elemento: no altera posición, arrastre ni filas) */
+body.shot .grp{isolation:isolate}
+body.shot .grp::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.6),0 4px 14px rgba(0,0,0,.5)}
+/* modo captura: sin efecto "cristal" (fondo/borde translúcido) y sin casillas vacías; se conserva el color del encantamiento */
+body.shot .slot{background:none}
+body.shot .slot.e0{border-color:transparent}
+body.shot .slot.empty,body.shot .slot.off{visibility:hidden}
+#spl{max-height:46vh;overflow:auto;margin-bottom:10px;color:var(--mu);font-size:13px}
+#spl h4{margin:10px 0 6px;color:var(--tx);font-size:13px}
+.spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px}
+.spg button{display:flex;gap:8px;align-items:center;font-size:12px;text-align:left;padding:4px 8px;color:var(--tx)}
+.spg img{width:32px;height:32px;border-radius:50%;flex:none;background:#111}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚔ Albion Builds</h1>
+  <label>Zoom <input type="range" id="zoom" min="30" max="200" step="5"><span id="zl"></span></label>
+  <button id="fit" title="Ajusta el zoom para que todo quepa en el ancho de la ventana">Ajustar</button>
+  <label title="Reacomoda todos los grupos en N columnas">Acomodar en <select id="cols"><option>1</option><option>2</option><option>3</option></select> col.</label>
+  <button id="addg">+ Grupo</button>
+  <button id="shot" title="Oculta botones y controles para sacar screenshots (Esc para salir)">📷 Captura</button>
+  <button id="exp">Copiar JSON</button>
+  <button id="imp">Importar JSON</button>
+</header>
+<button id="xs">Salir de captura (Esc)</button>
+<div id="board"></div>
+
+<dialog id="dlg">
+  <div class="bar">
+    <input id="q" placeholder="Buscar ítem (ej: mace) o escribir ID (T8_MAIN_MACE)…" autocomplete="off">
+    <select id="tier"><option>4</option><option>5</option><option>6</option><option>7</option><option selected>8</option></select>
+    <select id="ench"><option value="0">.0</option><option value="1">.1</option><option value="2">.2</option><option value="3">.3</option><option value="4">.4</option></select>
+    <button id="clr">Vaciar</button>
+    <button id="cls">Cerrar</button>
+  </div>
+  <div id="list"></div>
+  <p class="hint" id="hint"></p>
+</dialog>
+
+<dialog id="sdlg">
+  <h3 id="stt" style="margin:0 0 10px"></h3>
+  <div id="spl"></div>
+  <div class="bar">
+    <img id="spv" alt="" hidden>
+    <input id="sin" placeholder="Nombre o ID de la habilidad (ej: Multidisparo, MULTISHOT2)" autocomplete="off">
+    <button id="ssv">Guardar</button><button id="srm">Quitar</button><button id="scl">Cerrar</button>
+  </div>
+  <div id="chips"></div>
+  <p class="hint" id="shint">Las habilidades salen de los datos reales del juego para el ítem elegido. También puedes escribir el nombre (español/inglés) o el ID.</p>
+</dialog>
+
+<dialog id="cdlg" style="width:min(460px,92vw)">
+  <p id="cmsg" style="margin:0 0 10px;white-space:pre-wrap"></p>
+  <textarea id="ctxt" rows="6" style="display:none;width:100%;background:#ffffff12;color:var(--tx);border:1px solid #ffffff25;border-radius:6px;padding:8px;font:12px monospace"></textarea>
+  <div class="bar" style="justify-content:flex-end;margin:10px 0 0"><button id="cno">Cancelar</button><button id="cok">Aceptar</button></div>
+</dialog>
+<script src="iconos/datos/habilidades.js"></script>
+<script src="iconos/datos/items_juego.js" onerror="window.ITEMS_JUEGO_FALTA=1"></script>
+<script>
+// ============================================================================
+// CONSTANTES Y CONFIGURACIÓN
+// ============================================================================
+const CK="albion-cat-v2";
+const ROM=["","I","II","III","IV","V","VI","VII","VIII"];
+const KEYS=["Q","W","E"];
+const IMG=()=>S.zoom>125?217:128;
+
+// Mapeo local de iconos de habilidades (evita requests a la API)
+const LOCAL_SKILL_ICONS={
+  "Arcane Protection":"Arcane_Protection.png","Assassin Spirit":"Assassin_Spirit.png","Barrage":"Barrage.png",
+  "Bash":"Bash.png","Battle Frenzy":"Battle_Frenzy.png","Berserk":"Berserk.png","Bleeding":"Bleeding.png",
+  "Blink":"Blink.png","Blizzard":"Blizzard.png","Block":"Block.png","Bloodlust":"Bloodlust.png",
+  "Charge Attack":"Charge_Attack.png","Chop":"Chop.png","Cleanse":"Cleanse.png","Cleave":"Cleave.png",
+  "Counter":"Counter.png","Cover":"Cover.png","Crowd Control":"Crowd_Control.png",
+  "Crushing Blow":"Crushing_Blow.png","Cursed Beam":"Cursed_Beam.png","Deadly Swipe":"Deadly_Swipe.png",
+  "Dodge":"Dodge.png","Evasion":"Evasion.png","Explosion":"Explosion.png","Frenzy":"Frenzy.png",
+  "Heroic Charge":"Heroic_Charge.png","Inferno":"Inferno.png","Knockback":"Knockback.png",
+  "Leap":"Leap.png","Multishot":"Multishot.png","Parry":"Parry.png","Poison":"Poison.png",
+  "Pounce":"Pounce.png","Purge":"Purge.png","Rain of Arrows":"Rain_of_Arrows.png","Rampage":"Rampage.png",
+  "Resist":"Resist.png","Revitalize":"Revitalize.png","Shockwave":"Shockwave.png","Slam":"Slam.png",
+  "Slow":"Slow.png","Smash":"Smash.png","Smite":"Smite.png","Sprint":"Sprint.png","Strike":"Strike.png",
+  "Stun":"Stun.png","Stunning Strike":"Stunning_Strike.png","Teleport":"Teleport.png",
+  "Vile Curse":"Vile_Curse.png","Volley":"Volley.png","Whirlwind":"Whirlwind.png"
+};
+
+// ----------------------------------------------------------------------------
+// HABILIDADES REALES DEL JUEGO  (iconos/datos/habilidades.js, creado por generar_habilidades.py)
+//   armas[BASE] = { familia, Q:[[ID,propia]], W:[...], E:[...], P:[...] }   (casco/armadura/botas: A y P)
+//   propia 0 -> icono compartido por la familia   iconos/habilidades/<familia>/<letra>/<ID>.png
+//   propia 1 -> icono propio del arma             iconos/habilidades/<familia>/_por_arma/<BASE>/<letra>/<ID>.png
+// ----------------------------------------------------------------------------
+const SP=window.ALBION_SPELLS||{familias:{},armas:{},nombres:{},carpeta:"iconos/habilidades"};
+const SP_PATH={},SP_BYNAME={};
+(function(){
+  for(const [f,F] of Object.entries(SP.familias))
+    for(const l of F.letras)for(const id of F.compartidas[l])SP_PATH[id]=SP_PATH[id]||`${SP.carpeta}/${f}/${l}/${id}.png`;
+  for(const [b,a] of Object.entries(SP.armas))
+    for(const l of SP.familias[a.familia].letras)for(const [id,own] of a[l])
+      if(own)SP_PATH[id]=SP_PATH[id]||`${SP.carpeta}/${a.familia}/_por_arma/${b}/${l}/${id}.png`;
+  for(const [id,n] of Object.entries(SP.nombres)){SP_BYNAME[n.es.toLowerCase()]=id;SP_BYNAME[n.en.toLowerCase()]=id}
+})();
+// acepta ID ("MULTISHOT2") o nombre en español/inglés ("Multidisparo") y devuelve el ID
+const spId=v=>{v=String(v||"").trim();const u=v.toUpperCase();return SP.nombres[u]?u:(SP_BYNAME[v.toLowerCase()]||v)};
+const spLabel=v=>{const n=SP.nombres[spId(v)];return n?n.es:String(v||"")};
+// icono: carpeta local; si es una build guardada con el sistema antiguo, usa skill_icons/
+const spUrl=v=>SP_PATH[spId(v)]||(LOCAL_SKILL_ICONS[v]?`skill_icons/${LOCAL_SKILL_ICONS[v]}`:"");
+const spBg=v=>{const u=v&&spUrl(v);return u?`background-image:url('${u}')`:""};
+// opciones válidas de una letra para un ítem (base sin tier), p. ej. spOpts("2H_WARBOW","Q")
+const spOpts=(base,l)=>{const a=SP.armas[base];return a&&a[l]?a[l].map(x=>x[0]):[]};
+
+// Traducciones al español de items (base_id -> {en, es})
+let ITEM_NAMES_ES={
+  "2H_AXE":{"en":"Adept's Greataxe","es":"2M Hacha"},"2H_WARBOW":{"en":"Adept's Warbow","es":"2M Arco de Guerra"},
+  "2H_LONGBOW":{"en":"Adept's Longbow","es":"2M Arco Largo"},"2H_LONGBOW_UNDEAD":{"en":"Adept's Whispering Bow","es":"2M Arco Largo de No-muerto"},
+  "2H_BOW_HELL":{"en":"Adept's Wailing Bow","es":"2M Arco Infernal"},"2H_BOW_KEEPER":{"en":"Adept's Bow of Badon","es":"2M Arco del Guardián"},
+  "2H_BOW_AVALON":{"en":"Adept's Mistpiercer","es":"2M Arco Avaloniano"},"2H_BOW_CRYSTAL":{"en":"Adept's Skystrider Bow","es":"2M Arco de Cristal"},
+  "2H_CROSSBOW":{"en":"Journeyman's Crossbow","es":"2M Ballesta"},"2H_CROSSBOWLARGE":{"en":"Adept's Heavy Crossbow","es":"2M Ballesta Pesada"},
+  "MAIN_1HCROSSBOW":{"en":"Adept's Light Crossbow","es":"Ballesta 1M"},
+  "2H_REPEATINGCROSSBOW_UNDEAD":{"en":"Adept's Weeping Repeater","es":"2M Ballesta Repetidora de No-muerto"},
+  "2H_DUALCROSSBOW_HELL":{"en":"Adept's Boltcasters","es":"2M Ballestas Gemelas Infernal"},
+  "2H_CROSSBOWLARGE_MORGANA":{"en":"Adept's Siegebow","es":"2M Ballesta Pesada de Morgana"},
+  "2H_CROSSBOW_CANNON_AVALON":{"en":"Adept's Energy Shaper","es":"2M Ballesta Cañón"},
+  "2H_DUALCROSSBOW_CRYSTAL":{"en":"Adept's Arclight Blasters","es":"2M Ballestas Gemelas de Cristal"},
+  "MAIN_CURSEDSTAFF":{"en":"Journeyman's Cursed Staff","es":"Bastón Maldito"},"2H_CURSEDSTAFF":{"en":"Adept's Great Cursed Staff","es":"2M Bastón Maldito"},
+  "2H_DEMONICSTAFF":{"en":"Adept's Demonic Staff","es":"2M Bastón Demónico"},"MAIN_CURSEDSTAFF_UNDEAD":{"en":"Adept's Lifecurse Staff","es":"Bastón Maldito de No-muerto"},
+  "2H_SKULLORB_HELL":{"en":"Adept's Cursed Skull","es":"2M Orbe Craneal Infernal"},"2H_CURSEDSTAFF_MORGANA":{"en":"Adept's Damnation Staff","es":"2M Bastón Maldito de Morgana"},
+  "MAIN_CURSEDSTAFF_AVALON":{"en":"Adept's Shadowcaller","es":"Bastón Maldito Avaloniano"},"MAIN_CURSEDSTAFF_CRYSTAL":{"en":"Adept's Rotcaller Staff","es":"Bastón Maldito de Cristal"},
+  "MAIN_FIRESTAFF":{"en":"Novice's Fire Staff","es":"Bastón de Fuego"},"2H_FIRESTAFF":{"en":"Adept's Great Fire Staff","es":"2M Bastón de Fuego"},
+  "2H_INFERNOSTAFF":{"en":"Adept's Infernal Staff","es":"2M Bastón Infernal"},"MAIN_FIRESTAFF_KEEPER":{"en":"Adept's Wildfire Staff","es":"Bastón de Fuego del Guardián"},
+  "2H_FIRESTAFF_HELL":{"en":"Adept's Brimstone Staff","es":"2M Bastón de Fuego Infernal"},"2H_INFERNOSTAFF_MORGANA":{"en":"Adept's Blazing Staff","es":"2M Bastón Infernal de Morgana"},
+  "2H_FIRE_RINGPAIR_AVALON":{"en":"Adept's Dawnsong","es":"2M Anillos de Fuego Avaloniano"},"MAIN_FIRESTAFF_CRYSTAL":{"en":"Adept's Flamewalker Staff","es":"Bastón de Fuego de Cristal"},
+  "MAIN_FROSTSTAFF":{"en":"Journeyman's Frost Staff","es":"Bastón de Escarcha"},"2H_FROSTSTAFF":{"en":"Adept's Great Frost Staff","es":"2M Bastón de Escarcha"},
+  "2H_GLACIALSTAFF":{"en":"Adept's Glacial Staff","es":"2M Bastón Glacial"},"MAIN_FROSTSTAFF_KEEPER":{"en":"Adept's Hoarfrost Staff","es":"Bastón de Escarcha del Guardián"},
+  "2H_ICEGAUNTLETS_HELL":{"en":"Adept's Icicle Staff","es":"2M Guanteletes de Hielo Infernal"},"2H_ICECRYSTAL_UNDEAD":{"en":"Adept's Permafrost Prism","es":"2M Cristal de Hielo de No-muerto"},
+  "MAIN_FROSTSTAFF_AVALON":{"en":"Adept's Chillhowl","es":"Bastón de Escarcha Avaloniano"},"2H_FROSTSTAFF_CRYSTAL":{"en":"Adept's Arctic Staff","es":"2M Bastón de Escarcha de Cristal"},
+  "MAIN_ARCANESTAFF":{"en":"Journeyman's Arcane Staff","es":"Bastón Arcano"},"2H_ARCANESTAFF":{"en":"Adept's Great Arcane Staff","es":"2M Bastón Arcano"},
+  "2H_ENIGMATICSTAFF":{"en":"Adept's Enigmatic Staff","es":"2M Bastón Enigmático"},"MAIN_ARCANESTAFF_UNDEAD":{"en":"Adept's Witchwork Staff","es":"Bastón Arcano de No-muerto"},
+  "2H_ARCANESTAFF_HELL":{"en":"Adept's Occult Staff","es":"2M Bastón Arcano Infernal"},"2H_ENIGMATICORB_MORGANA":{"en":"Adept's Malevolent Locus","es":"2M Orbe Enigmático de Morgana"},
+  "2H_ARCANE_RINGPAIR_AVALON":{"en":"Adept's Evensong","es":"2M Anillos Arcanos Avaloniano"},"2H_ARCANESTAFF_CRYSTAL":{"en":"Adept's Astral Staff","es":"2M Bastón Arcano de Cristal"},
+  "MAIN_HOLYSTAFF":{"en":"Journeyman's Holy Staff","es":"Bastón Sagrado"},"2H_HOLYSTAFF":{"en":"Adept's Great Holy Staff","es":"2M Bastón Sagrado"},
+  "2H_DIVINESTAFF":{"en":"Adept's Divine Staff","es":"2M Bastón Divino"},"MAIN_HOLYSTAFF_MORGANA":{"en":"Adept's Lifetouch Staff","es":"Bastón Sagrado de Morgana"},
+  "2H_HOLYSTAFF_HELL":{"en":"Adept's Fallen Staff","es":"2M Bastón Sagrado Infernal"},"2H_HOLYSTAFF_UNDEAD":{"en":"Adept's Redemption Staff","es":"2M Bastón Sagrado de No-muerto"},
+  "MAIN_HOLYSTAFF_AVALON":{"en":"Adept's Hallowfall","es":"Bastón Sagrado Avaloniano"},"2H_HOLYSTAFF_CRYSTAL":{"en":"Adept's Exalted Staff","es":"2M Bastón Sagrado de Cristal"},
+  "MAIN_NATURESTAFF":{"en":"Journeyman's Nature Staff","es":"Bastón de Naturaleza"},"2H_NATURESTAFF":{"en":"Adept's Great Nature Staff","es":"2M Bastón de Naturaleza"},
+  "2H_WILDSTAFF":{"en":"Adept's Wild Staff","es":"2M Bastón Salvaje"},"MAIN_NATURESTAFF_KEEPER":{"en":"Adept's Druidic Staff","es":"Bastón de Naturaleza del Guardián"},
+  "2H_NATURESTAFF_HELL":{"en":"Adept's Blight Staff","es":"2M Bastón de Naturaleza Infernal"},"2H_NATURESTAFF_KEEPER":{"en":"Adept's Rampant Staff","es":"2M Bastón de Naturaleza del Guardián"},
+  "MAIN_NATURESTAFF_AVALON":{"en":"Adept's Ironroot Staff","es":"Bastón de Naturaleza Avaloniano"},"MAIN_NATURESTAFF_CRYSTAL":{"en":"Adept's Forgebark Staff","es":"Bastón de Naturaleza de Cristal"},
+  "MAIN_DAGGER":{"en":"Journeyman's Dagger","es":"Daga"},"2H_DAGGERPAIR":{"en":"Adept's Dagger Pair","es":"2M Par de Dagas"},
+  "2H_CLAWPAIR":{"en":"Adept's Claws","es":"2M Garras Gemelas"},"MAIN_RAPIER_MORGANA":{"en":"Adept's Bloodletter","es":"Estoque de Morgana"},
+  "MAIN_DAGGER_HELL":{"en":"Adept's Demonfang","es":"Daga Infernal"},
+  "2H_DUALSICKLE_UNDEAD":{"en":"Adept's Deathgivers","es":"2M Hoz Gemelas de No-muerto"},"2H_DAGGER_KATAR_AVALON":{"en":"Adept's Bridled Fury","es":"2M Daga Katar"},
+  "2H_DAGGERPAIR_CRYSTAL":{"en":"Adept's Twin Slayers","es":"2M Par de Dagas de Cristal"},
+  "MAIN_SPEAR":{"en":"Journeyman's Spear","es":"Lanza"},"2H_SPEAR":{"en":"Adept's Pike","es":"2M Lanza"},
+  "2H_GLAIVE":{"en":"Adept's Glaive","es":"2M Glaive"},"MAIN_SPEAR_KEEPER":{"en":"Adept's Heron Spear","es":"Lanza del Guardián"},
+  "2H_HARPOON_HELL":{"en":"Adept's Spirithunter","es":"2M Arpón Infernal"},"2H_TRIDENT_UNDEAD":{"en":"Adept's Trinity Spear","es":"2M Tridente de No-muerto"},
+  "MAIN_SPEAR_LANCE_AVALON":{"en":"Adept's Daybreaker","es":"Lanza Lanza"},"2H_GLAIVE_CRYSTAL":{"en":"Adept's Rift Glaive","es":"2M Glaive de Cristal"},
+  "MAIN_AXE":{"en":"Journeyman's Battleaxe","es":"Hacha"},"2H_AXE":{"en":"Adept's Greataxe","es":"2M Hacha"},
+  "2H_HALBERD":{"en":"Adept's Halberd","es":"2M Alabarda"},"2H_HALBERD_MORGANA":{"en":"Adept's Carrioncaller","es":"2M Alabarda de Morgana"},
+  "2H_SCYTHE_HELL":{"en":"Adept's Infernal Scythe","es":"2M Guadaña Infernal"},"2H_DUALAXE_KEEPER":{"en":"Adept's Bear Paws","es":"2M Hachas Gemelas del Guardián"},
+  "2H_AXE_AVALON":{"en":"Adept's Realmbreaker","es":"2M Hacha Avaloniano"},"2H_SCYTHE_CRYSTAL":{"en":"Adept's Crystal Reaper","es":"2M Guadaña de Cristal"},
+  "MAIN_SWORD":{"en":"Beginner's Broadsword","es":"Espada"},"2H_CLAYMORE":{"en":"Adept's Claymore","es":"2M Mandoble"},
+  "2H_DUALSWORD":{"en":"Adept's Dual Swords","es":"2M Espadas Gemelas"},"MAIN_SCIMITAR_MORGANA":{"en":"Adept's Clarent Blade","es":"Cimitarra de Morgana"},
+  "2H_CLEAVER_HELL":{"en":"Adept's Carving Sword","es":"2M Hacha Cortante Infernal"},"2H_DUALSCIMITAR_UNDEAD":{"en":"Adept's Galatine Pair","es":"2M Cimitarras Gemelas de No-muerto"},
+  "2H_CLAYMORE_AVALON":{"en":"Adept's Kingmaker","es":"2M Mandoble Avaloniano"},"MAIN_SWORD_CRYSTAL":{"en":"Adept's Infinity Blade","es":"Espada de Cristal"},
+  "2H_QUARTERSTAFF":{"en":"Journeyman's Quarterstaff","es":"2M Bastón Largo"},"2H_IRONCLADEDSTAFF":{"en":"Adept's Iron-clad Staff","es":"2M Bastón Acorazado"},
+  "2H_DOUBLEBLADEDSTAFF":{"en":"Adept's Double Bladed Staff","es":"2M Bastón Doble Filo"},"2H_COMBATSTAFF_MORGANA":{"en":"Adept's Black Monk Staff","es":"2M Bastón de Combate de Morgana"},
+  "2H_TWINSCYTHE_HELL":{"en":"Adept's Soulscythe","es":"2M Guadañas Gemelas Infernal"},"2H_ROCKSTAFF_KEEPER":{"en":"Adept's Staff of Balance","es":"2M Bastón de Roca del Guardián"},
+  "2H_QUARTERSTAFF_AVALON":{"en":"Adept's Grailseeker","es":"2M Bastón Largo Avaloniano"},"2H_DOUBLEBLADEDSTAFF_CRYSTAL":{"en":"Adept's Phantom Twinblade","es":"2M Bastón Doble Filo de Cristal"},
+  "MAIN_HAMMER":{"en":"Journeyman's Hammer","es":"Martillo"},"2H_POLEHAMMER":{"en":"Adept's Polehammer","es":"2M Martillo de Asta"},
+  "2H_HAMMER":{"en":"Adept's Great Hammer","es":"2M Martillo"},"2H_HAMMER_UNDEAD":{"en":"Adept's Tombhammer","es":"2M Martillo de No-muerto"},
+  "2H_DUALHAMMER_HELL":{"en":"Adept's Forge Hammers","es":"2M Martillos Gemelos Infernal"},"2H_RAM_KEEPER":{"en":"Adept's Grovekeeper","es":"2M Ariete del Guardián"},
+  "2H_HAMMER_AVALON":{"en":"Adept's Hand of Justice","es":"2M Martillo Avaloniano"},"2H_HAMMER_CRYSTAL":{"en":"Adept's Truebolt Hammer","es":"2M Martillo de Cristal"},
+  "MAIN_MACE":{"en":"Journeyman's Mace","es":"Maza"},"2H_MACE":{"en":"Adept's Heavy Mace","es":"2M Maza"},
+  "2H_FLAIL":{"en":"Adept's Morning Star","es":"2M Mangual"},"MAIN_ROCKMACE_KEEPER":{"en":"Adept's Bedrock Mace","es":"Maza de Roca del Guardián"},
+  "MAIN_MACE_HELL":{"en":"Adept's Incubus Mace","es":"Maza Infernal"},"2H_MACE_MORGANA":{"en":"Adept's Camlann Mace","es":"2M Maza de Morgana"},
+  "2H_DUALMACE_AVALON":{"en":"Adept's Oathkeepers","es":"2M Mazas Gemelas Avaloniano"},"MAIN_MACE_CRYSTAL":{"en":"Adept's Dreadstorm Monarch","es":"Maza de Cristal"},
+  "2H_KNUCKLES_SET1":{"en":"Journeyman's Brawler Gloves","es":"2M Nudilleras SET1"},"2H_KNUCKLES_SET2":{"en":"Adept's Battle Bracers","es":"2M Nudilleras SET2"},
+  "2H_KNUCKLES_SET3":{"en":"Adept's Spiked Gauntlets","es":"2M Nudilleras SET3"},"2H_KNUCKLES_KEEPER":{"en":"Adept's Ursine Maulers","es":"2M Nudilleras del Guardián"},
+  "2H_KNUCKLES_HELL":{"en":"Adept's Hellfire Hands","es":"2M Nudilleras Infernal"},"2H_KNUCKLES_MORGANA":{"en":"Adept's Ravenstrike Cestus","es":"2M Nudilleras de Morgana"},
+  "2H_KNUCKLES_AVALON":{"en":"Adept's Fists of Avalon","es":"2M Nudilleras Avaloniano"},"2H_KNUCKLES_CRYSTAL":{"en":"Adept's Forcepulse Bracers","es":"2M Nudilleras de Cristal"},
+  "2H_SHAPESHIFTER_SET1":{"en":"Journeyman's Prowling Staff","es":"2M Cambiaformas SET1"},"2H_SHAPESHIFTER_SET2":{"en":"Adept's Rootbound Staff","es":"2M Cambiaformas SET2"},
+  "2H_SHAPESHIFTER_SET3":{"en":"Adept's Primal Staff","es":"2M Cambiaformas SET3"},"2H_SHAPESHIFTER_MORGANA":{"en":"Adept's Bloodmoon Staff","es":"2M Cambiaformas de Morgana"},
+  "2H_SHAPESHIFTER_HELL":{"en":"Adept's Hellspawn Staff","es":"2M Cambiaformas Infernal"},"2H_SHAPESHIFTER_KEEPER":{"en":"Adept's Earthrune Staff","es":"2M Cambiaformas del Guardián"},
+  "2H_SHAPESHIFTER_AVALON":{"en":"Adept's Lightcaller","es":"2M Cambiaformas Avaloniano"},"2H_SHAPESHIFTER_CRYSTAL":{"en":"Adept's Stillgaze Staff","es":"2M Cambiaformas de Cristal"},
+  "OFF_SHIELD":{"en":"Beginner's Shield","es":"Escudo"},"OFF_TOWERSHIELD_UNDEAD":{"en":"Adept's Sarcophagus","es":"Escudo de Torre de No-muerto"},
+  "OFF_SHIELD_HELL":{"en":"Adept's Caitiff Shield","es":"Escudo Infernal"},"OFF_SPIKEDSHIELD_MORGANA":{"en":"Adept's Facebreaker","es":"Escudo con Pinchos de Morgana"},
+  "OFF_SHIELD_AVALON":{"en":"Adept's Astral Aegis","es":"Escudo Avaloniano"},"OFF_SHIELD_CRYSTAL":{"en":"Adept's Unbreakable Ward","es":"Escudo de Cristal"},
+  "OFF_BOOK":{"en":"Novice's Tome of Spells","es":"Tomo"},"OFF_ORB_MORGANA":{"en":"Adept's Eye of Secrets","es":"Orbe de Morgana"},
+  "OFF_DEMONSKULL_HELL":{"en":"Adept's Muisak","es":"Cráneo Demonio Infernal"},"OFF_TOTEM_KEEPER":{"en":"Adept's Taproot","es":"Tótem del Guardián"},
+  "OFF_CENSER_AVALON":{"en":"Adept's Celestial Censer","es":"Incensario Avaloniano"},"OFF_TOME_CRYSTAL":{"en":"Adept's Timelocked Grimoire","es":"Grimorio de Cristal"},
+  "OFF_TORCH":{"en":"Journeyman's Torch","es":"Antorcha"},"OFF_HORN_KEEPER":{"en":"Adept's Mistcaller","es":"Cuerno del Guardián"},
+  "OFF_TALISMAN_AVALON":{"en":"Adept's Sacred Scepter","es":"Talismán Avaloniano"},"OFF_LAMP_UNDEAD":{"en":"Adept's Cryptcandle","es":"Lámpara No-muerto"},
+  "OFF_JESTERCANE_HELL":{"en":"Adept's Leering Cane","es":"Bastón Bufón Infernal"},"OFF_TORCH_CRYSTAL":{"en":"Adept's Blueflame Torch","es":"Antorcha de Cristal"},
+  "HEAD_PLATE_SET1":{"en":"Novice's Soldier Helmet","es":"Casco Novato"},"HEAD_PLATE_SET2":{"en":"Adept's Knight Helmet","es":"Casco Caballero"},
+  "HEAD_PLATE_SET3":{"en":"Adept's Guardian Helmet","es":"Casco Guardián"},"HEAD_PLATE_UNDEAD":{"en":"Adept's Graveguard Helmet","es":"Casco Guardatumbas"},
+  "HEAD_PLATE_HELL":{"en":"Adept's Demon Helmet","es":"Casco Demonio"},"HEAD_PLATE_KEEPER":{"en":"Adept's Judicator Helmet","es":"Casco Juez"},
+  "HEAD_PLATE_FEY":{"en":"Adept's Duskweaver Helmet","es":"Casco Tejedor del Crepúsculo"},"HEAD_PLATE_AVALON":{"en":"Adept's Helmet of Valor","es":"Casco de Valor"},
+  "HEAD_LEATHER_SET1":{"en":"Beginner's Mercenary Hood","es":"Capucha Novato"},"HEAD_LEATHER_SET2":{"en":"Adept's Hunter Hood","es":"Capucha Caballero"},
+  "HEAD_LEATHER_SET3":{"en":"Adept's Assassin Hood","es":"Capucha Guardián"},"HEAD_LEATHER_MORGANA":{"en":"Adept's Stalker Hood","es":"Capucha Morgana"},
+  "HEAD_LEATHER_HELL":{"en":"Adept's Hellion Hood","es":"Capucha Demonio"},"HEAD_LEATHER_UNDEAD":{"en":"Adept's Specter Hood","es":"Capucha Guardatumbas"},
+  "HEAD_LEATHER_FEY":{"en":"Adept's Mistwalker Hood","es":"Capucha Tejedor del Crepúsculo"},"HEAD_LEATHER_AVALON":{"en":"Adept's Hood of Tenacity","es":"Capucha de Valor"},
+  "HEAD_LEATHER_DRAGON":{"en":"Adept's Dragonslayer Hood","es":"Capucha Dragón"},"HEAD_CLOTH_SET1":{"en":"Novice's Scholar Cowl","es":"Capucha Novato"},
+  "HEAD_CLOTH_SET2":{"en":"Adept's Cleric Cowl","es":"Capucha Caballero"},"HEAD_CLOTH_SET3":{"en":"Adept's Mage Cowl","es":"Capucha Guardián"},
+  "HEAD_CLOTH_KEEPER":{"en":"Adept's Druid Cowl","es":"Capucha Juez"},"HEAD_CLOTH_HELL":{"en":"Adept's Fiend Cowl","es":"Capucha Demonio"},
+  "HEAD_CLOTH_MORGANA":{"en":"Adept's Cultist Cowl","es":"Capucha Morgana"},"HEAD_CLOTH_FEY":{"en":"Adept's Feyscale Hat","es":"Capucha Tejedor del Crepúsculo"},
+  "HEAD_CLOTH_AVALON":{"en":"Adept's Cowl of Purity","es":"Capucha de Valor"},"HEAD_CLOTH_ROYAL":{"en":"Adept's Royal Cowl","es":"Capucha Real"},
+  "HEAD_LEATHER_ROYAL":{"en":"Adept's Royal Hood","es":"Capucha Real"},"HEAD_PLATE_ROYAL":{"en":"Adept's Royal Helmet","es":"Casco Real"},
+  
+  "ARMOR_PLATE_SET1":{"en":"Novice's Soldier Armor","es":"Armadura Placa Novato"},"ARMOR_PLATE_SET2":{"en":"Adept's Knight Armor","es":"Armadura Placa Caballero"},
+  "ARMOR_PLATE_SET3":{"en":"Adept's Guardian Armor","es":"Armadura Placa Guardián"},"ARMOR_PLATE_UNDEAD":{"en":"Adept's Graveguard Armor","es":"Armadura Placa Guardatumbas"},
+  "ARMOR_PLATE_HELL":{"en":"Adept's Demon Armor","es":"Armadura Placa Demonio"},"ARMOR_PLATE_KEEPER":{"en":"Adept's Judicator Armor","es":"Armadura Placa Juez"},
+  "ARMOR_PLATE_FEY":{"en":"Adept's Duskweaver Armor","es":"Armadura Placa Tejedor del Crepúsculo"},"ARMOR_PLATE_AVALON":{"en":"Adept's Armor of Valor","es":"Armadura Placa de Valor"},
+  "ARMOR_LEATHER_SET1":{"en":"Beginner's Mercenary Jacket","es":"Armadura Cuero Mercenario"},"ARMOR_LEATHER_SET2":{"en":"Adept's Hunter Jacket","es":"Armadura Cuero Cazador"},
+  "ARMOR_LEATHER_SET3":{"en":"Adept's Assassin Jacket","es":"Armadura Cuero Asesino"},"ARMOR_LEATHER_MORGANA":{"en":"Adept's Stalker Jacket","es":"Armadura Cuero Acechador"},
+  "ARMOR_LEATHER_HELL":{"en":"Adept's Hellion Jacket","es":"Armadura Cuero Infierno"},"ARMOR_LEATHER_UNDEAD":{"en":"Adept's Specter Jacket","es":"Armadura Cuero Espectro"},
+  "ARMOR_LEATHER_FEY":{"en":"Adept's Mistwalker Jacket","es":"Armadura Cuero Caminante de la Niebla"},"ARMOR_LEATHER_AVALON":{"en":"Adept's Jacket of Tenacity","es":"Armadura Cuero de Valor"},
+  "ARMOR_LEATHER_DRAGON":{"en":"Adept's Dragonslayer Jacket","es":"Armadura Cuero de Dragón"},"ARMOR_CLOTH_SET1":{"en":"Novice's Scholar Robe","es":"Armadura Tela Novato"},
+  "ARMOR_CLOTH_SET2":{"en":"Adept's Cleric Robe","es":"Armadura Tela Erudito"},"ARMOR_CLOTH_SET3":{"en":"Adept's Mage Robe","es":"Armadura Tela Erudito"},
+  "ARMOR_CLOTH_KEEPER":{"en":"Adept's Druid Robe","es":"Armadura Tela Druida"},"ARMOR_CLOTH_HELL":{"en":"Adept's Fiend Robe","es":"Armadura Tela Demonio"},
+  "ARMOR_CLOTH_MORGANA":{"en":"Adept's Cultist Robe","es":"Armadura Tela Cultista"},"ARMOR_CLOTH_FEY":{"en":"Adept's Feyscale Robe","es":"Armadura Tela Feérica"},
+  "ARMOR_CLOTH_AVALON":{"en":"Adept's Robe of Purity","es":"Armadura Tela Pureza"},"ARMOR_CLOTH_ROYAL":{"en":"Adept's Royal Robe","es":"Armadura Tela Real"},
+  "ARMOR_LEATHER_ROYAL":{"en":"Adept's Royal Jacket","es":"Armadura Cuero Real"},"ARMOR_PLATE_ROYAL":{"en":"Adept's Royal Armor","es":"Armadura Placa Real"},
+  
+  "SHOES_PLATE_SET1":{"en":"Novice's Soldier Boots","es":"Botas Novato"},"SHOES_PLATE_SET2":{"en":"Adept's Knight Boots","es":"Botas Caballero"},
+  "SHOES_PLATE_SET3":{"en":"Adept's Guardian Boots","es":"Botas Guardián"},"SHOES_PLATE_UNDEAD":{"en":"Adept's Graveguard Boots","es":"Botas Guardatumbas"},
+  "SHOES_PLATE_HELL":{"en":"Adept's Demon Boots","es":"Botas Demonio"},"SHOES_PLATE_KEEPER":{"en":"Adept's Judicator Boots","es":"Botas Juez"},
+  "SHOES_PLATE_FEY":{"en":"Adept's Duskweaver Boots","es":"Botas Tejedor del Crepúsculo"},"SHOES_PLATE_AVALON":{"en":"Adept's Boots of Valor","es":"Botas de Valor"},
+  "SHOES_LEATHER_SET1":{"en":"Beginner's Mercenary Shoes","es":"Botas Novato"},"SHOES_LEATHER_SET2":{"en":"Adept's Hunter Shoes","es":"Botas Caballero"},
+  "SHOES_LEATHER_SET3":{"en":"Adept's Assassin Shoes","es":"Botas Guardián"},"SHOES_LEATHER_MORGANA":{"en":"Adept's Stalker Shoes","es":"Botas Morgana"},
+  "SHOES_LEATHER_HELL":{"en":"Adept's Hellion Shoes","es":"Botas Demonio"},"SHOES_LEATHER_UNDEAD":{"en":"Adept's Specter Shoes","es":"Botas Guardatumbas"},
+  "SHOES_LEATHER_FEY":{"en":"Adept's Mistwalker Shoes","es":"Botas Tejedor del Crepúsculo"},"SHOES_LEATHER_AVALON":{"en":"Adept's Shoes of Tenacity","es":"Botas de Valor"},
+  "SHOES_LEATHER_DRAGON":{"en":"Adept's Dragonslayer Shoes","es":"Botas Dragón"},"SHOES_CLOTH_SET1":{"en":"Novice's Scholar Sandals","es":"Sandalias Novato"},
+  "SHOES_CLOTH_SET2":{"en":"Adept's Cleric Sandals","es":"Sandalias Caballero"},"SHOES_CLOTH_SET3":{"en":"Adept's Mage Sandals","es":"Sandalias Guardián"},
+  "SHOES_CLOTH_KEEPER":{"en":"Adept's Druid Sandals","es":"Sandalias Juez"},"SHOES_CLOTH_HELL":{"en":"Adept's Fiend Sandals","es":"Sandalias Demonio"},
+  "SHOES_CLOTH_MORGANA":{"en":"Adept's Cultist Sandals","es":"Sandalias Morgana"},"SHOES_CLOTH_FEY":{"en":"Adept's Feyscale Sandals","es":"Sandalias Tejedor del Crepúsculo"},
+  "SHOES_CLOTH_AVALON":{"en":"Adept's Sandals of Purity","es":"Sandalias de Valor"},"SHOES_CLOTH_ROYAL":{"en":"Adept's Royal Sandals","es":"Sandalias Real"},
+  "SHOES_LEATHER_ROYAL":{"en":"Adept's Royal Shoes","es":"Botas Real"},"SHOES_PLATE_ROYAL":{"en":"Adept's Royal Boots","es":"Botas Real"},
+  
+  "CAPEITEM_FW_BRIDGEWATCH":{"en":"Adept's Bridgewatch Cape","es":"Capa Puente Vigía"},"CAPEITEM_FW_FORTSTERLING":{"en":"Adept's Fort Sterling Cape","es":"Capa Fort Sterling"},
+  "CAPEITEM_FW_LYMHURST":{"en":"Adept's Lymhurst Cape","es":"Capa Lymhurst"},"CAPEITEM_FW_MARTLOCK":{"en":"Adept's Martlock Cape","es":"Capa Martlock"},
+  "CAPEITEM_FW_THETFORD":{"en":"Adept's Thetford Cape","es":"Capa Thetford"},"CAPEITEM_FW_CAERLEON":{"en":"Adept's Caerleon Cape","es":"Capa Caerleon"},
+  "CAPEITEM_FW_BRECILIEN":{"en":"Adept's Brecilien Cape","es":"Capa Brecilien"},"CAPEITEM_AVALON":{"en":"Adept's Avalonian Cape","es":"Capa Avaloniana"},
+  "CAPEITEM_SMUGGLER":{"en":"Adept's Smuggler Cape","es":"Capa Contrabandista"},"CAPEITEM_HERETIC":{"en":"Adept's Heretic Cape","es":"Capa Hereje"},
+  "CAPEITEM_UNDEAD":{"en":"Adept's Undead Cape","es":"Capa No-muerto"},"CAPEITEM_KEEPER":{"en":"Adept's Keeper Cape","es":"Capa Guardián"},
+  "CAPEITEM_MORGANA":{"en":"Adept's Morgana Cape","es":"Capa Morgana"},"CAPEITEM_DEMON":{"en":"Adept's Demon Cape","es":"Capa Demonio"},
+  "CAPEITEM_FW_BRIDGEWATCH_BP":{"en":"Adept's Bridgewatch Crest","es":"Capa Puente Vigía"},"CAPEITEM_FW_FORTSTERLING_BP":{"en":"Adept's Fort Sterling Crest","es":"Capa Fort Sterling"},
+  "CAPEITEM_FW_LYMHURST_BP":{"en":"Adept's Lymhurst Crest","es":"Capa Lymhurst"},"CAPEITEM_FW_MARTLOCK_BP":{"en":"Adept's Martlock Crest","es":"Capa Martlock"},
+  "CAPEITEM_FW_THETFORD_BP":{"en":"Adept's Thetford Crest","es":"Capa Thetford"},"CAPEITEM_FW_CAERLEON_BP":{"en":"Adept's Caerleon Crest","es":"Capa Caerleon"},
+  "CAPEITEM_SMUGGLER_BP":{"en":"Adept's Smuggler Crest","es":"Capa Contrabandista"},"CAPEITEM_FW_BRECILIEN_BP":{"en":"Adept's Brecilien Crest","es":"Capa Brecilien"},
+  "CAPEITEM_AVALON_BP":{"en":"Adept's Avalonian Crest","es":"Capa Avaloniana"},"CAPEITEM_HERETIC_BP":{"en":"Adept's Heretic Crest","es":"Capa Hereje"},
+  "CAPEITEM_UNDEAD_BP":{"en":"Adept's Undead Crest","es":"Capa No-muerto"},"CAPEITEM_KEEPER_BP":{"en":"Adept's Keeper Crest","es":"Capa Guardián"},
+  "CAPEITEM_MORGANA_BP":{"en":"Adept's Morgana Crest","es":"Capa Morgana"},"CAPEITEM_DEMON_BP":{"en":"Adept's Demon Crest","es":"Capa Demonio"},
+  "MEAL_GRILLEDFISH":{"en":"Grilled Fish","es":"Pescado a la Parrilla"},"MEAL_SEAWEEDSALAD":{"en":"Seaweed Salad","es":"Ensalada de Algas"},
+  "MEAL_SOUP":{"en":"Carrot Soup","es":"Sopa"},"MEAL_SOUP_FISH":{"en":"Greenmoor Clam Soup","es":"Sopa de Pescado"},
+  "MEAL_SALAD":{"en":"Bean Salad","es":"Ensalada"},"MEAL_SALAD_FISH":{"en":"Shallowshore Squid Salad","es":"Ensalada de Pescado"},
+  "MEAL_PIE":{"en":"Chicken Pie","es":"Pastel"},"MEAL_PIE_FISH":{"en":"Upland Coldeye Pie","es":"Pastel de Pescado"},
+  "MEAL_OMELETTE":{"en":"Chicken Omelette","es":"Tortilla de Pollo"},"MEAL_OMELETTE_FISH":{"en":"Lowriver Crab Omelette","es":"Tortilla de Cangrejo"},
+  "MEAL_OMELETTE_AVALON":{"en":"Avalonian Chicken Omelette","es":"Tortilla Avaloniana"},"MEAL_OMELETTE_DRAGONAREA":{"en":"Carefree Leyfin Omelette","es":"Tortilla Leyfin"},
+  "MEAL_STEW":{"en":"Goat Stew","es":"Estofado"},"MEAL_STEW_FISH":{"en":"Greenriver Eel Stew","es":"Estofado de Pescado"},
+  "MEAL_STEW_AVALON":{"en":"Avalonian Goat Stew","es":"Estofado Avaloniano"},"MEAL_SANDWICH":{"en":"Goat Sandwich","es":"Sándwich"},
+  "MEAL_SANDWICH_FISH":{"en":"Stonestream Lurcher Sandwich","es":"Sándwich de Pescado"},"MEAL_SANDWICH_AVALON":{"en":"Avalonian Goat Sandwich","es":"Sándwich Avaloniano"},
+  "MEAL_ROAST":{"en":"Roast Chicken","es":"Asado"},"MEAL_ROAST_FISH":{"en":"Roasted Whitefog Snapper","es":"Asado de Pescado"},
+  "MEAL_SPECIAL_FOOD_DRAKE_EGG":{"en":"Drake Egg Biscuits","es":"Huevo de Draco"},
+  "POTION_HEAL":{"en":"Minor Healing Potion","es":"Poción de Curación"},"POTION_ENERGY":{"en":"Minor Energy Potion","es":"Poción de Energía"},
+  "POTION_REVIVE":{"en":"Minor Gigantify Potion","es":"Poción de Revivir"},"POTION_STONESKIN":{"en":"Minor Resistance Potion","es":"Poción de Piel de Piedra"},
+  "POTION_SLOWFIELD":{"en":"Minor Sticky Potion","es":"Poción de Campo Lento"},"POTION_COOLDOWN":{"en":"Minor Poison Potion","es":"Poción de Enfriamiento"},
+  "POTION_CLEANSE":{"en":"Invisibility Potion","es":"Poción de Limpieza"},"POTION_MOB_RESET":{"en":"Minor Calming Potion","es":"Poción de Reinicio Mobs"},
+  "POTION_CLEANSE2":{"en":"Minor Cleansing Potion","es":"Poción de Limpieza Menor"},"POTION_ACID":{"en":"Minor Acid Potion","es":"Poción de Ácido"},
+  "POTION_BERSERK":{"en":"Minor Berserk Potion","es":"Poción de Furia"},"POTION_LAVA":{"en":"Minor Hellfire Potion","es":"Poción de Lava"},
+  "POTION_GATHER":{"en":"Minor Gathering Potion","es":"Poción de Recolección"},"POTION_TORNADO":{"en":"Minor Tornado in a Bottle","es":"Poción de Tornado"},
+  "POTION_LIFEWARD":{"en":"Minor Lifeward Potion","es":"Poción de Protección de Vida"}
+};
+
+// Slots y sus patrones de regex
+const SLOTS=[
+ {k:"weapon",re:/^(MAIN|2H)_/,l:"Arma",ov:1},{k:"off",re:/^OFF_/,l:"Mano secundaria",ov:1},
+ {k:"head",re:/^HEAD_/,l:"Casco",ov:1},{k:"armor",re:/^ARMOR_/,l:"Armadura",ov:1},
+ {k:"shoes",re:/^SHOES_/,l:"Botas",ov:1},{k:"cape",re:/^CAPEITEM_/,l:"Capa"},
+ {k:"food",re:/^MEAL_/,l:"Comida"},{k:"potion",re:/^POTION_/,l:"Poción"}
+];
+
+const TH={
+  purple:{c:"#b98cf0",b:"#6e4aa3",g:"#54346f"},
+  red:{c:"#f08c8c",b:"#a34a4a",g:"#6f3434"},
+  blue:{c:"#8cb9f0",b:"#4a6ea3",g:"#34546f"},
+  green:{c:"#8cf0a8",b:"#4aa36e",g:"#346f4a"},
+  gold:{c:"#f0cf8c",b:"#a38a4a",g:"#6f5b34"},
+  brown:{c:"#d9b08c",b:"#8a6244",g:"#5a3f2a"}
+};
+
+// color propio -> mismo formato que los temas (c = claro, b = borde/base, g = brillo oscuro del fondo)
+function mkTheme(hex){
+  const n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&255;
+  const mix=(k,t)=>"#"+[r,g,b].map(v=>Math.round(v+(t-v)*k).toString(16).padStart(2,"0")).join("");
+  return {c:mix(.45,255),b:hex,g:mix(.4,0)};
+}
+
+// ============================================================================
+// CATÁLOGO DE ÍTEMS EMBEBIDO (desde items_categorized.json)
+// ============================================================================
+const ITEM_CATALOG = {
+  "weapon": {
+    "2H_TOOL_TRACKING": "Journeyman's Tracking Toolkit",
+    "2H_TOOL_PICK": "Beginner's Pickaxe",
+    "2H_TOOL_PICK_AVALON": "Adept's Avalonian Pickaxe",
+    "2H_TOOL_HAMMER": "Beginner's Stone Hammer",
+    "2H_TOOL_HAMMER_AVALON": "Adept's Avalonian Stone Hammer",
+    "2H_TOOL_AXE": "Beginner's Axe",
+    "2H_TOOL_AXE_AVALON": "Adept's Avalonian Axe",
+    "2H_TOOL_SICKLE": "Beginner's Sickle",
+    "2H_TOOL_SICKLE_AVALON": "Adept's Avalonian Sickle",
+    "2H_TOOL_KNIFE": "Beginner's Skinning Knife",
+    "2H_TOOL_KNIFE_AVALON": "Adept's Avalonian Skinning Knife",
+    "2H_TOOL_SIEGEHAMMER": "Novice's Siege Hammer",
+    "2H_TOOL_SIEGEHAMMER_AVALON": "Adept's Avalonian Siege Hammer",
+    "2H_TOOL_FISHINGROD": "Journeyman's Fishing Rod",
+    "2H_TOOL_FISHINGROD_AVALON": "Adept's Avalonian Fishing Rod",
+    "2H_BOW": "Novice's Bow",
+    "2H_WARBOW": "Adept's Warbow",
+    "2H_LONGBOW": "Adept's Longbow",
+    "2H_LONGBOW_UNDEAD": "Adept's Whispering Bow",
+    "2H_BOW_HELL": "Adept's Wailing Bow",
+    "2H_BOW_KEEPER": "Adept's Bow of Badon",
+    "2H_BOW_AVALON": "Adept's Mistpiercer",
+    "2H_BOW_CRYSTAL": "Adept's Skystrider Bow",
+    "2H_CROSSBOW": "Journeyman's Crossbow",
+    "2H_CROSSBOWLARGE": "Adept's Heavy Crossbow",
+    "MAIN_1HCROSSBOW": "Adept's Light Crossbow",
+    "2H_REPEATINGCROSSBOW_UNDEAD": "Adept's Weeping Repeater",
+    "2H_DUALCROSSBOW_HELL": "Adept's Boltcasters",
+    "2H_CROSSBOWLARGE_MORGANA": "Adept's Siegebow",
+    "2H_CROSSBOW_CANNON_AVALON": "Adept's Energy Shaper",
+    "2H_DUALCROSSBOW_CRYSTAL": "Adept's Arclight Blasters",
+    "MAIN_CURSEDSTAFF": "Journeyman's Cursed Staff",
+    "2H_CURSEDSTAFF": "Adept's Great Cursed Staff",
+    "2H_DEMONICSTAFF": "Adept's Demonic Staff",
+    "MAIN_CURSEDSTAFF_UNDEAD": "Adept's Lifecurse Staff",
+    "2H_SKULLORB_HELL": "Adept's Cursed Skull",
+    "2H_CURSEDSTAFF_MORGANA": "Adept's Damnation Staff",
+    "MAIN_CURSEDSTAFF_AVALON": "Adept's Shadowcaller",
+    "MAIN_CURSEDSTAFF_CRYSTAL": "Adept's Rotcaller Staff",
+    "MAIN_FIRESTAFF": "Novice's Fire Staff",
+    "2H_FIRESTAFF": "Adept's Great Fire Staff",
+    "2H_INFERNOSTAFF": "Adept's Infernal Staff",
+    "MAIN_FIRESTAFF_KEEPER": "Adept's Wildfire Staff",
+    "2H_FIRESTAFF_HELL": "Adept's Brimstone Staff",
+    "2H_INFERNOSTAFF_MORGANA": "Adept's Blazing Staff",
+    "2H_FIRE_RINGPAIR_AVALON": "Adept's Dawnsong",
+    "MAIN_FIRESTAFF_CRYSTAL": "Adept's Flamewalker Staff",
+    "MAIN_FROSTSTAFF": "Journeyman's Frost Staff",
+    "2H_FROSTSTAFF": "Adept's Great Frost Staff",
+    "2H_GLACIALSTAFF": "Adept's Glacial Staff",
+    "MAIN_FROSTSTAFF_KEEPER": "Adept's Hoarfrost Staff",
+    "2H_ICEGAUNTLETS_HELL": "Adept's Icicle Staff",
+    "2H_ICECRYSTAL_UNDEAD": "Adept's Permafrost Prism",
+    "MAIN_FROSTSTAFF_AVALON": "Adept's Chillhowl",
+    "2H_FROSTSTAFF_CRYSTAL": "Adept's Arctic Staff",
+    "MAIN_ARCANESTAFF": "Journeyman's Arcane Staff",
+    "2H_ARCANESTAFF": "Adept's Great Arcane Staff",
+    "2H_ENIGMATICSTAFF": "Adept's Enigmatic Staff",
+    "MAIN_ARCANESTAFF_UNDEAD": "Adept's Witchwork Staff",
+    "2H_ARCANESTAFF_HELL": "Adept's Occult Staff",
+    "2H_ENIGMATICORB_MORGANA": "Adept's Malevolent Locus",
+    "2H_ARCANE_RINGPAIR_AVALON": "Adept's Evensong",
+    "2H_ARCANESTAFF_CRYSTAL": "Adept's Astral Staff",
+    "MAIN_HOLYSTAFF": "Journeyman's Holy Staff",
+    "2H_HOLYSTAFF": "Adept's Great Holy Staff",
+    "2H_DIVINESTAFF": "Adept's Divine Staff",
+    "MAIN_HOLYSTAFF_MORGANA": "Adept's Lifetouch Staff",
+    "2H_HOLYSTAFF_HELL": "Adept's Fallen Staff",
+    "2H_HOLYSTAFF_UNDEAD": "Adept's Redemption Staff",
+    "MAIN_HOLYSTAFF_AVALON": "Adept's Hallowfall",
+    "2H_HOLYSTAFF_CRYSTAL": "Adept's Exalted Staff",
+    "MAIN_NATURESTAFF": "Journeyman's Nature Staff",
+    "2H_NATURESTAFF": "Adept's Great Nature Staff",
+    "2H_WILDSTAFF": "Adept's Wild Staff",
+    "MAIN_NATURESTAFF_KEEPER": "Adept's Druidic Staff",
+    "2H_NATURESTAFF_HELL": "Adept's Blight Staff",
+    "2H_NATURESTAFF_KEEPER": "Adept's Rampant Staff",
+    "MAIN_NATURESTAFF_AVALON": "Adept's Ironroot Staff",
+    "MAIN_NATURESTAFF_CRYSTAL": "Adept's Forgebark Staff",
+    "MAIN_DAGGER": "Journeyman's Dagger",
+    "2H_DAGGERPAIR": "Adept's Dagger Pair",
+    "2H_CLAWPAIR": "Adept's Claws",
+    "MAIN_RAPIER_MORGANA": "Adept's Bloodletter",
+    "MAIN_DAGGER_HELL": "Adept's Demonfang",
+    "2H_DUALSICKLE_UNDEAD": "Adept's Deathgivers",
+    "2H_DAGGER_KATAR_AVALON": "Adept's Bridled Fury",
+    "2H_DAGGERPAIR_CRYSTAL": "Adept's Twin Slayers",
+    "MAIN_SPEAR": "Journeyman's Spear",
+    "2H_SPEAR": "Adept's Pike",
+    "2H_GLAIVE": "Adept's Glaive",
+    "MAIN_SPEAR_KEEPER": "Adept's Heron Spear",
+    "2H_HARPOON_HELL": "Adept's Spirithunter",
+    "2H_TRIDENT_UNDEAD": "Adept's Trinity Spear",
+    "MAIN_SPEAR_LANCE_AVALON": "Adept's Daybreaker",
+    "2H_GLAIVE_CRYSTAL": "Adept's Rift Glaive",
+    "MAIN_AXE": "Journeyman's Battleaxe",
+    "2H_AXE": "Adept's Greataxe",
+    "2H_HALBERD": "Adept's Halberd",
+    "2H_HALBERD_MORGANA": "Adept's Carrioncaller",
+    "2H_SCYTHE_HELL": "Adept's Infernal Scythe",
+    "2H_DUALAXE_KEEPER": "Adept's Bear Paws",
+    "2H_AXE_AVALON": "Adept's Realmbreaker",
+    "2H_SCYTHE_CRYSTAL": "Adept's Crystal Reaper",
+    "MAIN_SWORD": "Beginner's Broadsword",
+    "2H_CLAYMORE": "Adept's Claymore",
+    "2H_DUALSWORD": "Adept's Dual Swords",
+    "MAIN_SCIMITAR_MORGANA": "Adept's Clarent Blade",
+    "2H_CLEAVER_HELL": "Adept's Carving Sword",
+    "2H_DUALSCIMITAR_UNDEAD": "Adept's Galatine Pair",
+    "2H_CLAYMORE_AVALON": "Adept's Kingmaker",
+    "MAIN_SWORD_CRYSTAL": "Adept's Infinity Blade",
+    "2H_QUARTERSTAFF": "Journeyman's Quarterstaff",
+    "2H_IRONCLADEDSTAFF": "Adept's Iron-clad Staff",
+    "2H_DOUBLEBLADEDSTAFF": "Adept's Double Bladed Staff",
+    "2H_COMBATSTAFF_MORGANA": "Adept's Black Monk Staff",
+    "2H_TWINSCYTHE_HELL": "Adept's Soulscythe",
+    "2H_ROCKSTAFF_KEEPER": "Adept's Staff of Balance",
+    "2H_QUARTERSTAFF_AVALON": "Adept's Grailseeker",
+    "2H_DOUBLEBLADEDSTAFF_CRYSTAL": "Adept's Phantom Twinblade",
+    "MAIN_HAMMER": "Journeyman's Hammer",
+    "2H_POLEHAMMER": "Adept's Polehammer",
+    "2H_HAMMER": "Adept's Great Hammer",
+    "2H_HAMMER_UNDEAD": "Adept's Tombhammer",
+    "2H_DUALHAMMER_HELL": "Adept's Forge Hammers",
+    "2H_RAM_KEEPER": "Adept's Grovekeeper",
+    "2H_HAMMER_AVALON": "Adept's Hand of Justice",
+    "2H_HAMMER_CRYSTAL": "Adept's Truebolt Hammer",
+    "MAIN_MACE": "Journeyman's Mace",
+    "2H_MACE": "Adept's Heavy Mace",
+    "2H_FLAIL": "Adept's Morning Star",
+    "MAIN_ROCKMACE_KEEPER": "Adept's Bedrock Mace",
+    "MAIN_MACE_HELL": "Adept's Incubus Mace",
+    "2H_MACE_MORGANA": "Adept's Camlann Mace",
+    "2H_DUALMACE_AVALON": "Adept's Oathkeepers",
+    "MAIN_MACE_CRYSTAL": "Adept's Dreadstorm Monarch",
+    "2H_KNUCKLES_SET1": "Journeyman's Brawler Gloves",
+    "2H_KNUCKLES_SET2": "Adept's Battle Bracers",
+    "2H_KNUCKLES_SET3": "Adept's Spiked Gauntlets",
+    "2H_KNUCKLES_KEEPER": "Adept's Ursine Maulers",
+    "2H_KNUCKLES_HELL": "Adept's Hellfire Hands",
+    "2H_KNUCKLES_MORGANA": "Adept's Ravenstrike Cestus",
+    "2H_KNUCKLES_AVALON": "Adept's Fists of Avalon",
+    "2H_KNUCKLES_CRYSTAL": "Adept's Forcepulse Bracers",
+    "2H_SHAPESHIFTER_SET1": "Journeyman's Prowling Staff",
+    "2H_SHAPESHIFTER_SET2": "Adept's Rootbound Staff",
+    "2H_SHAPESHIFTER_SET3": "Adept's Primal Staff",
+    "2H_SHAPESHIFTER_MORGANA": "Adept's Bloodmoon Staff",
+    "2H_SHAPESHIFTER_HELL": "Adept's Hellspawn Staff",
+    "2H_SHAPESHIFTER_KEEPER": "Adept's Earthrune Staff",
+    "2H_SHAPESHIFTER_AVALON": "Adept's Lightcaller",
+    "2H_SHAPESHIFTER_CRYSTAL": "Adept's Stillgaze Staff"
+  },
+  "off": {
+    "OFF_SHIELD": "Beginner's Shield",
+    "OFF_TOWERSHIELD_UNDEAD": "Adept's Sarcophagus",
+    "OFF_SHIELD_HELL": "Adept's Caitiff Shield",
+    "OFF_SPIKEDSHIELD_MORGANA": "Adept's Facebreaker",
+    "OFF_SHIELD_AVALON": "Adept's Astral Aegis",
+    "OFF_SHIELD_CRYSTAL": "Adept's Unbreakable Ward",
+    "OFF_BOOK": "Novice's Tome of Spells",
+    "OFF_ORB_MORGANA": "Adept's Eye of Secrets",
+    "OFF_DEMONSKULL_HELL": "Adept's Muisak",
+    "OFF_TOTEM_KEEPER": "Adept's Taproot",
+    "OFF_CENSER_AVALON": "Adept's Celestial Censer",
+    "OFF_TOME_CRYSTAL": "Adept's Timelocked Grimoire",
+    "OFF_TORCH": "Journeyman's Torch",
+    "OFF_HORN_KEEPER": "Adept's Mistcaller",
+    "OFF_TALISMAN_AVALON": "Adept's Sacred Scepter",
+    "OFF_LAMP_UNDEAD": "Adept's Cryptcandle",
+    "OFF_JESTERCANE_HELL": "Adept's Leering Cane",
+    "OFF_TORCH_CRYSTAL": "Adept's Blueflame Torch"
+  },
+  "head": {
+    "HEAD_PLATE_SET1": "Novice's Soldier Helmet",
+    "HEAD_PLATE_SET2": "Adept's Knight Helmet",
+    "HEAD_PLATE_SET3": "Adept's Guardian Helmet",
+    "HEAD_PLATE_UNDEAD": "Adept's Graveguard Helmet",
+    "HEAD_PLATE_HELL": "Adept's Demon Helmet",
+    "HEAD_PLATE_KEEPER": "Adept's Judicator Helmet",
+    "HEAD_PLATE_FEY": "Adept's Duskweaver Helmet",
+    "HEAD_PLATE_AVALON": "Adept's Helmet of Valor",
+    "HEAD_LEATHER_SET1": "Beginner's Mercenary Hood",
+    "HEAD_LEATHER_SET2": "Adept's Hunter Hood",
+    "HEAD_LEATHER_SET3": "Adept's Assassin Hood",
+    "HEAD_LEATHER_MORGANA": "Adept's Stalker Hood",
+    "HEAD_LEATHER_HELL": "Adept's Hellion Hood",
+    "HEAD_LEATHER_UNDEAD": "Adept's Specter Hood",
+    "HEAD_LEATHER_FEY": "Adept's Mistwalker Hood",
+    "HEAD_LEATHER_AVALON": "Adept's Hood of Tenacity",
+    "HEAD_LEATHER_DRAGON": "Adept's Dragonslayer Hood",
+    "HEAD_CLOTH_SET1": "Novice's Scholar Cowl",
+    "HEAD_CLOTH_SET2": "Adept's Cleric Cowl",
+    "HEAD_CLOTH_SET3": "Adept's Mage Cowl",
+    "HEAD_CLOTH_KEEPER": "Adept's Druid Cowl",
+    "HEAD_CLOTH_HELL": "Adept's Fiend Cowl",
+    "HEAD_CLOTH_MORGANA": "Adept's Cultist Cowl",
+    "HEAD_CLOTH_FEY": "Adept's Feyscale Hat",
+    "HEAD_CLOTH_AVALON": "Adept's Cowl of Purity",
+    "HEAD_CLOTH_ROYAL": "Adept's Royal Cowl",
+    "HEAD_LEATHER_ROYAL": "Adept's Royal Hood",
+    "HEAD_PLATE_ROYAL": "Adept's Royal Helmet",
+    "HEAD_GATHERER_FIBER": "Adept's Harvester Cap",
+    "HEAD_GATHERER_HIDE": "Adept's Skinner Cap",
+    "HEAD_GATHERER_ORE": "Adept's Miner Cap",
+    "HEAD_GATHERER_ROCK": "Adept's Quarrier Cap",
+    "HEAD_GATHERER_WOOD": "Adept's Lumberjack Cap",
+    "HEAD_GATHERER_FISH": "Adept's Fisherman Cap",
+  },
+  "armor": {
+    "ARMOR_PLATE_SET1": "Novice's Soldier Armor",
+    "ARMOR_PLATE_SET2": "Adept's Knight Armor",
+    "ARMOR_PLATE_SET3": "Adept's Guardian Armor",
+    "ARMOR_PLATE_UNDEAD": "Adept's Graveguard Armor",
+    "ARMOR_PLATE_HELL": "Adept's Demon Armor",
+    "ARMOR_PLATE_KEEPER": "Adept's Judicator Armor",
+    "ARMOR_PLATE_FEY": "Adept's Duskweaver Armor",
+    "ARMOR_PLATE_AVALON": "Adept's Armor of Valor",
+    "ARMOR_LEATHER_SET1": "Beginner's Mercenary Jacket",
+    "ARMOR_LEATHER_SET2": "Adept's Hunter Jacket",
+    "ARMOR_LEATHER_SET3": "Adept's Assassin Jacket",
+    "ARMOR_LEATHER_MORGANA": "Adept's Stalker Jacket",
+    "ARMOR_LEATHER_HELL": "Adept's Hellion Jacket",
+    "ARMOR_LEATHER_UNDEAD": "Adept's Specter Jacket",
+    "ARMOR_LEATHER_FEY": "Adept's Mistwalker Jacket",
+    "ARMOR_LEATHER_AVALON": "Adept's Jacket of Tenacity",
+    "ARMOR_LEATHER_DRAGON": "Adept's Dragonslayer Jacket",
+    "ARMOR_CLOTH_SET1": "Novice's Scholar Robe",
+    "ARMOR_CLOTH_SET2": "Adept's Cleric Robe",
+    "ARMOR_CLOTH_SET3": "Adept's Mage Robe",
+    "ARMOR_CLOTH_KEEPER": "Adept's Druid Robe",
+    "ARMOR_CLOTH_HELL": "Adept's Fiend Robe",
+    "ARMOR_CLOTH_MORGANA": "Adept's Cultist Robe",
+    "ARMOR_CLOTH_FEY": "Adept's Feyscale Robe",
+    "ARMOR_CLOTH_AVALON": "Adept's Robe of Purity",
+    "ARMOR_CLOTH_ROYAL": "Adept's Royal Robe",
+    "ARMOR_LEATHER_ROYAL": "Adept's Royal Jacket",
+    "ARMOR_PLATE_ROYAL": "Adept's Royal Armor",
+    "ARMOR_GATHERER_FIBER": "Adept's Harvester Garb",
+    "ARMOR_GATHERER_HIDE": "Adept's Skinner Garb",
+    "ARMOR_GATHERER_ORE": "Adept's Miner Garb",
+    "ARMOR_GATHERER_ROCK": "Adept's Quarrier Garb",
+    "ARMOR_GATHERER_WOOD": "Adept's Lumberjack Garb",
+    "ARMOR_GATHERER_FISH": "Adept's Fisherman Garb",
+  },
+  "shoes": {
+    "SHOES_PLATE_SET1": "Novice's Soldier Boots",
+    "SHOES_PLATE_SET2": "Adept's Knight Boots",
+    "SHOES_PLATE_SET3": "Adept's Guardian Boots",
+    "SHOES_PLATE_UNDEAD": "Adept's Graveguard Boots",
+    "SHOES_PLATE_HELL": "Adept's Demon Boots",
+    "SHOES_PLATE_KEEPER": "Adept's Judicator Boots",
+    "SHOES_PLATE_FEY": "Adept's Duskweaver Boots",
+    "SHOES_PLATE_AVALON": "Adept's Boots of Valor",
+    "SHOES_LEATHER_SET1": "Beginner's Mercenary Shoes",
+    "SHOES_LEATHER_SET2": "Adept's Hunter Shoes",
+    "SHOES_LEATHER_SET3": "Adept's Assassin Shoes",
+    "SHOES_LEATHER_MORGANA": "Adept's Stalker Shoes",
+    "SHOES_LEATHER_HELL": "Adept's Hellion Shoes",
+    "SHOES_LEATHER_UNDEAD": "Adept's Specter Shoes",
+    "SHOES_LEATHER_FEY": "Adept's Mistwalker Shoes",
+    "SHOES_LEATHER_AVALON": "Adept's Shoes of Tenacity",
+    "SHOES_LEATHER_DRAGON": "Adept's Dragonslayer Shoes",
+    "SHOES_CLOTH_SET1": "Novice's Scholar Sandals",
+    "SHOES_CLOTH_SET2": "Adept's Cleric Sandals",
+    "SHOES_CLOTH_SET3": "Adept's Mage Sandals",
+    "SHOES_CLOTH_KEEPER": "Adept's Druid Sandals",
+    "SHOES_CLOTH_HELL": "Adept's Fiend Sandals",
+    "SHOES_CLOTH_MORGANA": "Adept's Cultist Sandals",
+    "SHOES_CLOTH_FEY": "Adept's Feyscale Sandals",
+    "SHOES_CLOTH_AVALON": "Adept's Sandals of Purity",
+    "SHOES_CLOTH_ROYAL": "Adept's Royal Sandals",
+    "SHOES_LEATHER_ROYAL": "Adept's Royal Shoes",
+    "SHOES_PLATE_ROYAL": "Adept's Royal Boots",
+    "SHOES_GATHERER_FIBER": "Adept's Harvester Workboots",
+    "SHOES_GATHERER_HIDE": "Adept's Skinner Workboots",
+    "SHOES_GATHERER_ORE": "Adept's Miner Workboots",
+    "SHOES_GATHERER_ROCK": "Adept's Quarrier Workboots",
+    "SHOES_GATHERER_WOOD": "Adept's Lumberjack Workboots",
+    "SHOES_GATHERER_FISH": "Adept's Fisherman Workboots",
+  },
+  "cape": {
+    "CAPEITEM_FW_BRIDGEWATCH": "Adept's Bridgewatch Cape",
+    "CAPEITEM_FW_FORTSTERLING": "Adept's Fort Sterling Cape",
+    "CAPEITEM_FW_LYMHURST": "Adept's Lymhurst Cape",
+    "CAPEITEM_FW_MARTLOCK": "Adept's Martlock Cape",
+    "CAPEITEM_FW_THETFORD": "Adept's Thetford Cape",
+    "CAPEITEM_FW_CAERLEON": "Adept's Caerleon Cape",
+    "CAPEITEM_FW_BRECILIEN": "Adept's Brecilien Cape",
+    "CAPEITEM_AVALON": "Adept's Avalonian Cape",
+    "CAPEITEM_SMUGGLER": "Adept's Smuggler Cape",
+    "CAPEITEM_HERETIC": "Adept's Heretic Cape",
+    "CAPEITEM_UNDEAD": "Adept's Undead Cape",
+    "CAPEITEM_KEEPER": "Adept's Keeper Cape",
+    "CAPEITEM_MORGANA": "Adept's Morgana Cape",
+    "CAPEITEM_DEMON": "Adept's Demon Cape",
+    "CAPEITEM_FW_BRIDGEWATCH_BP": "Adept's Bridgewatch Crest",
+    "CAPEITEM_FW_FORTSTERLING_BP": "Adept's Fort Sterling Crest",
+    "CAPEITEM_FW_LYMHURST_BP": "Adept's Lymhurst Crest",
+    "CAPEITEM_FW_MARTLOCK_BP": "Adept's Martlock Crest",
+    "CAPEITEM_FW_THETFORD_BP": "Adept's Thetford Crest",
+    "CAPEITEM_FW_CAERLEON_BP": "Adept's Caerleon Crest",
+    "CAPEITEM_SMUGGLER_BP": "Adept's Smuggler Crest",
+    "CAPEITEM_FW_BRECILIEN_BP": "Adept's Brecilien Crest",
+    "CAPEITEM_AVALON_BP": "Adept's Avalonian Crest",
+    "CAPEITEM_HERETIC_BP": "Adept's Heretic Crest",
+    "CAPEITEM_UNDEAD_BP": "Adept's Undead Crest",
+    "CAPEITEM_KEEPER_BP": "Adept's Keeper Crest",
+    "CAPEITEM_MORGANA_BP": "Adept's Morgana Crest",
+    "CAPEITEM_DEMON_BP": "Adept's Demon Crest"
+  },
+  "food": {
+    "MEAL_GRILLEDFISH": "Grilled Fish",
+    "MEAL_SEAWEEDSALAD": "Seaweed Salad",
+    "MEAL_SOUP": "Carrot Soup",
+    "MEAL_SOUP_FISH": "Greenmoor Clam Soup",
+    "MEAL_SALAD": "Bean Salad",
+    "MEAL_SALAD_FISH": "Shallowshore Squid Salad",
+    "MEAL_PIE": "Chicken Pie",
+    "MEAL_PIE_FISH": "Upland Coldeye Pie",
+    "MEAL_OMELETTE": "Chicken Omelette",
+    "MEAL_OMELETTE_FISH": "Lowriver Crab Omelette",
+    "MEAL_OMELETTE_AVALON": "Avalonian Chicken Omelette",
+    "MEAL_OMELETTE_DRAGONAREA": "Carefree Leyfin Omelette",
+    "MEAL_STEW": "Goat Stew",
+    "MEAL_STEW_FISH": "Greenriver Eel Stew",
+    "MEAL_STEW_AVALON": "Avalonian Goat Stew",
+    "MEAL_SANDWICH": "Goat Sandwich",
+    "MEAL_SANDWICH_FISH": "Stonestream Lurcher Sandwich",
+    "MEAL_SANDWICH_AVALON": "Avalonian Goat Sandwich",
+    "MEAL_ROAST": "Roast Chicken",
+    "MEAL_ROAST_FISH": "Roasted Whitefog Snapper",
+    "MEAL_SPECIAL_FOOD_DRAKE_EGG": "Drake Egg Biscuits"
+  },
+  "potion": {
+    "POTION_HEAL": "Minor Healing Potion",
+    "POTION_ENERGY": "Minor Energy Potion",
+    "POTION_REVIVE": "Minor Gigantify Potion",
+    "POTION_STONESKIN": "Minor Resistance Potion",
+    "POTION_SLOWFIELD": "Minor Sticky Potion",
+    "POTION_COOLDOWN": "Minor Poison Potion",
+    "POTION_CLEANSE": "Invisibility Potion",
+    "POTION_MOB_RESET": "Minor Calming Potion",
+    "POTION_CLEANSE2": "Minor Cleansing Potion",
+    "POTION_ACID": "Minor Acid Potion",
+    "POTION_BERSERK": "Minor Berserk Potion",
+    "POTION_LAVA": "Minor Hellfire Potion",
+    "POTION_GATHER": "Minor Gathering Potion",
+    "POTION_TORNADO": "Minor Tornado in a Bottle",
+    "POTION_LIFEWARD": "Minor Lifeward Potion"
+  },
+  "weapon_combat": {
+    "2H_BOW": "Novice's Bow",
+    "2H_BOW_HELL": "Adept's Wailing Bow",
+    "2H_BOW_KEEPER": "Adept's Bow of Badon",
+    "2H_BOW_AVALON": "Adept's Mistpiercer",
+    "2H_BOW_CRYSTAL": "Adept's Skystrider Bow",
+    "2H_CROSSBOW": "Journeyman's Crossbow",
+    "2H_CROSSBOWLARGE": "Adept's Heavy Crossbow",
+    "2H_CROSSBOWLARGE_MORGANA": "Adept's Siegebow",
+    "2H_CROSSBOW_CANNON_AVALON": "Adept's Energy Shaper",
+    "MAIN_DAGGER": "Journeyman's Dagger",
+    "2H_DAGGERPAIR": "Adept's Dagger Pair",
+    "MAIN_DAGGER_HELL": "Adept's Demonfang",
+    "2H_DAGGER_KATAR_AVALON": "Adept's Bridled Fury",
+    "2H_DAGGERPAIR_CRYSTAL": "Adept's Twin Slayers",
+    "MAIN_SPEAR": "Journeyman's Spear",
+    "2H_SPEAR": "Adept's Pike",
+    "MAIN_SPEAR_KEEPER": "Adept's Heron Spear",
+    "MAIN_SPEAR_LANCE_AVALON": "Adept's Daybreaker",
+    "MAIN_AXE": "Journeyman's Battleaxe",
+    "2H_AXE": "Adept's Greataxe",
+    "2H_AXE_AVALON": "Adept's Realmbreaker",
+    "MAIN_SWORD": "Beginner's Broadsword",
+    "MAIN_SWORD_CRYSTAL": "Adept's Infinity Blade",
+    "2H_QUARTERSTAFF": "Journeyman's Quarterstaff",
+    "2H_QUARTERSTAFF_AVALON": "Adept's Grailseeker",
+    "MAIN_HAMMER": "Journeyman's Hammer",
+    "2H_HAMMER": "Adept's Great Hammer",
+    "2H_HAMMER_UNDEAD": "Adept's Tombhammer",
+    "2H_HAMMER_AVALON": "Adept's Hand of Justice",
+    "2H_HAMMER_CRYSTAL": "Adept's Truebolt Hammer",
+    "MAIN_MACE": "Journeyman's Mace",
+    "2H_MACE": "Adept's Heavy Mace",
+    "MAIN_MACE_HELL": "Adept's Incubus Mace",
+    "2H_MACE_MORGANA": "Adept's Camlann Mace",
+    "MAIN_MACE_CRYSTAL": "Adept's Dreadstorm Monarch"
+  }
+};
+
+// ============================================================================
+// UTILIDADES
+// ============================================================================
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const iid=x=>`T${x.t}_${x.b}${x.e?"@"+x.e:""}`;
+const qOf=(x,k)=>(k==="food"||k==="potion")?1:4;
+// Icono 100% local: iconos/items/<slot>/<BASE>/T<tier>_<enc>.png (lo genera generar_items.py). Sin red.
+const slotOf=b=>{const sl=SLOTS.find(s=>s.re.test(b));return sl?sl.k:""};
+const itemUrl=(x,k)=>`iconos/items/${k||slotOf(x.b)}/${x.b}/T${x.t}_${x.e||0}.png`;
+
+// ============================================================================
+// MODELOS DE DATOS
+// ============================================================================
+const it=(b,t=8,e=0)=>({b,t,e});
+const newRow=(n,s={})=>({n,o:false,sp:{weapon:["","",""]},ov:{},s});
+
+function norm(o){
+  if(o&&o.rows)o={cols:1,groups:[{n:"DPS",rows:o.rows.map((r,i)=>({n:"Arma "+(i+1),s:r.s}))}]};
+  if(!o||!o.groups)return null;
+  o.cols=o.cols||1;o.zoom=o.zoom||100;o.recent=o.recent||[];
+  o.groups.forEach(G=>{
+    G.t=G.t||"purple";
+    G.rows.forEach(r=>{
+      r.sp=(r.sp&&r.sp.weapon)?r.sp:{weapon:["","",""]};
+      r.ov=r.ov||{};
+      r.o=!!r.o;r.x=!!r.x;r.u=r.u||"";
+      r.s=r.s||{}
+    })
+  });
+  return o;
+}
+
+// ----------------------------------------------------------------------------
+// Cuadros de diálogo propios (confirm/prompt/alert nativos fallan en VS Code y navegadores embebidos)
+// ----------------------------------------------------------------------------
+function uiAsk(msg,o={}){
+  const text=o.text===undefined?null:o.text;
+  return new Promise(res=>{
+    const d=$("#cdlg"),t=$("#ctxt");
+    $("#cmsg").textContent=msg;
+    t.style.display=text===null?"none":"block";t.value=text||"";t.readOnly=!!o.ro;
+    $("#cno").style.display=o.cancel===false?"none":"";
+    const done=v=>{d.close();res(v)};
+    $("#cok").onclick=()=>done(text===null?true:t.value);
+    $("#cno").onclick=()=>done(text===null?false:null);
+    d.oncancel=e=>{e.preventDefault();done(text===null?false:null)};
+    d.showModal();
+    if(text!==null){t.focus();t.select()}else $("#cok").focus();
+  });
+}
+
+// ============================================================================
+// ESTADO GLOBAL
+// ============================================================================
+let S;
+try{S=norm(JSON.parse(localStorage.getItem("albion-builds")))}catch(e){}
+if(!S)S=norm({
+  groups:[
+    {n:"DPS",rows:[
+      newRow("Arma 1",{weapon:it("2H_AXE"),head:it("HEAD_LEATHER_SET3"),armor:it("ARMOR_LEATHER_SET3"),shoes:it("SHOES_LEATHER_SET3"),cape:it("CAPEITEM_FW_BRIDGEWATCH"),food:it("MEAL_STEW"),potion:it("POTION_HEAL",7)}),
+      newRow("Arma 2",{weapon:it("MAIN_SWORD"),head:it("HEAD_PLATE_SET1"),armor:it("ARMOR_PLATE_SET1"),shoes:it("SHOES_PLATE_SET1"),cape:it("CAPEITEM_FW_BRIDGEWATCH"),food:it("MEAL_STEW"),potion:it("POTION_HEAL",7)})
+    ]},
+    {n:"Tanque",rows:[
+      newRow("Arma 1",{weapon:it("MAIN_MACE"),off:it("OFF_SHIELD"),head:it("HEAD_PLATE_SET1"),armor:it("ARMOR_PLATE_SET1"),shoes:it("SHOES_PLATE_SET1"),cape:it("CAPEITEM_FW_BRIDGEWATCH"),food:it("MEAL_OMELETTE",7),potion:it("POTION_HEAL",7)})
+    ]}
+  ]
+});
+
+let CAT={};
+let cur=null,cs=null,drag=null,tmr;
+
+// ============================================================================
+// ALMACENAMIENTO
+// ============================================================================
+const save=()=>{try{localStorage.setItem("albion-builds",JSON.stringify(S))}catch(e){}};
+const row=(g,i)=>S.groups[g].rows[i];
+
+// ============================================================================
+// RENDERIZADO
+// ============================================================================
+function cell(r,g,i,sl){
+  const x=r.s[sl.k],off=sl.k==="off"&&r.s.weapon&&r.s.weapon.b.startsWith("2H_"),d=`data-g="${g}" data-i="${i}"`;
+  const btn=(!x||off)
+    ?`<button class="slot empty ${off?"off":""}" ${d} data-k="${sl.k}" title="${sl.l}"></button>`
+    :`<button class="slot e${x.e}" ${d} data-k="${sl.k}" title="${sl.l}"><img loading="lazy" src="${itemUrl(x,sl.k)}" alt="" onerror="this.style.visibility='hidden'"></button>`;
+  let ov="";
+  if(sl.ov&&x&&!off){const n=r.ov[sl.k]||"";
+    ov=`<button class="ov ${n?"on":""}" ${d} data-ov="${sl.k}" title="${sl.k==="weapon"?"Pasiva del arma":"Habilidad: "+sl.l}${n?" — "+esc(spLabel(n)):""}" style="${spBg(n)}">+</button>`}
+  return `<div class="cell">${btn}${ov}</div>`;
+}
+
+function render(){
+  const bd=$("#board");
+  bd.style.zoom=S.zoom/100;
+  $("#cols").value=S.cols;
+  $("#zoom").value=S.zoom;
+  $("#zl").textContent=S.zoom+"%";
+
+  bd.innerHTML=S.groups.map((G,g)=>{
+    const T=G.t==="custom"&&G.cc?mkTheme(G.cc):(TH[G.t]||TH.purple);
+    return `<section class="grp" data-g="${g}" style="--c:${T.c};--b:${T.b};--gl:${T.g};left:${G.x||0}px;top:${G.y||0}px">
+    <div class="gh">
+      <input class="gi" data-gi="${g}" maxlength="2" value="${esc(G.i||"")}" title="Icono del grupo"><input class="gn" data-gn="${g}" value="${esc(G.n||"")}" placeholder="Título del grupo">
+      <span class="grip" title="Arrastra el grupo (también desde cualquier parte de esta barra) y suéltalo donde quieras">⠿ mover</span>
+      <span class="th">${Object.keys(TH).map(k=>`<button data-g="${g}" data-theme="${k}" title="${k}" style="background:${TH[k].b}"></button>`).join("")}<label class="cc${G.t==="custom"?" on":""}" title="Elegir un color propio" style="${G.t==="custom"&&G.cc?`background:${G.cc}`:""}"><input type="color" data-cc="${g}" value="${G.cc||T.b}"></label></span>
+      <button data-addr="${g}">+ Build</button>
+      <button data-delg="${g}">✕</button>
+    </div>
+    <div class="gbody" data-g="${g}">${G.rows.map((r,i)=>{
+      const d=`data-g="${g}" data-i="${i}"`;
+      return `<div class="row ${r.o?"opt":""} ${r.x?"hasn":""}" ${d}>
+       <span class="grip" draggable="true" data-drag="row" ${d} title="Arrastra para ordenar o mover de grupo">⠿</span>
+       ${r.x?`<div class="rnb"><input class="rn" data-rn ${d} value="${esc(r.n||"")}" placeholder="Nombre"><input class="rs" data-rs ${d} value="${esc(r.u||"")}" placeholder="texto (ej. MAIN)"></div>`:""}
+              <div class="sps">${r.sp.weapon.map((n,j)=>`<button class="sp ${n?"on":""}" ${d} data-sp="${j}" title="Habilidad ${KEYS[j]} del arma${n?": "+esc(spLabel(n)):""}" style="${spBg(n)}">${KEYS[j]}</button>`).join("")}</div>
+       <div class="slots">${SLOTS.map(sl=>cell(r,g,i,sl)).join("")}</div>
+       ${r.o?'<span class="badge">OPCIONAL</span>':""}
+       <div class="tools">
+         <button ${d} data-rmv="-1">▲</button>
+         <button ${d} data-rmv="1">▼</button>
+         <button ${d} data-txt="1">${r.x?"Quitar texto":"Texto"}</button>
+         <button ${d} data-opt="1">${r.o?"Quitar opcional":"Opcional"}</button>
+         <button ${d} data-dup="1">⧉</button>
+         <button ${d} data-del="1">✕</button>
+       </div>
+      </div>`;
+    }).join("")}</div></section>`;
+  }).join("");
+
+  placeGroups();
+  save();
+}
+
+// ----------------------------------------------------------------------------
+// POSICIÓN LIBRE DE GRUPOS: cada grupo guarda G.x / G.y (px). Sin posición -> se acomoda solo.
+// ----------------------------------------------------------------------------
+const GAP=34,X0=24,Y0=20;
+function placeGroups(){
+  const bd=$("#board"),z=bd.style.zoom;
+  bd.style.zoom=1;                                   // medir en px reales
+  const els=[...bd.querySelectorAll(".grp")];
+  const dim=els.map(e=>({w:e.offsetWidth,h:e.offsetHeight}));
+  const sin=S.groups.map((G,i)=>i).filter(i=>S.groups[i].x==null||S.groups[i].y==null);
+  if(sin.length&&sin.length===S.groups.length){      // todo sin posición: reparte en S.cols columnas
+    const n=Math.max(1,S.cols),colW=Array(n).fill(0),colG=Array.from({length:n},()=>[]);
+    sin.forEach((i,k)=>{colG[k%n].push(i);colW[k%n]=Math.max(colW[k%n],dim[i].w)});
+    let x=X0;
+    for(let c=0;c<n;c++){let y=Y0;colG[c].forEach(i=>{S.groups[i].x=x;S.groups[i].y=y;y+=dim[i].h+GAP});x+=colW[c]+GAP}
+  }else if(sin.length){                              // grupo nuevo: debajo de todo
+    let y=Math.max(Y0,...S.groups.map((G,i)=>G.y!=null?G.y+dim[i].h+GAP:0));
+    sin.forEach(i=>{S.groups[i].x=X0;S.groups[i].y=y;y+=dim[i].h+GAP});
+  }
+  let W=0,H=0;
+  els.forEach((e,i)=>{const G=S.groups[i];e.style.left=G.x+"px";e.style.top=G.y+"px";W=Math.max(W,G.x+dim[i].w);H=Math.max(H,G.y+dim[i].h)});
+  bd.style.width=(W+X0)+"px";bd.style.height=(H+Y0+60)+"px";
+  bd.style.zoom=z;
+}
+let mv=null,zTop=10;
+document.addEventListener("pointerdown",ev=>{
+  const h=ev.target.closest&&ev.target.closest(".gh");
+  if(!h||ev.button>0||ev.target.closest("button,input,select,textarea"))return;
+  const sec=h.closest(".grp"),G=S.groups[+sec.dataset.g];
+  if(!G)return;
+  ev.preventDefault();
+  sec.style.zIndex=++zTop;sec.classList.add("moving");document.body.classList.add("moving-g");
+  mv={sec,G,x0:ev.clientX,y0:ev.clientY,gx:G.x||0,gy:G.y||0};
+});
+document.addEventListener("pointermove",ev=>{
+  if(!mv)return;
+  const k=S.zoom/100;                                // el tablero está escalado con CSS zoom
+  mv.G.x=Math.max(0,Math.round(mv.gx+(ev.clientX-mv.x0)/k));
+  mv.G.y=Math.max(0,Math.round(mv.gy+(ev.clientY-mv.y0)/k));
+  mv.sec.style.left=mv.G.x+"px";mv.sec.style.top=mv.G.y+"px";
+});
+const endMove=()=>{if(!mv)return;mv.sec.classList.remove("moving");document.body.classList.remove("moving-g");mv=null;placeGroups();save()};
+document.addEventListener("pointerup",endMove);
+document.addEventListener("pointercancel",endMove);
+
+function moveRow(g,i,d){
+  const rows=S.groups[g].rows,j=i+d;
+  if(j>=0&&j<rows.length){[rows[i],rows[j]]=[rows[j],rows[i]]}
+  else{
+    const ng=g+d;
+    if(ng<0||ng>=S.groups.length)return;
+    const [r]=rows.splice(i,1);
+    d<0?S.groups[ng].rows.push(r):S.groups[ng].rows.unshift(r)
+  }
+  render();
+}
+
+// ============================================================================
+// CATÁLOGO DE ÍTEMS (usa ITEM_CATALOG embebido)
+// ============================================================================
+let AV=null; // disponibilidad real: {BASE:{tier:[enc,...]}} (null = sin datos del juego, no se filtra)
+function loadCat(){
+  const J=window.ALBION_ITEMS_JUEGO;
+  if(J&&Object.keys(J).length){
+    AV={};ITEM_NAMES_ES={};
+    for(const [b,d] of Object.entries(J)){
+      CAT[b]=d.en;AV[b]=d.t;
+      ITEM_NAMES_ES[b]={en:d.en,es:d.es||d.en};
+    }
+    $("#hint").textContent=Object.keys(CAT).length+" ítems del juego (offline).";
+  }else{
+    for(const slot of Object.keys(ITEM_CATALOG))Object.assign(CAT,ITEM_CATALOG[slot]);
+    $("#hint").textContent="Faltan los datos del juego (iconos/datos/items_juego.js): ejecuta generar_items.py. Mostrando catálogo antiguo sin filtrar.";
+  }
+  if($("#dlg").open)list();
+}
+
+// búsqueda sin tildes ni mayúsculas; guiso = estofado = stew
+const fold=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const SYN={guiso:["estofado","stew"],estofado:["guiso","stew"],stew:["estofado","guiso"],guisos:["estofados","stews"],estofados:["guisos","stews"],stews:["estofados","guisos"]};
+const hasAV=(b,t,e)=>!AV||!!(AV[b]&&AV[b][t]&&AV[b][t].includes(e));
+const nearest=(opts,v)=>opts.includes(v)?v:opts.slice().sort((a,b)=>Math.abs(a-v)-Math.abs(b-v)||b-a)[0];
+
+function list(){
+  const sl=SLOTS.find(s=>s.k===cur.k),q=$("#q").value.trim(),qf=fold(q);
+  const words=qf.split(/\s+/).filter(Boolean);
+  const hay={};
+  const match=b=>{
+    if(!words.length)return true;
+    const h=hay[b]||(hay[b]=fold(CAT[b]+" "+b+" "+(ITEM_NAMES_ES[b]?ITEM_NAMES_ES[b].es:"")));
+    return words.every(w=>h.includes(w)||(SYN[w]||[]).some(x=>h.includes(x)));
+  };
+  const base=Object.keys(CAT).filter(b=>sl.re.test(b)&&match(b));
+  // tier y encantamiento: solo los que existen para estos ítems
+  let tier=+$("#tier").value,e=+$("#ench").value;
+  if(AV){
+    const tiers=[...new Set(base.flatMap(b=>Object.keys(AV[b]||{}).map(Number)))];
+    [...$("#tier").options].forEach(o=>o.disabled=!!tiers.length&&!tiers.includes(+o.value));
+    if(tiers.length){tier=nearest(tiers,tier);$("#tier").value=tier}
+    const encs=[...new Set(base.flatMap(b=>(AV[b]&&AV[b][tier])||[]))];
+    [...$("#ench").options].forEach(o=>o.disabled=!!encs.length&&!encs.includes(+o.value));
+    if(encs.length){e=nearest(encs,e);$("#ench").value=e}
+    $("#hint").textContent=`${base.filter(b=>hasAV(b,tier,e)).length} ítems en T${tier}.${e}`+(encs.length?` · encantamientos disponibles: ${encs.sort().map(v=>"."+v).join(" ")}`:"");
+  }
+  let res=base.filter(b=>hasAV(b,tier,e)).map(b=>[b,CAT[b]]);
+  const nm=b=>fold(ITEM_NAMES_ES[b]?ITEM_NAMES_ES[b].es:CAT[b]);
+  res.sort((a,b)=>(+!nm(a[0]).startsWith(qf)-+!nm(b[0]).startsWith(qf))||nm(a[0]).localeCompare(nm(b[0]),"es"));
+  res=res.slice(0,48);
+  const m=q.toUpperCase().match(/^(?:T(\d)_)?([A-Z0-9_]+?)(?:@(\d))?$/);
+  const extra=(m&&m[2].includes("_")&&!res.some(([b])=>b===m[2]))?`<button data-raw="${esc(q.toUpperCase())}"><b>Usar ID</b><span>${esc(q.toUpperCase())}</span></button>`:"";
+  $("#list").innerHTML=extra+res.map(([b,n])=>{
+    const displayName=ITEM_NAMES_ES[b]?ITEM_NAMES_ES[b].es:n;
+    return `<button data-b="${b}"><img loading="lazy" src="${itemUrl({b,t:tier,e},cur.k)}" alt="" onerror="this.style.visibility='hidden'"><span>${esc(displayName)}</span></button>`;
+  }).join("")||(extra?"":'<p style="color:var(--mu);padding:8px">Sin resultados para este tier/encantamiento.</p>');
+}
+
+function pick(b,t,e){
+  const r=row(cur.g,cur.i);
+  r.s[cur.k]={b,t,e};
+  if(cur.k==="weapon"&&b.startsWith("2H_"))delete r.s.off;
+  // si cambiaste de arma/pieza, quita las habilidades elegidas que ya no existen en la nueva
+  if(cur.k==="weapon"){
+    r.sp.weapon=r.sp.weapon.map((v,j)=>spOpts(b,KEYS[j]).includes(spId(v))?spId(v):"");
+    if(r.ov.weapon&&!spOpts(b,"P").includes(spId(r.ov.weapon)))delete r.ov.weapon;
+  }else if(r.ov[cur.k]&&!spOpts(b,"A").includes(spId(r.ov[cur.k])))delete r.ov[cur.k];
+  $("#dlg").close();
+  render();
+}
+
+// ============================================================================
+// DIÁLOGO DE HABILIDADES
+// ============================================================================
+const getSp=()=>{const r=row(cs.g,cs.i);return cs.ov?(r.ov[cs.ov]||""):r.sp.weapon[cs.j];};
+
+function setSp(v){
+  v=spId(v);
+  const r=row(cs.g,cs.i);
+  if(cs.ov){if(v)r.ov[cs.ov]=v;else delete r.ov[cs.ov]}
+  else r.sp.weapon[cs.j]=v;
+  if(v){S.recent=[v,...S.recent.filter(x=>x!==v)].slice(0,40)}
+  $("#sdlg").close();
+  render();
+}
+
+function openSp(c,title){
+  cs=c;
+  $("#stt").textContent=title;
+  $("#sin").value=spLabel(getSp());
+  prevSp();
+  $("#chips").innerHTML=S.recent.filter(n=>SP.nombres[spId(n)]).map(n=>`<button data-chip="${esc(spId(n))}"><img src="${spUrl(n)}" alt="" onerror="this.style.opacity=.2">${esc(spLabel(n))}</button>`).join("");
+  $("#sdlg").showModal();
+  loadSpellsLocal();
+}
+
+function loadSpellsLocal(){
+  const c=cs,box=$("#spl"),x=row(c.g,c.i).s[c.sk];
+  if(!x){box.textContent="Primero elige el ítem en este slot.";return}
+  const a=SP.armas[x.b];
+  if(!a){box.textContent=c.sk==="off"?"Las manos secundarias no tienen habilidades en los datos del juego.":"Este ítem no tiene habilidades en los datos del juego.";return}
+  // Q/W/E del arma -> solo esa letra · pasivas del arma -> P · casco/armadura/botas -> su activa (A) y pasivas (P)
+  const gs=c.j!==undefined?[{l:KEYS[c.j],t:KEYS[c.j],click:1}]
+         :c.sk==="weapon"?[{l:"P",t:"Pasivas",click:1}]
+         :[{l:"A",t:"Activa (elige una)",click:1},{l:"P",t:"Pasivas (siempre activas)",click:0}];
+  const cur_=spId(getSp());
+  box.innerHTML=gs.map(g=>{
+    const ids=spOpts(x.b,g.l);
+    if(!ids.length)return "";
+    return `<h4>${esc(g.t)}</h4><div class="spg">${ids.map(id=>{
+      const im=`<img src="${spUrl(id)}" alt="" onerror="this.style.opacity=.2"><span>${esc(spLabel(id))}</span>`;
+      return g.click?`<button data-spn="${esc(id)}"${id===cur_?' style="border-color:#c07a1a"':""}>${im}</button>`
+                    :`<div style="display:flex;gap:8px;align-items:center;font-size:12px;padding:4px 8px;opacity:.8">${im}</div>`}).join("")}</div>`;
+  }).join("")||"Este ítem no tiene habilidades para esta letra.";
+}
+
+function prevSp(){
+  const v=$("#sin").value.trim(),im=$("#spv"),u=v&&spUrl(v);
+  im.hidden=!u;
+  if(u)im.src=u;
+}
+
+// ============================================================================
+// EVENT LISTENERS - CLICKS
+// ============================================================================
+document.addEventListener("click",ev=>{
+  const t=ev.target.closest("button");
+  if(!t)return;
+  const g=+t.dataset.g,i=+t.dataset.i,D=t.dataset;
+
+  // Selector de ítems
+  if(t.classList.contains("slot")){
+    cur={g,i,k:D.k};
+    const x=row(g,i).s[cur.k];
+    $("#q").value="";
+    $("#tier").value=x?x.t:8;
+    $("#ench").value=x?x.e:0;
+    $("#dlg").showModal();
+    list();
+    $("#q").focus();
+  }
+  // Botones en grid de habilidades
+  else if(D.spn!==undefined&&$("#sdlg").contains(t))setSp(D.spn);
+  else if(D.chip!==undefined&&$("#sdlg").contains(t))setSp(D.chip);
+  // Línea de equipo
+  else if(D.sp!==undefined)openSp({g,i,j:+D.sp,sk:"weapon"},"Habilidad "+KEYS[+D.sp]+" del arma");
+  else if(D.ov)openSp({g,i,ov:D.ov,sk:D.ov},D.ov==="weapon"?"Pasiva del arma":"Habilidad: "+SLOTS.find(s=>s.k===D.ov).l);
+  // Herramientas de fila
+  else if(D.txt){const r=row(g,i);r.x=!r.x;render()}
+  else if(D.opt){const r=row(g,i);r.o=!r.o;render()}
+  else if(D.theme){S.groups[g].t=D.theme;render()}
+  else if(D.gmv){const j=g+ +D.gmv;if(j>=0&&j<S.groups.length){[S.groups[g],S.groups[j]]=[S.groups[j],S.groups[g]];render()}}
+  else if(D.rmv)moveRow(g,i,+D.rmv);
+  else if(D.dup){S.groups[g].rows.splice(i+1,0,JSON.parse(JSON.stringify(row(g,i))));render()}
+  else if(D.del){S.groups[g].rows.splice(i,1);render()}
+  else if(D.addr!==undefined){const G=S.groups[+D.addr];G.rows.push(newRow("Arma "+(G.rows.length+1)));render()}
+  else if(D.delg!==undefined){
+    const G=S.groups[+D.delg],del=()=>{const k=S.groups.indexOf(G);if(k>=0){S.groups.splice(k,1);render()}};
+    if(!G.rows.length)del();
+    else uiAsk(`¿Borrar este grupo y sus ${G.rows.length} build(s)?`).then(ok=>{if(ok)del()});
+  }
+  // Seleccionar ítem
+  else if(D.b&&$("#dlg").contains(t))pick(D.b,+$("#tier").value,+$("#ench").value);
+  else if(D.raw)pick(D.raw.match(/^(?:T(\d)_)?([A-Z0-9_]+?)(?:@(\d))?$/)[2],+($("#tier").value),+($("#ench").value));
+});
+
+document.addEventListener("input",ev=>{
+  const t=ev.target;
+  if(t.dataset.cc!==undefined){
+    const G=S.groups[+t.dataset.cc],T=mkTheme(t.value),sec=t.closest(".grp");
+    G.t="custom";G.cc=t.value;
+    sec.style.setProperty("--c",T.c);sec.style.setProperty("--b",T.b);sec.style.setProperty("--gl",T.g);
+    t.parentNode.style.background=t.value;t.parentNode.classList.add("on");save();
+  }
+  if(t.dataset.rn!==undefined){row(+t.dataset.g,+t.dataset.i).n=t.value;save()}
+  if(t.dataset.rs!==undefined){row(+t.dataset.g,+t.dataset.i).u=t.value;save()}
+  if(t.dataset.gn!==undefined){S.groups[+t.dataset.gn].n=t.value;save()}
+  if(t.dataset.gi!==undefined){S.groups[+t.dataset.gi].i=t.value;save()}
+});
+
+// ============================================================================
+// DRAG & DROP
+// ============================================================================
+const clearOver=()=>document.querySelectorAll(".over").forEach(e=>e.classList.remove("over"));
+
+document.addEventListener("dragstart",ev=>{
+  const h=ev.target.closest&&ev.target.closest("[data-drag]");
+  if(!h)return;
+  drag={t:h.dataset.drag,g:+h.dataset.g,i:+h.dataset.i};
+  ev.dataTransfer.setData("text/plain","x");
+  ev.dataTransfer.effectAllowed="move";
+  const box=h.closest(drag.t==="row"?".row":".grp");
+  if(box)ev.dataTransfer.setDragImage(box,10,10);
+});
+
+document.addEventListener("dragover",ev=>{
+  if(!drag)return;
+  ev.preventDefault();
+  clearOver();
+  const t=ev.target.closest(drag.t==="row"?".row,.gbody":".grp");
+  if(t)t.classList.add("over");
+});
+
+document.addEventListener("drop",ev=>{
+  if(!drag)return;
+  ev.preventDefault();
+  clearOver();
+  if(drag.t==="row"){
+    let tg,ti;
+    const rw=ev.target.closest(".row"),gb=ev.target.closest(".gbody,.grp");
+    if(rw){
+      tg=+rw.dataset.g;
+      ti=+rw.dataset.i;
+      const b=rw.getBoundingClientRect();
+      if(ev.clientY>b.top+b.height/2)ti++;
+    }else if(gb){
+      tg=+gb.dataset.g;
+      ti=S.groups[tg].rows.length;
+    }else{drag=null;return}
+    const [r]=S.groups[drag.g].rows.splice(drag.i,1);
+    if(tg===drag.g&&drag.i<ti)ti--;
+    S.groups[tg].rows.splice(ti,0,r);
+  }else{
+    const gr=ev.target.closest(".grp");
+    if(!gr){drag=null;return}
+    let ti=+gr.dataset.g;
+    const [G]=S.groups.splice(drag.g,1);
+    S.groups.splice(ti,0,G);
+  }
+  drag=null;
+  render();
+});
+
+document.addEventListener("dragend",()=>{drag=null;clearOver()});
+
+// ============================================================================
+// CONTROLES DEL HEADER
+// ============================================================================
+$("#q").oninput=()=>{clearTimeout(tmr);tmr=setTimeout(list,120)};
+$("#tier").onchange=$("#ench").onchange=()=>list();
+$("#cls").onclick=()=>$("#dlg").close();
+$("#clr").onclick=()=>{delete row(cur.g,cur.i).s[cur.k];$("#dlg").close();render()};
+$("#sin").oninput=()=>{clearTimeout(tmr);tmr=setTimeout(prevSp,250)};
+$("#sin").onkeydown=e=>{if(e.key==="Enter")setSp($("#sin").value)};
+$("#ssv").onclick=()=>setSp($("#sin").value);
+$("#srm").onclick=()=>setSp("");
+$("#scl").onclick=()=>$("#sdlg").close();
+$("#addg").onclick=()=>{S.groups.push({n:"Grupo "+(S.groups.length+1),t:"purple",i:"🔮",rows:[newRow("Arma 1")]});render()};
+$("#cols").onchange=e=>{
+  const v=+e.target.value;
+  uiAsk(`¿Reacomodar todos los grupos en ${v} columna(s)? Se pierden las posiciones que pusiste a mano.`).then(ok=>{
+    if(!ok){$("#cols").value=S.cols;return}
+    S.cols=v;S.groups.forEach(G=>{delete G.x;delete G.y});render();
+  });
+};
+
+function setZoom(z){
+  const was=IMG();
+  S.zoom=z;
+  $("#board").style.zoom=z/100;
+  $("#zl").textContent=z+"%";
+  $("#zoom").value=z;
+  save();
+  if(IMG()!==was)render();
+}
+
+$("#zoom").oninput=e=>setZoom(+e.target.value);
+$("#fit").onclick=()=>{const b=$("#board");b.style.zoom=1;setZoom(Math.max(30,Math.min(200,Math.floor(innerWidth/b.scrollWidth*100))))};
+$("#shot").onclick=()=>document.body.classList.add("shot");
+$("#xs").onclick=()=>document.body.classList.remove("shot");
+
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+    document.body.classList.remove("shot");
+  }
+});
+
+$("#exp").onclick=async()=>{
+  const j=JSON.stringify(S);
+  try{await navigator.clipboard.writeText(j);uiAsk("JSON copiado al portapapeles.",{cancel:false})}
+  catch(e){uiAsk("Copia el JSON:",{text:j,ro:true,cancel:false})}
+};
+
+$("#imp").onclick=async()=>{
+  const v=await uiAsk("Pega el JSON:",{text:""});
+  if(!v)return;
+  try{const o=norm(JSON.parse(v));if(o){S=o;render()}else uiAsk("JSON inválido",{cancel:false})}
+  catch(e){uiAsk("JSON inválido",{cancel:false})}
+};
+
+// ============================================================================
+// INICIALIZACIÓN
+// ============================================================================
+render();
+loadCat();
+</script>
+</body>
+</html>

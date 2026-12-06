@@ -1,0 +1,5688 @@
+{
+ "2H_ARCANESTAFF": {
+  "slot": "weapon",
+  "nombre": "Great Arcane Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ARCANESTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Astral Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ARCANESTAFF_HELL": {
+  "slot": "weapon",
+  "nombre": "Occult Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ARCANE_RINGPAIR_AVALON": {
+  "slot": "weapon",
+  "nombre": "Evensong",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_AXE": {
+  "slot": "weapon",
+  "nombre": "The Hand of Khor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_AXE_AVALON": {
+  "slot": "weapon",
+  "nombre": "Realmbreaker",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_BOW": {
+  "slot": "weapon",
+  "nombre": "Bow",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_BOW_AVALON": {
+  "slot": "weapon",
+  "nombre": "Mistpiercer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_BOW_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Skystrider Bow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_BOW_HELL": {
+  "slot": "weapon",
+  "nombre": "Wailing Bow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_BOW_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Bow of Badon",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CLAWPAIR": {
+  "slot": "weapon",
+  "nombre": "Claws",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CLAYMORE": {
+  "slot": "weapon",
+  "nombre": "Claymore",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CLAYMORE_AVALON": {
+  "slot": "weapon",
+  "nombre": "Kingmaker",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CLEAVER_HELL": {
+  "slot": "weapon",
+  "nombre": "Carving Sword",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_COMBATSTAFF_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Black Monk Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CROSSBOW": {
+  "slot": "weapon",
+  "nombre": "Crossbow",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CROSSBOWLARGE": {
+  "slot": "weapon",
+  "nombre": "Heavy Crossbow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CROSSBOWLARGE_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Siegebow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CROSSBOW_CANNON_AVALON": {
+  "slot": "weapon",
+  "nombre": "Energy Shaper",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CURSEDSTAFF": {
+  "slot": "weapon",
+  "nombre": "Great Cursed Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_CURSEDSTAFF_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Damnation Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DAGGERPAIR": {
+  "slot": "weapon",
+  "nombre": "Dagger Pair",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DAGGERPAIR_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Twin Slayers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DAGGER_KATAR_AVALON": {
+  "slot": "weapon",
+  "nombre": "Bridled Fury",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DEMONICSTAFF": {
+  "slot": "weapon",
+  "nombre": "Demonic Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DIVINESTAFF": {
+  "slot": "weapon",
+  "nombre": "Divine Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DOUBLEBLADEDSTAFF": {
+  "slot": "weapon",
+  "nombre": "Double Bladed Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DOUBLEBLADEDSTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Phantom Twinblade",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALAXE_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Bear Paws",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALCROSSBOW_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Arclight Blasters",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALCROSSBOW_HELL": {
+  "slot": "weapon",
+  "nombre": "Boltcasters",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALHAMMER_HELL": {
+  "slot": "weapon",
+  "nombre": "Forge Hammers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALMACE_AVALON": {
+  "slot": "weapon",
+  "nombre": "Oathkeepers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALSCIMITAR_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Galatine Pair",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALSICKLE_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Deathgivers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_DUALSWORD": {
+  "slot": "weapon",
+  "nombre": "Dual Swords",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ENIGMATICORB_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Malevolent Locus",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ENIGMATICSTAFF": {
+  "slot": "weapon",
+  "nombre": "Enigmatic Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FIRESTAFF": {
+  "slot": "weapon",
+  "nombre": "Wrath",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FIRESTAFF_HELL": {
+  "slot": "weapon",
+  "nombre": "Brimstone Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FIRE_RINGPAIR_AVALON": {
+  "slot": "weapon",
+  "nombre": "Dawnsong",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FLAIL": {
+  "slot": "weapon",
+  "nombre": "Morning Star",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FROSTSTAFF": {
+  "slot": "weapon",
+  "nombre": "Great Frost Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_FROSTSTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Arctic Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_GLACIALSTAFF": {
+  "slot": "weapon",
+  "nombre": "Glacial Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_GLAIVE": {
+  "slot": "weapon",
+  "nombre": "Glaive",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_GLAIVE_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Rift Glaive",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HALBERD": {
+  "slot": "weapon",
+  "nombre": "Halberd",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HALBERD_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Carrioncaller",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HAMMER": {
+  "slot": "weapon",
+  "nombre": "Great Hammer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HAMMER_AVALON": {
+  "slot": "weapon",
+  "nombre": "Hand of Justice",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HAMMER_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Truebolt Hammer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HAMMER_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Tombhammer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HARPOON_HELL": {
+  "slot": "weapon",
+  "nombre": "Spirithunter",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HOLYSTAFF": {
+  "slot": "weapon",
+  "nombre": "Great Holy Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HOLYSTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Exalted Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HOLYSTAFF_HELL": {
+  "slot": "weapon",
+  "nombre": "Fallen Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_HOLYSTAFF_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Redemption Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ICECRYSTAL_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Permafrost Prism",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ICEGAUNTLETS_HELL": {
+  "slot": "weapon",
+  "nombre": "Icicle Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_INFERNOSTAFF": {
+  "slot": "weapon",
+  "nombre": "Infernal Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_INFERNOSTAFF_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Blazing Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_IRONCLADEDSTAFF": {
+  "slot": "weapon",
+  "nombre": "Iron-clad Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_IRONGAUNTLETS_HELL": {
+  "slot": "weapon",
+  "nombre": "Black Hands",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "2H_KNUCKLES_AVALON": {
+  "slot": "weapon",
+  "nombre": "Fists of Avalon",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Forcepulse Bracers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_HELL": {
+  "slot": "weapon",
+  "nombre": "Hellfire Hands",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Ursine Maulers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Ravenstrike Cestus",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_SET1": {
+  "slot": "weapon",
+  "nombre": "Brawler Gloves",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_SET2": {
+  "slot": "weapon",
+  "nombre": "Battle Bracers",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_KNUCKLES_SET3": {
+  "slot": "weapon",
+  "nombre": "Spiked Gauntlets",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_LONGBOW": {
+  "slot": "weapon",
+  "nombre": "Longbow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_LONGBOW_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Whispering Bow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_MACE": {
+  "slot": "weapon",
+  "nombre": "Heavy Mace",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_MACE_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Camlann Mace",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_NATURESTAFF": {
+  "slot": "weapon",
+  "nombre": "Great Nature Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_NATURESTAFF_HELL": {
+  "slot": "weapon",
+  "nombre": "Blight Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_NATURESTAFF_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Rampant Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_POLEHAMMER": {
+  "slot": "weapon",
+  "nombre": "Polehammer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_QUARTERSTAFF": {
+  "slot": "weapon",
+  "nombre": "Quarterstaff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_QUARTERSTAFF_AVALON": {
+  "slot": "weapon",
+  "nombre": "Grailseeker",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_RAM_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Grovekeeper",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_REPEATINGCROSSBOW_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Weeping Repeater",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_ROCKSTAFF_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Staff of Balance",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SCYTHE_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Crystal Reaper",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SCYTHE_HELL": {
+  "slot": "weapon",
+  "nombre": "Infernal Scythe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_AVALON": {
+  "slot": "weapon",
+  "nombre": "Lightcaller",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Stillgaze Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_HELL": {
+  "slot": "weapon",
+  "nombre": "Hellspawn Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Earthrune Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Bloodmoon Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_SET1": {
+  "slot": "weapon",
+  "nombre": "Prowling Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_SET2": {
+  "slot": "weapon",
+  "nombre": "Rootbound Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SHAPESHIFTER_SET3": {
+  "slot": "weapon",
+  "nombre": "Primal Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SKULLORB_HELL": {
+  "slot": "weapon",
+  "nombre": "Cursed Skull",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_SPEAR": {
+  "slot": "weapon",
+  "nombre": "Pike",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_TRIDENT_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Trinity Spear",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_TWINSCYTHE_HELL": {
+  "slot": "weapon",
+  "nombre": "Soulscythe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_WARBOW": {
+  "slot": "weapon",
+  "nombre": "Warbow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "2H_WILDSTAFF": {
+  "slot": "weapon",
+  "nombre": "Wild Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_AVALON": {
+  "slot": "armor",
+  "nombre": "Robe of Purity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_FEY": {
+  "slot": "armor",
+  "nombre": "Feyscale Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_HELL": {
+  "slot": "armor",
+  "nombre": "Fiend Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_KEEPER": {
+  "slot": "armor",
+  "nombre": "Druid Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_MORGANA": {
+  "slot": "armor",
+  "nombre": "Cultist Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_ROYAL": {
+  "slot": "armor",
+  "nombre": "Royal Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_SET1": {
+  "slot": "armor",
+  "nombre": "Scholar Robe",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_SET2": {
+  "slot": "armor",
+  "nombre": "Cleric Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_CLOTH_SET3": {
+  "slot": "armor",
+  "nombre": "Mage Robe",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_FIBER": {
+  "slot": "armor",
+  "nombre": "Harvester Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_FISH": {
+  "slot": "armor",
+  "nombre": "Fisherman Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_HIDE": {
+  "slot": "armor",
+  "nombre": "Skinner Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_ORE": {
+  "slot": "armor",
+  "nombre": "Miner Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_ROCK": {
+  "slot": "armor",
+  "nombre": "Quarrier Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_GATHERER_WOOD": {
+  "slot": "armor",
+  "nombre": "Lumberjack Garb",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_AVALON": {
+  "slot": "armor",
+  "nombre": "Jacket of Tenacity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_DRAGON": {
+  "slot": "armor",
+  "nombre": "Dragonslayer Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_FEY": {
+  "slot": "armor",
+  "nombre": "Mistwalker Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_HELL": {
+  "slot": "armor",
+  "nombre": "Hellion Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_MORGANA": {
+  "slot": "armor",
+  "nombre": "Stalker Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_ROYAL": {
+  "slot": "armor",
+  "nombre": "Royal Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_SET1": {
+  "slot": "armor",
+  "nombre": "Mercenary Jacket",
+  "tiers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_SET2": {
+  "slot": "armor",
+  "nombre": "Hunter Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_SET3": {
+  "slot": "armor",
+  "nombre": "Assassin Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_LEATHER_UNDEAD": {
+  "slot": "armor",
+  "nombre": "Specter Jacket",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_AVALON": {
+  "slot": "armor",
+  "nombre": "Armor of Valor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_FEY": {
+  "slot": "armor",
+  "nombre": "Duskweaver Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_HELL": {
+  "slot": "armor",
+  "nombre": "Demon Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_KEEPER": {
+  "slot": "armor",
+  "nombre": "Judicator Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_PROTOTYPE": {
+  "slot": "armor",
+  "nombre": "Dragonknight Armor",
+  "tiers": [
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_ROYAL": {
+  "slot": "armor",
+  "nombre": "Royal Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_SET1": {
+  "slot": "armor",
+  "nombre": "Soldier Armor",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_SET2": {
+  "slot": "armor",
+  "nombre": "Knight Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_SET3": {
+  "slot": "armor",
+  "nombre": "Guardian Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "ARMOR_PLATE_UNDEAD": {
+  "slot": "armor",
+  "nombre": "Graveguard Armor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_AVALON": {
+  "slot": "cape",
+  "nombre": "Avalonian Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_AVALON_BP": {
+  "slot": "cape",
+  "nombre": "Avalonian Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_DEMON": {
+  "slot": "cape",
+  "nombre": "Demon Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_DEMON_BP": {
+  "slot": "cape",
+  "nombre": "Demon Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_BRECILIEN": {
+  "slot": "cape",
+  "nombre": "Brecilien Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_BRECILIEN_BP": {
+  "slot": "cape",
+  "nombre": "Brecilien Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_BRIDGEWATCH": {
+  "slot": "cape",
+  "nombre": "Bridgewatch Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_BRIDGEWATCH_BP": {
+  "slot": "cape",
+  "nombre": "Bridgewatch Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_CAERLEON": {
+  "slot": "cape",
+  "nombre": "Caerleon Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_CAERLEON_BP": {
+  "slot": "cape",
+  "nombre": "Caerleon Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_FORTSTERLING": {
+  "slot": "cape",
+  "nombre": "Fort Sterling Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_FORTSTERLING_BP": {
+  "slot": "cape",
+  "nombre": "Fort Sterling Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_LYMHURST": {
+  "slot": "cape",
+  "nombre": "Lymhurst Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_LYMHURST_BP": {
+  "slot": "cape",
+  "nombre": "Lymhurst Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_MARTLOCK": {
+  "slot": "cape",
+  "nombre": "Martlock Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_MARTLOCK_BP": {
+  "slot": "cape",
+  "nombre": "Martlock Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_FW_THETFORD": {
+  "slot": "cape",
+  "nombre": "Thetford Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_FW_THETFORD_BP": {
+  "slot": "cape",
+  "nombre": "Thetford Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_HERETIC": {
+  "slot": "cape",
+  "nombre": "Heretic Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_HERETIC_BP": {
+  "slot": "cape",
+  "nombre": "Heretic Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_KEEPER": {
+  "slot": "cape",
+  "nombre": "Keeper Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_KEEPER_BP": {
+  "slot": "cape",
+  "nombre": "Keeper Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_MORGANA": {
+  "slot": "cape",
+  "nombre": "Morgana Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_MORGANA_BP": {
+  "slot": "cape",
+  "nombre": "Morgana Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_SMUGGLER": {
+  "slot": "cape",
+  "nombre": "Smuggler Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_SMUGGLER_BP": {
+  "slot": "cape",
+  "nombre": "Smuggler Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "CAPEITEM_UNDEAD": {
+  "slot": "cape",
+  "nombre": "Undead Cape",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "CAPEITEM_UNDEAD_BP": {
+  "slot": "cape",
+  "nombre": "Undead Crest",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "HEAD_CLOTH_AVALON": {
+  "slot": "head",
+  "nombre": "Cowl of Purity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_FEY": {
+  "slot": "head",
+  "nombre": "Feyscale Hat",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_HELL": {
+  "slot": "head",
+  "nombre": "Fiend Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_KEEPER": {
+  "slot": "head",
+  "nombre": "Druid Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_MORGANA": {
+  "slot": "head",
+  "nombre": "Cultist Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_ROYAL": {
+  "slot": "head",
+  "nombre": "Royal Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_SET1": {
+  "slot": "head",
+  "nombre": "Scholar Cowl",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_SET2": {
+  "slot": "head",
+  "nombre": "Cleric Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_CLOTH_SET3": {
+  "slot": "head",
+  "nombre": "Mage Cowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_FIBER": {
+  "slot": "head",
+  "nombre": "Harvester Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_FISH": {
+  "slot": "head",
+  "nombre": "Fisherman Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_HIDE": {
+  "slot": "head",
+  "nombre": "Skinner Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_ORE": {
+  "slot": "head",
+  "nombre": "Miner Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_ROCK": {
+  "slot": "head",
+  "nombre": "Quarrier Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_GATHERER_WOOD": {
+  "slot": "head",
+  "nombre": "Lumberjack Cap",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_AVALON": {
+  "slot": "head",
+  "nombre": "Hood of Tenacity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_DRAGON": {
+  "slot": "head",
+  "nombre": "Dragonslayer Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_FEY": {
+  "slot": "head",
+  "nombre": "Mistwalker Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_HELL": {
+  "slot": "head",
+  "nombre": "Hellion Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_MORGANA": {
+  "slot": "head",
+  "nombre": "Stalker Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_ROYAL": {
+  "slot": "head",
+  "nombre": "Royal Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_SET1": {
+  "slot": "head",
+  "nombre": "Mercenary Hood",
+  "tiers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_SET2": {
+  "slot": "head",
+  "nombre": "Hunter Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_SET3": {
+  "slot": "head",
+  "nombre": "Assassin Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_LEATHER_UNDEAD": {
+  "slot": "head",
+  "nombre": "Specter Hood",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_AVALON": {
+  "slot": "head",
+  "nombre": "Helmet of Valor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_FEY": {
+  "slot": "head",
+  "nombre": "Duskweaver Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_HELL": {
+  "slot": "head",
+  "nombre": "Demon Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_KEEPER": {
+  "slot": "head",
+  "nombre": "Judicator Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_PROTOTYPE": {
+  "slot": "head",
+  "nombre": "Dragonknight Helmet",
+  "tiers": [
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_ROYAL": {
+  "slot": "head",
+  "nombre": "Royal Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_SET1": {
+  "slot": "head",
+  "nombre": "Soldier Helmet",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_SET2": {
+  "slot": "head",
+  "nombre": "Knight Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_SET3": {
+  "slot": "head",
+  "nombre": "Guardian Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "HEAD_PLATE_UNDEAD": {
+  "slot": "head",
+  "nombre": "Graveguard Helmet",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_1HCROSSBOW": {
+  "slot": "weapon",
+  "nombre": "Light Crossbow",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_ARCANESTAFF": {
+  "slot": "weapon",
+  "nombre": "Arcane Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_ARCANESTAFF_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Witchwork Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_AXE": {
+  "slot": "weapon",
+  "nombre": "Battleaxe",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_CURSEDSTAFF": {
+  "slot": "weapon",
+  "nombre": "Cursed Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_CURSEDSTAFF_AVALON": {
+  "slot": "weapon",
+  "nombre": "Shadowcaller",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_CURSEDSTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Rotcaller Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_CURSEDSTAFF_UNDEAD": {
+  "slot": "weapon",
+  "nombre": "Lifecurse Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_DAGGER": {
+  "slot": "weapon",
+  "nombre": "Dagger",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_DAGGER_HELL": {
+  "slot": "weapon",
+  "nombre": "Demonfang",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FIRESTAFF": {
+  "slot": "weapon",
+  "nombre": "Fire Staff",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FIRESTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Flamewalker Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FIRESTAFF_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Wildfire Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FROSTSTAFF": {
+  "slot": "weapon",
+  "nombre": "Frost Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FROSTSTAFF_AVALON": {
+  "slot": "weapon",
+  "nombre": "Chillhowl",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_FROSTSTAFF_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Hoarfrost Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_HAMMER": {
+  "slot": "weapon",
+  "nombre": "Hammer",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_HOLYSTAFF": {
+  "slot": "weapon",
+  "nombre": "Holy Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_HOLYSTAFF_AVALON": {
+  "slot": "weapon",
+  "nombre": "Hallowfall",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_HOLYSTAFF_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Lifetouch Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_MACE": {
+  "slot": "weapon",
+  "nombre": "Mace",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_MACE_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Dreadstorm Monarch",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_MACE_HELL": {
+  "slot": "weapon",
+  "nombre": "Incubus Mace",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_NATURESTAFF": {
+  "slot": "weapon",
+  "nombre": "Nature Staff",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_NATURESTAFF_AVALON": {
+  "slot": "weapon",
+  "nombre": "Ironroot Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_NATURESTAFF_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Forgebark Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_NATURESTAFF_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Druidic Staff",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_RAPIER_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Bloodletter",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_ROCKMACE_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Bedrock Mace",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SCIMITAR_MORGANA": {
+  "slot": "weapon",
+  "nombre": "Clarent Blade",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SPEAR": {
+  "slot": "weapon",
+  "nombre": "Spear",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SPEAR_KEEPER": {
+  "slot": "weapon",
+  "nombre": "Heron Spear",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SPEAR_LANCE_AVALON": {
+  "slot": "weapon",
+  "nombre": "Daybreaker",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SWORD": {
+  "slot": "weapon",
+  "nombre": "Broadsword",
+  "tiers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MAIN_SWORD_CRYSTAL": {
+  "slot": "weapon",
+  "nombre": "Infinity Blade",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "MEAL_GRILLEDFISH": {
+  "slot": "food",
+  "nombre": "Grilled Fish",
+  "tiers": [
+   1
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "MEAL_OMELETTE": {
+  "slot": "food",
+  "nombre": "Pork Omelette",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_OMELETTE_AVALON": {
+  "slot": "food",
+  "nombre": "Avalonian Pork Omelette",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_OMELETTE_DRAGONAREA": {
+  "slot": "food",
+  "nombre": "Dragonbound Leyfin Omelette",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_OMELETTE_FISH": {
+  "slot": "food",
+  "nombre": "Dusthole Crab Omelette",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_PIE": {
+  "slot": "food",
+  "nombre": "Pork Pie",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_PIE_FISH": {
+  "slot": "food",
+  "nombre": "Frostpeak Deadeye Pie",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_ROAST": {
+  "slot": "food",
+  "nombre": "Roast Pork",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_ROAST_FISH": {
+  "slot": "food",
+  "nombre": "Roasted Puremist Snapper",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SALAD": {
+  "slot": "food",
+  "nombre": "Potato Salad",
+  "tiers": [
+   2,
+   4,
+   6
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SALAD_FISH": {
+  "slot": "food",
+  "nombre": "Deepwater Kraken Salad",
+  "tiers": [
+   2,
+   4,
+   6
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SANDWICH": {
+  "slot": "food",
+  "nombre": "Beef Sandwich",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SANDWICH_AVALON": {
+  "slot": "food",
+  "nombre": "Avalonian Beef Sandwich",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SANDWICH_FISH": {
+  "slot": "food",
+  "nombre": "Thunderfall Lurcher Sandwich",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SEAWEEDSALAD": {
+  "slot": "food",
+  "nombre": "Seaweed Salad",
+  "tiers": [
+   1
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "MEAL_SOUP": {
+  "slot": "food",
+  "nombre": "Cabbage Soup",
+  "tiers": [
+   1,
+   3,
+   5
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SOUP_FISH": {
+  "slot": "food",
+  "nombre": "Blackbog Clam Soup",
+  "tiers": [
+   1,
+   3,
+   5
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_SPECIAL_FOOD_DRAKE_EGG": {
+  "slot": "food",
+  "nombre": "Drake Egg Biscuits",
+  "tiers": [
+   8
+  ],
+  "enc": [
+   0
+  ]
+ },
+ "MEAL_STEW": {
+  "slot": "food",
+  "nombre": "Beef Stew",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_STEW_AVALON": {
+  "slot": "food",
+  "nombre": "Avalonian Beef Stew",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "MEAL_STEW_FISH": {
+  "slot": "food",
+  "nombre": "Deadwater Eel Stew",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "OFF_BOOK": {
+  "slot": "off",
+  "nombre": "Diary",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_CENSER_AVALON": {
+  "slot": "off",
+  "nombre": "Celestial Censer",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_DEMONSKULL_HELL": {
+  "slot": "off",
+  "nombre": "Muisak",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_HORN_KEEPER": {
+  "slot": "off",
+  "nombre": "Mistcaller",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_JESTERCANE_HELL": {
+  "slot": "off",
+  "nombre": "Leering Cane",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_LAMP_UNDEAD": {
+  "slot": "off",
+  "nombre": "Cryptcandle",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_ORB_MORGANA": {
+  "slot": "off",
+  "nombre": "Eye of Secrets",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_SHIELD": {
+  "slot": "off",
+  "nombre": "Shield",
+  "tiers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_SHIELD_AVALON": {
+  "slot": "off",
+  "nombre": "Astral Aegis",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_SHIELD_CRYSTAL": {
+  "slot": "off",
+  "nombre": "Unbreakable Ward",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_SHIELD_HELL": {
+  "slot": "off",
+  "nombre": "Caitiff Shield",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_SPIKEDSHIELD_MORGANA": {
+  "slot": "off",
+  "nombre": "Facebreaker",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TALISMAN_AVALON": {
+  "slot": "off",
+  "nombre": "Sacred Scepter",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TOME_CRYSTAL": {
+  "slot": "off",
+  "nombre": "Timelocked Grimoire",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TORCH": {
+  "slot": "off",
+  "nombre": "Torch",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TORCH_CRYSTAL": {
+  "slot": "off",
+  "nombre": "Blueflame Torch",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TOTEM_KEEPER": {
+  "slot": "off",
+  "nombre": "Taproot",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "OFF_TOWERSHIELD_UNDEAD": {
+  "slot": "off",
+  "nombre": "Sarcophagus",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "POTION_ACID": {
+  "slot": "potion",
+  "nombre": "Major Acid Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_BERSERK": {
+  "slot": "potion",
+  "nombre": "Major Berserk Potion",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_CLEANSE": {
+  "slot": "potion",
+  "nombre": "Invisibility Potion",
+  "tiers": [
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_CLEANSE2": {
+  "slot": "potion",
+  "nombre": "Major Cleansing Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_COOLDOWN": {
+  "slot": "potion",
+  "nombre": "Major Poison Potion",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_ENERGY": {
+  "slot": "potion",
+  "nombre": "Major Energy Potion",
+  "tiers": [
+   2,
+   4,
+   6
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_GATHER": {
+  "slot": "potion",
+  "nombre": "Major Gathering Potion",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_HEAL": {
+  "slot": "potion",
+  "nombre": "Major Healing Potion",
+  "tiers": [
+   2,
+   4,
+   6
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_LAVA": {
+  "slot": "potion",
+  "nombre": "Major Hellfire Potion",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_LIFEWARD": {
+  "slot": "potion",
+  "nombre": "Major Lifeward Potion",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_MOB_RESET": {
+  "slot": "potion",
+  "nombre": "Major Calming Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_REVIVE": {
+  "slot": "potion",
+  "nombre": "Major Gigantify Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_SLOWFIELD": {
+  "slot": "potion",
+  "nombre": "Major Sticky Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_STONESKIN": {
+  "slot": "potion",
+  "nombre": "Major Resistance Potion",
+  "tiers": [
+   3,
+   5,
+   7
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "POTION_TORNADO": {
+  "slot": "potion",
+  "nombre": "Major Tornado in a Bottle",
+  "tiers": [
+   4,
+   6,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "SHOES_CLOTH_AVALON": {
+  "slot": "shoes",
+  "nombre": "Sandals of Purity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_FEY": {
+  "slot": "shoes",
+  "nombre": "Feyscale Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_HELL": {
+  "slot": "shoes",
+  "nombre": "Fiend Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_KEEPER": {
+  "slot": "shoes",
+  "nombre": "Druid Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_MORGANA": {
+  "slot": "shoes",
+  "nombre": "Cultist Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_ROYAL": {
+  "slot": "shoes",
+  "nombre": "Royal Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_SET1": {
+  "slot": "shoes",
+  "nombre": "Scholar Sandals",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_SET2": {
+  "slot": "shoes",
+  "nombre": "Cleric Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_CLOTH_SET3": {
+  "slot": "shoes",
+  "nombre": "Mage Sandals",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_FIBER": {
+  "slot": "shoes",
+  "nombre": "Harvester Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_FISH": {
+  "slot": "shoes",
+  "nombre": "Fisherman Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_HIDE": {
+  "slot": "shoes",
+  "nombre": "Skinner Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_ORE": {
+  "slot": "shoes",
+  "nombre": "Miner Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_ROCK": {
+  "slot": "shoes",
+  "nombre": "Quarrier Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_GATHERER_WOOD": {
+  "slot": "shoes",
+  "nombre": "Lumberjack Workboots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_AVALON": {
+  "slot": "shoes",
+  "nombre": "Shoes of Tenacity",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_DRAGON": {
+  "slot": "shoes",
+  "nombre": "Dragonslayer Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_FEY": {
+  "slot": "shoes",
+  "nombre": "Mistwalker Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_HELL": {
+  "slot": "shoes",
+  "nombre": "Hellion Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_MORGANA": {
+  "slot": "shoes",
+  "nombre": "Stalker Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_ROYAL": {
+  "slot": "shoes",
+  "nombre": "Royal Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_SET1": {
+  "slot": "shoes",
+  "nombre": "Mercenary Shoes",
+  "tiers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_SET2": {
+  "slot": "shoes",
+  "nombre": "Hunter Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_SET3": {
+  "slot": "shoes",
+  "nombre": "Assassin Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_LEATHER_UNDEAD": {
+  "slot": "shoes",
+  "nombre": "Specter Shoes",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_AVALON": {
+  "slot": "shoes",
+  "nombre": "Boots of Valor",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_FEY": {
+  "slot": "shoes",
+  "nombre": "Duskweaver Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_HELL": {
+  "slot": "shoes",
+  "nombre": "Demon Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_KEEPER": {
+  "slot": "shoes",
+  "nombre": "Judicator Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_PROTOTYPE": {
+  "slot": "shoes",
+  "nombre": "Dragonknight Boots",
+  "tiers": [
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_ROYAL": {
+  "slot": "shoes",
+  "nombre": "Royal Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_SET1": {
+  "slot": "shoes",
+  "nombre": "Soldier Boots",
+  "tiers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_SET2": {
+  "slot": "shoes",
+  "nombre": "Knight Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_SET3": {
+  "slot": "shoes",
+  "nombre": "Guardian Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "SHOES_PLATE_UNDEAD": {
+  "slot": "shoes",
+  "nombre": "Graveguard Boots",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "enc": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ }
+}

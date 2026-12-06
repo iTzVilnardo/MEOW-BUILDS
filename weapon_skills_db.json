@@ -1,0 +1,124 @@
+{
+  "MAIN_SWORD": {
+    "name": "Longsword",
+    "skills": {
+      "Q": ["Slash", "Cleave", "Rending Strike"],
+      "W": ["Charge", "Knockback", "Mortal Strike"],
+      "E": ["Parry", "Riposte", "Execute"],
+      "Passive": ["Slashing Damage", "Armor Penetration"]
+    }
+  },
+  "2H_SWORD": {
+    "name": "Greataxe",
+    "skills": {
+      "Q": ["Slash", "Heavy Slash", "Whirlwind"],
+      "W": ["Charge Attack", "Knockdown", "Execute"],
+      "E": ["Block", "Counter", "Riposte"],
+      "Passive": ["Slashing Damage", "Stun Resistance"]
+    }
+  },
+  "MAIN_MACE": {
+    "name": "Mace",
+    "skills": {
+      "Q": ["Smash", "Crushing Strike", "Shockwave"],
+      "W": ["Knockback", "Stunning Strike", "Crowd Control"],
+      "E": ["Block", "Stun Recovery", "Defensive Stance"],
+      "Passive": ["Blunt Damage", "Crowd Control Duration"]
+    }
+  },
+  "2H_MACE": {
+    "name": "Great Mace",
+    "skills": {
+      "Q": ["Bash", "Heavy Strike", "Slam"],
+      "W": ["Knockback", "Stun", "Area Damage"],
+      "E": ["Block", "Reflect Damage", "Fortitude"],
+      "Passive": ["Blunt Damage", "Armor Resistance"]
+    }
+  },
+  "MAIN_AXE": {
+    "name": "Axe",
+    "skills": {
+      "Q": ["Chop", "Cleave", "Rending Strike"],
+      "W": ["Execute", "Bleeding", "Whirlwind"],
+      "E": ["Dodge", "Evasion", "Counter"],
+      "Passive": ["Slashing Damage", "Bleed Damage"]
+    }
+  },
+  "2H_AXE": {
+    "name": "Great Axe",
+    "skills": {
+      "Q": ["Heavy Slash", "Whirlwind", "Cleave"],
+      "W": ["Execute", "Bleeding Strike", "Rampage"],
+      "E": ["Counter Attack", "Evasion", "Dodge"],
+      "Passive": ["Slashing Damage", "Execute Damage"]
+    }
+  },
+  "MAIN_STAFF_FIRE": {
+    "name": "Fire Staff",
+    "skills": {
+      "Q": ["Fireball", "Flame Burst", "Inferno"],
+      "W": ["Explosion", "Area Burn", "Fire Aura"],
+      "E": ["Dodge Fire", "Fire Shield", "Resist"],
+      "Passive": ["Fire Damage", "Burning Effect"]
+    }
+  },
+  "MAIN_STAFF_FROST": {
+    "name": "Frost Staff",
+    "skills": {
+      "Q": ["Frozen Ground", "Icy Shards", "Blizzard"],
+      "W": ["Freeze", "Slow", "Chill"],
+      "E": ["Cold Shield", "Frost Armor", "Resist"],
+      "Passive": ["Frost Damage", "Slow Duration"]
+    }
+  },
+  "MAIN_STAFF_HOLY": {
+    "name": "Holy Staff",
+    "skills": {
+      "Q": ["Holy Bolt", "Smite", "Consecration"],
+      "W": ["Heal", "Group Heal", "Divine Shield"],
+      "E": ["Purge", "Cleanse", "Blessing"],
+      "Passive": ["Holy Damage", "Healing Power"]
+    }
+  },
+  "MAIN_BOW": {
+    "name": "Bow",
+    "skills": {
+      "Q": ["Power Shot", "Piercing Shot", "Heavy Draw"],
+      "W": ["Multishot", "Volley", "Rain of Arrows"],
+      "E": ["Dodge", "Evasion", "Tactical Retreat"],
+      "Passive": ["Physical Damage", "Attack Speed"]
+    }
+  },
+  "MAIN_CROSSBOW": {
+    "name": "Crossbow",
+    "skills": {
+      "Q": ["Piercing Bolt", "Power Shot", "Explosive Shot"],
+      "W": ["Rapid Fire", "Barrage", "Spread Shot"],
+      "E": ["Reload", "Cover", "Dodge"],
+      "Passive": ["Physical Damage", "Armor Penetration"]
+    }
+  },
+  "MAIN_SPEAR": {
+    "name": "Spear",
+    "skills": {
+      "Q": ["Thrust", "Piercing Attack", "Leaping Strike"],
+      "W": ["Charge", "Knockback", "Execute"],
+      "E": ["Parry", "Counter", "Dodge"],
+      "Passive": ["Physical Damage", "Pierce Damage"]
+    }
+  },
+  "OFF_SHIELD": {
+    "name": "Shield",
+    "skills": {
+      "Passive": ["Damage Reduction", "Block Chance", "Stability"]
+    }
+  },
+  "OFF_DAGGER": {
+    "name": "Dagger",
+    "skills": {
+      "Q": ["Backstab", "Quick Strike", "Poison"],
+      "W": ["Evade", "Shadow Step", "Teleport"],
+      "Passive": ["Fast Attacks", "Critical Chance"]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+ÍTEMS POR SLOT (total / nombre ES-ES del juego / sin ES-ES)
+  weapon     151   151     0
+  off         18    18     0
+  head        34    34     0
+  armor       34    34     0
+  shoes       34    34     0
+  cape        28    28     0
+  food        19    19     0
+  potion      15    15     0
+  TOTAL      333   333     0
+
+QUITADOS / RECORTADOS
+  2H_IRONGAUNTLETS_HELL: 404 en render.albiononline.com (T4-T8, @0-@3)
+  ARMOR_CLOTH_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  ARMOR_LEATHER_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  ARMOR_PLATE_PROTOTYPE: 404 en render.albiononline.com (T8, @0-@4)
+  HEAD_CLOTH_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  HEAD_LEATHER_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  HEAD_PLATE_PROTOTYPE: 404 en render.albiononline.com (T8, @0-@4)
+  SHOES_CLOTH_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  SHOES_LEATHER_PROTOTYPE: ningún tier/encantamiento tiene icono (404)
+  SHOES_PLATE_PROTOTYPE: 404 en render.albiononline.com (T8, @0-@4)
+
+SIN ES-ES (traducir a mano, ver pendientes_es.json)
+  (ninguno)
+
+NOMBRE ES CON UN SOLO TIER (revisar que el rango se quitó bien)
+  POTION_CLEANSE: Poción de invisibilidad
+  MEAL_SPECIAL_FOOD_DRAKE_EGG: Galletas de Huevo de Draco
+  OFF_BOOK: Libro de hechizos del novato
+  2H_FIRESTAFF: Gran bastón ígneo del iniciado
+  2H_AXE: Gran hacha del iniciado
